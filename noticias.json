@@ -1,5 +1,86 @@
 [
     {
+        "titulo": "iPhone users are being hacked – Telegram CEO",
+        "fonte": "Rt-english.com",
+        "autor": "RT",
+        "data": "2026-11-28",
+        "url": "https://rt-english.com/news/649449-iphone-users-hacked-telegram-durov/",
+        "resumo": "Telegram founder Pavel Durov warns that outdated iOS versions expose iPhone users to hacking, urging them to update the devices immediately Read Full Article at RT.com",
+        "imagem": "https://mf.b37mrtl.ru/files/2026.11/article/6b0acd9f85f5402853422537.jpg"
+    },
+    {
+        "titulo": "eCitizen hackers begin leaking data of 32 million Kenyans on dark web",
+        "fonte": "Nation.africa",
+        "autor": "Dennis Musau",
+        "data": "2026-11-28",
+        "url": "https://nation.africa/kenya/news/ecitizen-hackers-begin-leaking-data-of-32-million-kenyans-on-dark-web-5687214",
+        "resumo": "eCitizen hackers begin leaking data of 32 million Kenyans on dark webnation.africa",
+        "imagem": "https://nation.africa/resource/image/5687232/landscape_ratio16x9/1600/900/64491e24fec0db883624ad920fe25dbb/xr/cybercrime.jpg"
+    },
+    {
+        "titulo": "We worked at the White House, and we’ve seen these cyber crises before",
+        "fonte": "Fortune",
+        "autor": "Anjana Rajan, Jonathan Ring",
+        "data": "2026-11-28",
+        "url": "https://fortune.com/2026/11/28/faa-ground-stop-white-house-cyber-crises-software-understanding-atalanta/",
+        "resumo": "No one could say how their systems would behave.",
+        "imagem": "https://fortune.com/img-assets/wp-content/uploads/2026/11/anjana-rajan-jonathan-ring.jpg"
+    },
+    {
+        "titulo": "U.S. Hawks Seek To Escalate Across Multiple Fronts",
+        "fonte": "Lewrockwell.com",
+        "autor": "Alastair Crooke",
+        "data": "2026-11-28",
+        "url": "https://www.lewrockwell.com/2026/11/no_author/u-s-hawks-seek-to-escalate-across-multiple-fronts/",
+        "resumo": "ollowing his midterms debacle, President Donald Trump attended the Shenzhen trilateral summit as a weakened figure. The president’s approval ratings were already low, and though he occupied the spotlight at Shenzhen, all he got for his trouble was a set of an…",
+        "imagem": "https://lrc-cdn.s3.amazonaws.com/assets/2021/02/LRC-share.jpg"
+    },
+    {
+        "titulo": "faraday v5.26.0",
+        "fonte": "Kitploit.com",
+        "autor": "",
+        "data": "2026-11-28",
+        "url": "https://kitploit.com/en/posts/faraday-bddebf6f602561cd",
+        "resumo": "Open-source and AI-powered cybersecurity tools for offensive security, vulnerability management, and autonomous pentesting. Built by hackers in Latin America, used worldwide.",
+        "imagem": "https://assets.kitploit.com/production/public/tools/176/8f5212a0ce04c69d9c8d820885206e6d99a947b1e522a2dcf75ae2989c622bd3.png"
+    },
+    {
+        "titulo": "Hackers reportedly breach key US Air Force cloud platform",
+        "fonte": "SiliconANGLE News",
+        "autor": "Maria Deutscher",
+        "data": "2026-11-27",
+        "url": "https://siliconangle.com/2026/11/27/hackers-reportedly-breach-key-us-air-force-cloud-platform/",
+        "resumo": "Hackers have reportedly breached Cloud One, a platform that the U.S. Air Force uses to power dozens of internal applications. Reuters broke the news today, citing three people familiar with the matter. The news agency reported that the cyberattack could “jeop…",
+        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/pentagon.png"
+    },
+    {
+        "titulo": "How Coldcard’s $112 million Bitcoin exploit slipped past 15 security reviews",
+        "fonte": "CryptoSlate",
+        "autor": "Oluwapelumi Adejumo",
+        "data": "2026-11-27",
+        "url": "https://cryptoslate.com/how-coldcards-112-million-bitcoin-exploit-slipped-past-15-security-reviews/",
+        "resumo": "Coinkite’s November postmortem details the Mk5 and Q checks and why owners still need to know how their recovery phrases were created. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your…",
+        "imagem": "https://cryptoslate.com/wp-content/uploads/2026/11/coldcard-recovery-phrase-archive-960x720.webp"
+    },
+    {
+        "titulo": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+        "fonte": "BleepingComputer",
+        "autor": "Lawrence Abrams",
+        "data": "2026-11-27",
+        "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+        "resumo": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
+        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/11/27/cacti.jpg"
+    },
+    {
+        "titulo": "Beyond the corridors: District industrial zones and Bundelkhand&#x27;s turn towards industrialisation",
+        "fonte": "The Times of India",
+        "autor": "Save Comments Share Aa + Text Size Small Medium Large Print",
+        "data": "2026-11-27",
+        "url": "https://timesofindia.indiatimes.com/city/lucknow/beyond-the-corridors-district-industrial-zones-and-bundelkhands-turn-towards-industrialisation/articleshow/136228744.cms",
+        "resumo": "Uttar Pradesh is initiating the establishment of district-level industrial zones to promote local economic development and employment. The Bundelkhand Industrial Development Authority will facilitate the creation of an industrial city in Bundelkhand. Initiati…",
+        "imagem": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136228924/136228924.jpg"
+    },
+    {
         "titulo": "Hackers Breach US Air Force Flagship Cloud One Platform, Risking Sensitive Military Data",
         "fonte": "Ibtimes.com.au",
         "autor": "Anthony Will",
@@ -88,86 +169,5 @@
         "url": "https://m.economictimes.com/industry/banking/finance/banking/visa-powering-the-trust-infrastructure-of-a-digital-nation/articleshow/136210896.cms",
         "resumo": "Mr. Suresh Sethi, the Group Country Manager, India and South Asia at Visa, recently discussed how India’s deep and reliable digital public infrastructure has accelerated its digital journey, laying the foundation for greater choice and everyday convenience. H…",
         "imagem": "https://img.etimg.com/thumb/msid-136210970,resizemode-4,width-1200,height-900,imgsize-1511170,overlay-economictimes/articleshow.jpg"
-    },
-    {
-        "titulo": "Coinbase CEO Brian Armstrong on AI security and refusing a $20 million extortion demand",
-        "fonte": "Crypto Briefing",
-        "autor": "John Chen",
-        "data": "2026-11-27",
-        "url": "https://cryptobriefing.com/coinbase-armstrong-ai-security-extortion-bounty/",
-        "resumo": "Coinbase&#x27;s stance against extortion highlights the growing role of AI in cybersecurity, emphasizing both its defensive potential and emerging threats. The post Coinbase CEO Brian Armstrong on AI security and refusing a $20 million extortion demand appeared fi…",
-        "imagem": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/26230432/library-coinbase-ceo-brian-armstrong-on-ai-security-and-refusing-800x450.jpg"
-    },
-    {
-        "titulo": "Drupal Warns of New Critical Flaw Exploited in the Wild",
-        "fonte": "Securityaffairs.com",
-        "autor": "Pierluigi Paganini",
-        "data": "2026-11-26",
-        "url": "https://securityaffairs.com/204085/security/drupal-warns-of-new-critical-flaw-exploited-in-the-wild.html",
-        "resumo": "Drupal fixes a critical flaw exploited in the wild that could let attackers take over vulnerable websites. Drupal has warned of a new highly critical vulnerability in Drupal Core that attackers are actively exploiting to take over vulnerable websites. Tracked…",
-        "imagem": "https://securityaffairs.com/wp-content/uploads/2014/10/drupal.jpg"
-    },
-    {
-        "titulo": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-        "fonte": "BleepingComputer",
-        "autor": "",
-        "data": "2026-11-26",
-        "url": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-        "resumo": "NordVPN&#x27;s 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
-        "imagem": "https://www.bleepstatic.com/content/posts/2026/11/26/nordvpn-blackfriday-2026.jpg"
-    },
-    {
-        "titulo": "Anthropic built a honeypot to see if AI agents will break out",
-        "fonte": "Malwarebytes.com",
-        "autor": "Pieter Arntz",
-        "data": "2026-11-26",
-        "url": "https://www.malwarebytes.com/blog/ai/2026/11/anthropic-built-a-honeypot-to-see-if-ai-agents-will-break-out",
-        "resumo": "Put something useful just out of reach. How far will Claude go to get it?",
-        "imagem": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/11/honeypot.png"
-    },
-    {
-        "titulo": "Web Design Frequently Asked Questions: Costs and Timelines - X8 Marketing - X8 Web Design",
-        "fonte": "X8webdesign.com",
-        "autor": "X8 Team",
-        "data": "2026-11-26",
-        "url": "https://x8webdesign.com/2026/11/web-design-frequently-asked-questions/",
-        "resumo": "Answers to the web design frequently asked questions on cost, timeline, mobile speed, accessibility, SEO and maintenance, with reference tables.",
-        "imagem": "https://x8webdesign.com/wp-content/uploads/2026/11/web-design-frequently-asked-questions-digital-interface.jpg"
-    },
-    {
-        "titulo": "Fujitsu unveils vulnerability assessment service via OpenAI tie-up",
-        "fonte": "Verdict",
-        "autor": "Swagath Bandhakavi",
-        "data": "2026-11-26",
-        "url": "https://www.verdict.co.uk/fujitsu-unveils-vulnerability-assessment-service-via-openai-tie-up/",
-        "resumo": "Fujitsu has deepened its cybersecurity partnership with OpenAI, signing up to the Daybreak Defense Network and launching a new AI-driven vulnerability assessment service.",
-        "imagem": "https://www.techmonitor.ai/wp-content/uploads/sites/29/2026/11/fujitsu-2.jpg"
-    },
-    {
-        "titulo": "Skeptical Science New Research for Week #48 2026",
-        "fonte": "Skepticalscience.com",
-        "autor": "",
-        "data": "2026-11-26",
-        "url": "https://skepticalscience.com/new_research_2026_48.html",
-        "resumo": "Open access notables Large Projected Increase in Cloud-to-Ground Lightning Under Future Climate, Krause et al., Earth s Future Cloud-to-ground (CG) lightning poses significant risks to infrastructure, people, and ecosystems. However, while many studies have …",
-        "imagem": "https://skepticalscience.com/public/assets/images/og/button_sks_200.jpg"
-    },
-    {
-        "titulo": "U.S. CISA adds HPE, Danfoss, Mitel MiCollab, and Vates Xen Orchestra flaws to its Known Exploited Vulnerabilities catalog",
-        "fonte": "Securityaffairs.com",
-        "autor": "Pierluigi Paganini",
-        "data": "2026-11-26",
-        "url": "https://securityaffairs.com/204014/hacking/u-s-cisa-adds-hpe-juniper-session-smart-conductor-and-session-smart-router-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
-        "resumo": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds HPE, Danfoss, Mitel MiCollab, and Vates Xen Orchestra flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following …",
-        "imagem": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg"
-    },
-    {
-        "titulo": "3 U.S. intelligence agencies breached in AI-powered hack using Artex tool",
-        "fonte": "Naturalnews.com",
-        "autor": "Ramon Tomey",
-        "data": "2026-11-26",
-        "url": "https://www.naturalnews.com/2026-11-26-us-intelligence-agencies-hacked-using-artex-tool.html",
-        "resumo": "The CIA, ODNI and NGA experienced a cybersecurity breach that exposed unclassified data from an open-source intelligence analysis system, likely executed using an AI-powered autonomous hacking tool called Artex. The hack, believed by some officials to be link…",
-        "imagem": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/11/America-Cyber-Attack-Hackers-Computer-Code.jpg"
     }
 ]
