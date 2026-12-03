@@ -1,182 +1,173 @@
 [
     {
-        "titulo": "Cybersecurity jobs available right now: December 1, 2026",
-        "fonte": "Help Net Security",
-        "autor": "Anamarija Pogorelec",
-        "data": "2026-12-01",
-        "url": "https://www.helpnetsecurity.com/2026/12/01/cybersecurity-jobs-available-right-now-december-1-2026/",
-        "resumo": "Cyber Security Analyst Dunnes Stores | Ireland | On-site – View job details As a Cyber Security Analyst, you will lead complex incident investigations, design and validate detection use cases, and drive vulnerability and attack surface management. You will al…",
-        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2024/03/11140416/cybersecurity_jobs-1-1500.webp"
+        "titulo": "How to Phase Out Chinese Information Technology Infrastructure Without Stalling American AI",
+        "fonte": "War on the Rocks",
+        "autor": "Matt Brazil",
+        "data": "2026-12-02",
+        "url": "https://warontherocks.com/cogs-of-war/how-to-phase-out-chinese-information-technology-infrastructure-without-stalling-american-ai/",
+        "resumo": "In August, Reuters revealed that the Federal Communications Commission was preparing restrictions on new Chinese optical transceivers. Subsequent reporting in November alleged that Microsoft and other tech companies were pressuring the administration to drop …",
+        "imagem": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48839-072dcc925e2c.jpg"
     },
     {
-        "titulo": "Canadian Government Hit by Suspected AI Cyberattack, Warns Public Websites and Services May Go Offline",
-        "fonte": "Offgridsurvival.com",
-        "autor": "",
-        "data": "2026-12-01",
-        "url": "https://offgridsurvival.com/canadahit101698-2/",
-        "resumo": "Canadian Government Hit by Suspected AI Cyberattack, Warns Public Websites and Services May Go Offline Canada confirms a major cyberattack with suspected AI involvement, warning that government websites and public services may go offline. This Article Canadia…",
-        "imagem": "https://offgridsurvival.com/wp-content/themes/church_10/images/2026/11/canadahacked.jpg"
+        "titulo": "GAO Report Exposes Catastrophic Gaps in Protecting U.S. Food Supply From Cyber Extortion",
+        "fonte": "Naturalnews.com",
+        "autor": "Morgan S. Verity",
+        "data": "2026-12-02",
+        "url": "https://www.naturalnews.com/2026-12-02-gao-report-gaps-protecting-food-supply-cyber-extortion.html",
+        "resumo": "Cyberattacks on the nation’s farms, processing plants and food distributors could disrupt the U.S. food supply and put unsafe food on store shelves, according to a Government Accountability Office (GAO) report released Nov. 19. The congressional watchdog also…",
+        "imagem": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/cybersecurity-food-supply-gao-report-7623-7b71262c-original.jpg"
     },
     {
-        "titulo": "Found theoretical way to crack encryption that protects internet: Anthropic",
-        "fonte": "Business Standard",
-        "autor": "AP",
-        "data": "2026-12-01",
-        "url": "https://www.business-standard.com/technology/artificial-intelligence/found-theoretical-way-to-crack-encryption-that-protects-internet-anthropic-126120100080_1.html",
-        "resumo": "Anthropic said its artificial intelligence models have identified a new theoretical method to crack complex math problems used for encryption, a crucial component of the cybersecurity infrastructure that protects much of the internet. The findings cannot curr…",
-        "imagem": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/01/full/1796099071-4795.jpg"
+        "titulo": "Cloudflare Reports Thanksgiving Dashboard Disruption Hours Before Black Friday",
+        "fonte": "Naturalnews.com",
+        "autor": "Edison Reed",
+        "data": "2026-12-02",
+        "url": "https://www.naturalnews.com/2026-12-02-cloudflare-reports-thanksgiving-dashboard-disruption-black-friday.html",
+        "resumo": "Cloudflare began investigating a disruption at 11:03 a.m. ET on Thursday, Nov. 26, after customers reported problems reaching its dashboard and related systems, with some requests failing and error messages appearing [1]. The company said it implemented a fix…",
+        "imagem": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/cloudflare-outage-control-plane-disruption-dashboard-access-7611-9c2670b9-original.jpg"
     },
     {
-        "titulo": "Anthropic says AI could crack encryption protecting the internet",
-        "fonte": "ABC News (AU)",
-        "autor": "",
-        "data": "2026-12-01",
-        "url": "https://www.abc.net.au/news/2026-12-01/anthropic-found-way-to-crack-encryption-that-protects-internet/107446598",
-        "resumo": "Anthropic said an algorithm it developed had lowered its &quot;long-term confidence&quot; in two major post-quantum encryption standards, raising the possibility that some protocols designed to protect data from future quantum computers are weaker than previously thoug…",
-        "imagem": "https://live-production.wcms.abc-cdn.net.au/853c8a7d68403d635497789af6248d7c?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=150&width=862&height=485"
-    },
-    {
-        "titulo": "Anthropic says it found theoretical way to crack encryption that protects internet",
+        "titulo": "Indian Banks&#x27; Association, RBI discuss common cybersecurity sandbox for bank vendors",
         "fonte": "Economictimes.com",
-        "autor": "AP",
-        "data": "2026-12-01",
-        "url": "https://m.economictimes.com/tech/artificial-intelligence/anthropic-says-it-found-theoretical-way-to-crack-encryption-that-protects-internet/articleshow/136311687.cms",
-        "resumo": "The findings cannot currently be exploited to carry out practical attacks, but researchers are looking to strengthen defences in anticipation of the development of more advanced quantum computing.",
-        "imagem": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-193582,resizemode-75,msid-136311687/tech/artificial-intelligence/anthropic-says-it-found-theoretical-way-to-crack-encryption-that-protects-internet.jpg"
+        "autor": "Saloni Shukla",
+        "data": "2026-12-02",
+        "url": "https://m.economictimes.com/industry/banking/finance/banking/indian-banks-association-rbi-discuss-common-cybersecurity-sandbox-for-bank-vendors/articleshow/136307112.cms",
+        "resumo": "Vendors would submit proprietary source code to a government-backed or independently managed platform, where AI-based tools would scan it for vulnerabilities and provide security certification to banks, without vendors having to disclose their code directly t…",
+        "imagem": "https://img.etimg.com/thumb/msid-136307175,resizemode-4,width-1200,height-900,imgsize-2799254,overlay-economictimes/articleshow.jpg"
     },
     {
-        "titulo": "Anthropic says it found theoretical way to crack internet encryption",
-        "fonte": "CBS News",
+        "titulo": "Editorial: Secure Ghana’s Digital Purse Before The Next Breach",
+        "fonte": "Thechronicle.com.gh",
+        "autor": "THE CHRONICLE",
+        "data": "2026-12-02",
+        "url": "https://thechronicle.com.gh/editorial-secure-ghanas-digital-purse-before-the-next-breach/",
+        "resumo": "On Sunday, 29 November, the Bank of Ghana (BoG) temporarily reduced daily transaction limits on mobile money wallets and bank accounts, citing cyber-attacks on several sectors, including the financial ecosystem. It also set daily and monthly limits for mobile…",
+        "imagem": "https://thechronicle.com.gh/wp-content/uploads/2022/04/Untitled-design-2-24.jpg"
+    },
+    {
+        "titulo": "Amazon Web Services launches AWS Continuum, expands partnership with OpenAI to tackle increasing hacking incidents",
+        "fonte": "The Times of India",
+        "autor": "TOI Tech Desk",
+        "data": "2026-12-01",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/amazon-web-services-launches-aws-continuum-expands-partnership-with-openai-to-tackle-increasing-hacking-incidents/articleshow/136351939.cms",
+        "resumo": "AWS has launched significant enhancements to its Continuum service to tackle increasing AI-driven cybersecurity threats. As vulnerabilities multiply rapidly, the traditional security measures are no longer adequate to respond effectively. The new capabilities…",
+        "imagem": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136351993/136351993.jpg"
+    },
+    {
+        "titulo": "Ransomware’s invisible majority: Cyberattacks surge as data theft becomes the primary threat",
+        "fonte": "Digital Journal",
+        "autor": "Dr Tim Sandle",
+        "data": "2026-12-01",
+        "url": "https://www.digitaljournal.com/article/ransomwares-invisible-majority-cyberattacks-surge-as-data-theft-becomes-the-primary-threat/",
+        "resumo": "New research reveals a 77% increase in previously undisclosed ransomware claims, raising concerns about the growing scale of cybercrime, the vulnerability of smaller businesses and the effectiveness of traditional cybersecurity defences. The post Ransomware’s…",
+        "imagem": "https://www.digitaljournal.com/wp-content/uploads/2026/10/20200822_153721-EDIT.jpg"
+    },
+    {
+        "titulo": "High Schoolers Rejoice as the Company Responsible for SAT Tests Is Attacked by AI-Powered Hackers",
+        "fonte": "Futurism",
+        "autor": "Frank Landymore",
+        "data": "2026-12-01",
+        "url": "https://futurism.com/future-society/college-board-ai-hack",
+        "resumo": "Oh no. The post High Schoolers Rejoice as the Company Responsible for SAT Tests Is Attacked by AI-Powered Hackers appeared first on Futurism.",
+        "imagem": "https://futurism.com/wp-content/uploads/2026/12/college-board-ai-hack.jpg?w=1200"
+    },
+    {
+        "titulo": "Why Grok Bot and other AI assistants need a new kind of antivirus",
+        "fonte": "SiliconANGLE News",
+        "autor": "Kelly Knight",
+        "data": "2026-12-01",
+        "url": "https://siliconangle.com/2026/12/01/grok-bot-security-gen-digital-eyes-antivirus-ai-assistants-awsreinvent/",
+        "resumo": "Personal AI assistants such as Grok Bot are moving onto consumers’ phones and into their browsers, and they carry a new class of security risk with them. Antivirus software built for the last era of computing was never designed to police agents that act on a …",
+        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Howie-Xu-chief-AI-and-innovation-officer-of-Gen-Digital-Inc.-AWS-re-Invent-2026.jpg"
+    },
+    {
+        "titulo": "As AI attackers gain speed, the traditional patch cycle faces a new reality",
+        "fonte": "SiliconANGLE News",
+        "autor": "Jonathan Anthony",
+        "data": "2026-12-01",
+        "url": "https://siliconangle.com/2026/12/01/vulnerability-management-must-shift-runtime-mitigation-awsreinvent/",
+        "resumo": "Artificial intelligence is upending vulnerability management, as frontier models surface software flaws faster than security teams can increasingly turn vulnerability disclosures into working exploits within hours, putting pressure on the traditional patch cy…",
+        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Daniel-Shechter-co-founder-and-chief-executive-officer-of-Miggo-Security-Inc.-AWS-re-Invent-2026.jpg"
+    },
+    {
+        "titulo": "AWS and OpenAI collaborate to help customers build and scale AI apps",
+        "fonte": "SiliconANGLE News",
+        "autor": "Kyt Dotson",
+        "data": "2026-12-01",
+        "url": "https://siliconangle.com/2026/12/01/aws-and-openai-collaborate-to-help-customers-build-and-scale-ai-apps/",
+        "resumo": "Amazon Web Services Inc. and OpenAI Group PBC today announced an expansion of their partnership to help customers build artificial intelligence apps, fix vulnerabilities faster and launch safely with a new joint forward-deployed engineering offering. The two …",
+        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/04/A-semitransparent-AI-agent-hand-touching-a-computer-screen-doing-work-with-a-user-interface-abstract.jpeg"
+    },
+    {
+        "titulo": "Sam Altman Says He’s Deeply Concerned AI Is Progressing Too Fast",
+        "fonte": "Futurism",
+        "autor": "Frank Landymore",
+        "data": "2026-12-01",
+        "url": "https://futurism.com/artificial-intelligence/sam-altman-concerned-ai-progressing-too-fast",
+        "resumo": "&quot;We must ensure that people remain in control of the future.&quot; The post Sam Altman Says He’s Deeply Concerned AI Is Progressing Too Fast appeared first on Futurism.",
+        "imagem": "https://futurism.com/wp-content/uploads/2026/11/sam-altman-concerned-ai-progressing-too-fast.jpg?w=1200"
+    },
+    {
+        "titulo": "Chinese hacking group Vapor Panda behind cyberattack on Greek Foreign Ministry, report reveals",
+        "fonte": "Protothema.gr",
         "autor": "",
         "data": "2026-12-01",
-        "url": "https://www.cbsnews.com/news/anthropic-claude-theoretical-encryption-crack-internet-security/",
-        "resumo": "Anthropic has announced that its AI models have identified a new theoretical method to crack complex math problems used in encryption.",
-        "imagem": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/01/fb3941d3-47f7-4465-bc5a-b315e6f4e83f/thumbnail/1200x630/f649153fe99179f62752e279bf0298ac/ap26323662108468.jpg"
+        "url": "https://en.protothema.gr/2026/12/01/chinese-hacking-group-vapor-panda-behind-cyberattack-on-greek-foreign-ministry-report-reveals/",
+        "resumo": "CrowdStrike details how the group targeted more than 200 organisations worldwide, using DeepSeek and exploiting digital keys – How it gained access to a Greek government network using data dating back to 2022 and 2024 The post Chinese hacking group Vapor Pand…",
+        "imagem": "https://en.protothema.gr/wp-content/uploads/2026/12/hackers_maketa.jpg"
     },
     {
-        "titulo": "Anthropic says it found a theoretical way to crack encryption that protects the internet",
-        "fonte": "Abcnews.com",
-        "autor": "KAITLYN HUAMANI",
+        "titulo": "AWS is making a higher standard of security possible",
+        "fonte": "Amazon.com",
+        "autor": "Dr Matt Wood",
         "data": "2026-12-01",
-        "url": "https://abcnews.com/Business/wireStory/anthropic-found-theoretical-crack-encryption-protects-internet-138548627",
-        "resumo": "Anthropic has announced that its AI models have identified a new theoretical method to crack complex math problems used in encryption",
-        "imagem": "https://i.abcnewsfe.com/a/65cdc36c-e862-4711-a1c0-2cf0b3928416/wirestory_88c9148acb39fb23fc344f0f53cd1596_16x9.jpg?w=1600"
+        "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+        "resumo": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security.",
+        "imagem": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2026/11/27/higher-standard.png"
     },
     {
-        "titulo": "Anthropic says it found a theoretical way to crack encryption that protects the internet",
-        "fonte": "Abcnews.com",
-        "autor": "KAITLYN HUAMANI",
+        "titulo": "AWS Continuum expands to cover software supply chains, live attacks and AI agents",
+        "fonte": "SiliconANGLE News",
+        "autor": "Duncan Riley",
         "data": "2026-12-01",
-        "url": "https://abcnews.com/Technology/wireStory/anthropic-found-theoretical-crack-encryption-protects-internet-138548628",
-        "resumo": "Anthropic has announced that its AI models have identified a new theoretical method to crack complex math problems used in encryption",
-        "imagem": "https://i.abcnewsfe.com/a/65cdc36c-e862-4711-a1c0-2cf0b3928416/wirestory_88c9148acb39fb23fc344f0f53cd1596_16x9.jpg?w=1600"
+        "url": "https://siliconangle.com/2026/12/01/aws-continuum-expands-to-cover-software-supply-chains-live-attacks-and-ai-agents/",
+        "resumo": "Amazon Web Services Inc. today expanded AWS Continuum, its autonomous security service, with three new capabilities aimed at software supply chains, live attacks and the artificial intelligence agents that companies now run in production. Announced at AWS re:…",
+        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/06/AWS-1.png"
     },
     {
-        "titulo": "Red Hat Government Symposium 2026: Mission velocity starts with visibility",
-        "fonte": "Redhat.com",
-        "autor": "John Dvorak",
+        "titulo": "Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol &amp; GPT-6 Luna from OpenAI are now available on Amazon Bedrock",
+        "fonte": "Amazon.com",
+        "autor": "Amazon Web Services",
         "data": "2026-12-01",
-        "url": "https://www.redhat.com/en/blog/red-hat-government-symposium-2026-mission-velocity-starts-visibility",
-        "resumo": "Government agencies can’t pause the mission to modernize. They must adopt AI, update legacy systems, and strengthen security while keeping critical services online. At the 2026 Red Hat Government Symposium, speakers gave the theme “Mission: Velocity” a practi…",
-        "imagem": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-security-illoA-teal.png"
-    },
-    {
-        "titulo": "A mystery cybersecurity paper is sowing panic in the AI world",
-        "fonte": "The Verge",
-        "autor": "Hayden Field",
-        "data": "2026-11-30",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-        "resumo": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: &quot;Cryptography Incident Review Group,&quot; followed by a link to a bare-bones website. The site listed &quot;a group of cryptographers&quot; from institution…",
-        "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,9.9676601489831,100,80.064679702034"
-    },
-    {
-        "titulo": "Will the ‘C’ in CFO Stand for ‘Cryptography’ in 2027?",
-        "fonte": "pymnts.com",
-        "autor": "PYMNTS",
-        "data": "2026-11-30",
-        "url": "https://www.pymnts.com/back-office/cfo/2026/will-the-c-in-cfo-stand-for-cryptography-in-2027/",
-        "resumo": "CFOs are traditionally tasked with estimating the useful life of material and digital assets like buildings, machinery and software. In the age of artificial intelligence (AI), a new budgeting question is emerging around the cryptographic mathematics and secu…",
-        "imagem": "https://www.pymnts.com/wp-content/uploads/2026/11/Cryptography-CFO-cybersecurity.jpeg"
-    },
-    {
-        "titulo": "ThreatLabz 2026 Report: Routers, Cameras, and Decade-Old Bugs – Inside the 2026 IoT/OT Threat Increase",
-        "fonte": "Zscaler.com",
-        "autor": "Viral Gandhi Zscaler",
-        "data": "2026-11-30",
-        "url": "https://www.zscaler.com/blogs/security-research/threatlabz-2026-report-routers-cameras-and-decade-old-bugs-inside-2026-iot",
-        "resumo": "IntroductionThe internet of things (IOT) and operational technology (OT) attack surface isn’t diminishing, it’s accelerating in lockstep with adoption. Compounding this growth, AI-assisted vulnerability research is helping attackers find and weaponize flaws i…",
-        "imagem": "https://www.zscaler.com/sites/default/files/images/blogs/ot_iot_blogheader_700x467px_02.jpg"
-    },
-    {
-        "titulo": "2027 CISO Predictions and the Threat Horizon",
-        "fonte": "Fortinet.com",
-        "autor": "Carl Windsor",
-        "data": "2026-11-30",
-        "url": "https://www.fortinet.com/blog/ciso-collective/2027-ciso-predictions-and-threat-horizon",
-        "resumo": "Fortinet’s CISO grades his 2026 predictions and looks ahead to 2027: AI agents as insider risk, machine-speed exploits, quantum urgency and survivability.…",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/",
+        "resumo": "Starting today, eligible customers can access Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol and Daybreak Blue: GPT-6 Luna from OpenAI on Amazon Bedrock. All three models are part of Daybreak, the cyber defense initiative from OpenAI that gives defend…",
         "imagem": ""
     },
     {
-        "titulo": "Anthropic plans announcement around the security of post-quantum encryption",
-        "fonte": "iTnews",
-        "autor": "Raphael Satter",
-        "data": "2026-11-30",
-        "url": "https://www.itnews.com.au/news/anthropic-plans-announcement-around-the-security-of-post-quantum-encryption-630749",
-        "resumo": "Following days of speculation about a significant vulnerability being found.",
-        "imagem": "https://i.nextmedia.com.au/News/cryptography%20crypto%20security%20PKI%20encryption.jpg"
+        "titulo": "U.S. CISA adds Rejetto HTTP File Server and TYPO3 CMS flaws to its Known Exploited Vulnerabilities catalog",
+        "fonte": "Securityaffairs.com",
+        "autor": "Pierluigi Paganini",
+        "data": "2026-12-01",
+        "url": "https://securityaffairs.com/204439/security/u-s-cisa-adds-rejetto-http-file-server-and-typo3-cms-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+        "resumo": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds HTTP File Server and TYPO3 CMS flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following HTTP File Server and TY…",
+        "imagem": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg"
     },
     {
-        "titulo": "Anthropic Preparing Announcement About Its Encryption Discovery",
-        "fonte": "Futurism",
-        "autor": "Victor Tangermann",
-        "data": "2026-11-30",
-        "url": "https://futurism.com/future-society/anthropic-announcement-encryption-discovery",
-        "resumo": "Rumors about AI tech that could break widely used encryption standards have been running wild. Anthropic&#x27;s announcement may be unrelated.",
-        "imagem": "https://futurism.com/wp-content/uploads/2026/11/anthropic-announcement-encryption-discovery.jpg?w=1200"
+        "titulo": "Cobalt pairs AI scanning with expert validation between scheduled pentests",
+        "fonte": "Help Net Security",
+        "autor": "Industry News",
+        "data": "2026-12-01",
+        "url": "https://www.helpnetsecurity.com/2026/12/01/cobalt-continuous-pentest/",
+        "resumo": "Cobalt has launched Cobalt Continuous Pentest, available now in early access, with general availability planned for Q1 2027. The new offering delivers continuous offensive security testing for an organization’s most critical and frequently updated application…",
+        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp"
     },
     {
-        "titulo": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+        "titulo": "Typo3 CMS Vulnerability Exploited in Attacks",
         "fonte": "Securityweek.com",
         "autor": "Ionut Arghire",
-        "data": "2026-11-30",
-        "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
-        "resumo": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server. The post ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
-        "imagem": "https://www.securityweek.com/wp-content/uploads/2026/10/php-exploit-code.webp"
-    },
-    {
-        "titulo": "Anthropic Postpones New AI Model to Make Safety Enhancements",
-        "fonte": "pymnts.com",
-        "autor": "PYMNTS",
-        "data": "2026-11-30",
-        "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-postpones-new-ai-model-to-make-safety-enhancements/",
-        "resumo": "Anthropic is delaying its next artificial intelligence (AI) model to make safety improvements. Dario Amodei, CEO of the newly-public company, announced the delay of “at least” six weeks on the Anthropic blog Monday (Nov. 30). “A six-week delay is very substan…",
-        "imagem": "https://www.pymnts.com/wp-content/uploads/2026/11/Anthropic.jpeg"
-    },
-    {
-        "titulo": "Anthropic Prepares Post-Quantum Encryption Report as Dario Amodei Urges AI Guardrails",
-        "fonte": "pymnts.com",
-        "autor": "PYMNTS",
-        "data": "2026-11-30",
-        "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-prepares-post-quantum-encryption-report-dario-amodei-urges-ai-guardrails/",
-        "resumo": "Anthropic plans to announce as soon as late Monday (Nov. 30) some findings around the security of post-quantum encryption, Reuters reported Monday, citing unnamed sources. There has been speculation for days that Anthropic has found a significant vulnerabilit…",
-        "imagem": "https://www.pymnts.com/wp-content/uploads/2026/06/Anthropic.jpeg"
-    },
-    {
-        "titulo": "Rumors of an Apocalyptic Cryptography Vulnerability at a Top AI Lab Gain Traction as German Cybersecurity Agency Warns RSA May Have Been Cracked",
-        "fonte": "Futurism",
-        "autor": "Victor Tangermann",
-        "data": "2026-11-30",
-        "url": "https://futurism.com/future-society/rumors-cryptography-vulnerability-ai-lab-rsa",
-        "resumo": "This could have enormous implications. The post Rumors of an Apocalyptic Cryptography Vulnerability at a Top AI Lab Gain Traction as German Cybersecurity Agency Warns RSA May Have Been Cracked appeared first on Futurism.",
-        "imagem": "https://futurism.com/wp-content/uploads/2026/11/rumors-cryptography-vulnerability-ai-lab-rsa.jpg?w=1200"
-    },
-    {
-        "titulo": "Anthropic to make announcement about AI and the future of internet security — after days of panicked rumors",
-        "fonte": "New York Post",
-        "autor": "Reuters",
-        "data": "2026-11-30",
-        "url": "https://nypost.com/2026/11/30/tech/anthropic-to-make-announcement-about-ai-and-the-future-of-internet-security-after-days-of-panicked-rumors/",
-        "resumo": "AI firm Anthropic is set to announce a potential vulnerability in post-quantum encryption.",
-        "imagem": "https://nypost.com/wp-content/uploads/sites/2/2026/11/crop-42244683_deec34.jpg?quality=75&strip=all&w=1200"
+        "data": "2026-12-01",
+        "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+        "resumo": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
+        "imagem": "https://www.securityweek.com/wp-content/uploads/2025/09/AI_Jailbreak-LLM.jpeg"
     }
 ]
