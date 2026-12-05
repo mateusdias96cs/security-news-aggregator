@@ -1,182 +1,182 @@
 [
     {
-        "titulo": "Aikido quadruples its valuation to $4B, becoming Europe&#x27;s most valuable cybersecurity startup | TechCrunch",
-        "fonte": "TechCrunch",
-        "autor": "Jagmeet Singh",
-        "data": "2026-12-03",
-        "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-        "resumo": "Aikido quadruples its valuation to $4B, becoming Europe&#x27;s most valuable cybersecurity startup | TechCrunchtechcrunch.com",
-        "imagem": "https://techcrunch.com/wp-content/uploads/2026/12/Aikido-founders.jpg?resize=1200,800"
+        "titulo": "Woolworths Confirms Breach of Database With 14 Million Customer Records",
+        "fonte": "HackRead",
+        "autor": "Deeba Ahmed",
+        "data": "2026-12-04",
+        "url": "https://hackread.com/woolworths-database-breach-14m-customer-records/",
+        "resumo": "Woolworths confirms breach of a database holding about 14 million Australian customer and member records. The number affected is still being assessed.",
+        "imagem": "https://hackread.com/wp-content/uploads/2026/12/woolworths-database-breach-14m-customer-records.jpg"
     },
     {
-        "titulo": "NSA Urges &#x27;Immediate Transition to Post-Quantum Cryptography.&#x27; Big Tech Firms Say They&#x27;re On It",
-        "fonte": "PCMag.com",
-        "autor": "Rob Pegoraro",
-        "data": "2026-12-03",
-        "url": "https://uk.pcmag.com/ai/168866/nsa-urges-immediate-transition-to-post-quantum-cryptography-big-tech-firms-say-theyre-on-it",
-        "resumo": "It looks like an AI model found vulnerabilities in some widely used encryption standards, but whoever knows the details isn’t sharing them yet. Something has the National Security Agency spooked enough about the longer-term security of some widely deployed en…",
-        "imagem": "https://sm.pcmag.com/pcmag_uk/news/n/nsa-urges-/nsa-urges-immediate-transition-to-post-quantum-cryptography_cwtf.jpg"
+        "titulo": "This Week In Security: Air Force Cloud Breach, 1Password Hacked, usb2shell, Crypto Bombshells",
+        "fonte": "Hackaday",
+        "autor": "Mike Kershaw",
+        "data": "2026-12-04",
+        "url": "https://hackaday.com/2026/12/04/this-week-in-security-air-force-cloud-breach-1password-hacked-usb2shell-crypto-bombshells/",
+        "resumo": "Last week we wrapped up a bad month for federal networks, and the holiday weekend didn’t slow things down. Reuters reports that attackers have breached Cloud One, the Air Force’s …read more",
+        "imagem": "https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg"
     },
     {
-        "titulo": "The Encryption Clock Is Ticking: AI Just Changed the Economics of Supply Chain Cybersecurity",
-        "fonte": "Logisticsviewpoints.com",
-        "autor": "Jim Frazer",
-        "data": "2026-12-03",
-        "url": "https://logisticsviewpoints.com/2026/12/03/the-encryption-clock-is-ticking-ai-just-changed-the-economics-of-supply-chain-cybersecurity/",
-        "resumo": "The NSA’s encryption warning exposes new risks for industrial automation, autonomous AI agents and supply chain infrastructure. The post The Encryption Clock Is Ticking: AI Just Changed the Economics of Supply Chain Cybersecurity appeared first on Logistics V…",
-        "imagem": "https://logisticsviewpoints.com/wp-content/uploads/2026/12/nsa2.jpg"
+        "titulo": "DoorDash Hit by AI Attack, Customer Data Breached",
+        "fonte": "Infosecurity Magazine",
+        "autor": "James Coker",
+        "data": "2026-12-04",
+        "url": "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/",
+        "resumo": "Food delivery giant DoorDash said customer contact details and some delivery information was accessed after attackers use AI tools to gain initial access",
+        "imagem": "https://assets.infosecurity-magazine.com/webpage/og/4e0c1383-e1b1-4c02-aafa-3229cc73d42e.jpg"
     },
     {
-        "titulo": "Codex&#x27;s Daybreak plugin needs no approval for standard scans",
-        "fonte": "Sulat.com",
-        "autor": "JP Caparas",
-        "data": "2026-12-03",
-        "url": "https://news.sulat.com/2026/11/30/codex-daybreak-plugin/",
-        "resumo": "OpenAI&#x27;s updated Daybreak page says the plugin in Codex needs no approval for standard repository scans, while Daybreak Blue and Red still do. I ran the tooling on a small Laravel app.",
-        "imagem": "https://news.sulat.com/sulat-og/13746.png/?v=1796008284"
-    },
-    {
-        "titulo": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
-        "fonte": "Help Net Security",
-        "autor": "Zeljka Zorz",
-        "data": "2026-12-03",
-        "url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/",
-        "resumo": "JetBrains has fixed a critical authentication bypass vulnerability (CVE-2026-136858) in TeamCity On-Premises that allows unauthenticated attackers to impersonate legitimate build agents. Successful exploitation could allow them to intercept builds, access the…",
-        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2026/05/12133221/teamcity-glow-1500.webp"
-    },
-    {
-        "titulo": "UK tells public services to stop paying the ransomware racket",
+        "titulo": "AI-wielding crooks help themselves to DoorDash user data",
         "fonte": "Theregister.com",
-        "autor": "Connor Jones",
-        "data": "2026-12-03",
-        "url": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
-        "resumo": "Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses",
-        "imagem": "https://image.theregister.com/248400.webp?width=1200"
+        "autor": "Carly Page",
+        "data": "2026-12-04",
+        "url": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
+        "resumo": "Delivery giant turns the same technology against intruders, but won&#x27;t say how many people were affected",
+        "imagem": "https://image.theregister.com/5314698.webp?width=1200"
     },
     {
-        "titulo": "Is DFIR work vanishing/on &quot;life support&quot;?",
-        "fonte": "Blogger.com",
-        "autor": "Unknown",
-        "data": "2026-12-03",
-        "url": "https://www.blogger.com/browser-not-supported/?ref=/comment/fullpage/post/9518042/2275589773458392825",
-        "resumo": "Sem resumo",
-        "imagem": ""
+        "titulo": "‘There is real pressure’: Irish teams defend ‘virtual State’ in Nato’s biggest cyber drills",
+        "fonte": "The Irish Times",
+        "autor": "Daniel McLaughlin",
+        "data": "2026-12-04",
+        "url": "https://www.irishtimes.com/world/europe/2026/12/04/there-is-real-pressure-irish-teams-defend-virtual-state-in-natos-biggest-cyber-drills/",
+        "resumo": "AI fears swirl as 1,800 military personnel and civilians from 34 countries fight nation-specific online threats",
+        "imagem": "https://www.irishtimes.com/resizer/v2/EB4AJ22JZ5DTFMRKBMS533CGTA.jpg?auth=5df2d68a8255d195801741b1a685854334d42f67729f91cd15e0960652b99a3a&smart=true&width=1600&height=900"
     },
     {
-        "titulo": "pCloud Pass breach reached deeper than first disclosed",
-        "fonte": "Help Net Security",
-        "autor": "Sinisa Markovic",
-        "data": "2026-12-03",
-        "url": "https://www.helpnetsecurity.com/2026/12/03/pcloud-pass-breach-encrypted-vault-data/",
-        "resumo": "Encrypted copies of users’ vault data were exposed in last week’s cyberattack on pCloud Pass, the Swiss-based cloud storage service has confirmed. pCloud disclosed the new details in an email to customers, which follows the company’s initial disclosure on Nov…",
-        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2026/05/28101246/data-breach-red.webp"
+        "titulo": "Aikido Security raises 370 million at 4 billion valuation",
+        "fonte": "Itdaily.com",
+        "autor": "Katrien Duchène",
+        "data": "2026-12-04",
+        "url": "https://itdaily.com/news/business/aikido-security-370-million-series-c/",
+        "resumo": "Aikido Security raises 370 million dollars at a valuation of 4 billion dollars and invests in cloud, endpoints and workforce security.",
+        "imagem": "https://itdaily.com/wp-content/uploads/Aikido-Series-C.jpg"
     },
     {
-        "titulo": "You may be shopping on a genuine website and still get hacked: Researchers find malware on 953 online stores",
+        "titulo": "A week after Elon Musk &#x27;heard&#x27; AI cracked the code protecting banks, the US government confirmed AI found security flaws; now Musk says: There is no immediate risk to your bank account or...",
         "fonte": "The Times of India",
         "autor": "TOI Tech Desk",
-        "data": "2026-12-03",
-        "url": "https://timesofindia.indiatimes.com/technology/tech-news/you-may-be-shopping-on-a-genuine-website-and-still-get-hacked-researchers-find-malware-on-953-online-stores/articleshow/136410700.cms",
-        "resumo": "Researchers have discovered malicious code injected into 953 online stores, mainly targeting Magento e-commerce platforms. The attackers utilized visitor fingerprinting to identify when to deliver harmful scripts effectively. In March 2026, vulnerabilities in…",
-        "imagem": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136410923/136410923.jpg"
+        "data": "2026-12-04",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/a-week-after-elon-musk-heard-ai-cracked-the-code-protecting-banks-the-us-government-confirmed-ai-found-security-flaws-now-musk-says-there-is-no-immediate-risk-to-your-bank-account-or-/articleshow/136453351.cms",
+        "resumo": "Elon Musk now says there is no immediate risk to bank accounts or cryptocurrency from AI-driven encryption flaws, days after amplifying a rumour that AI had cracked RSA-2048. The US government confirmed AI found weaknesses in some cryptography, as Anthropic r…",
+        "imagem": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136453389/136453389.jpg"
     },
     {
-        "titulo": "Arms export hack may have been aimed at mapping Canada&#x27;s defence industry: experts",
-        "fonte": "CBC News",
-        "autor": "Murray Brewster",
-        "data": "2026-12-03",
-        "url": "https://www.cbc.ca/news/politics/hack-arms-exports-canada-russia-ukraine-9.7445468",
-        "resumo": "Behind the novelty of an AI-enabled cyberattack on Canada&#x27;s arms export system lies a more troubling possibility. Intelligence and defence experts say the breach may have been a reconnaissance operation, giving a foreign adversary insight into Canada&#x27;s defenc…",
-        "imagem": "https://i.cbc.ca/ais/b81f5dcd-fa73-4db2-9801-5b155c33bd7a,1796253876107/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C445%2C5976%2C3361%29%3B"
+        "titulo": "Bitcoin tests $50,000: What&#x27;s behind the crash, who is gaining and the road ahead",
+        "fonte": "Economictimes.com",
+        "autor": "Agencies",
+        "data": "2026-12-04",
+        "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/bitcoin-tests-50000-whats-behind-the-crash-who-is-gaining-and-the-road-ahead/btc-in-the-doldrums/slideshow/136453913.cms",
+        "resumo": "Bitcoin extended its crash, testing the $50,000 level on Friday for the first time since August 2024, wiping $100 billion off the global crypto market. The flagship cryptocurrency plummeted nearly 15% in just 48 hours as investors&#x27; fears over crypto&#x27;s vulnera…",
+        "imagem": "https://img.etimg.com/thumb/msid-136453913,width-1200,height-900,overlay-etmarkets/slideshow.jpg"
     },
     {
-        "titulo": "Belgium’s Aikido Security raises $370M at $4B valuation for AI cyber defence",
-        "fonte": "The Next Web",
-        "autor": "Ana-maria Stanciuc",
-        "data": "2026-12-03",
-        "url": "https://thenextweb.com/news/aikido-security-370m-series-c-4-billion",
-        "resumo": "The Ghent company’s valuation with $370M Series C round has quadrupled since January, as AI cuts the gap between disclosure and exploitation to hours.",
-        "imagem": "https://media.thenextweb.com/2026/12/aikido-five-cofounders-stools-tv-studio.jpg"
-    },
-    {
-        "titulo": "Aikido’s $370 million raise backs a push to get security fixes into production faster",
-        "fonte": "Help Net Security",
-        "autor": "Industry News",
-        "data": "2026-12-03",
-        "url": "https://www.helpnetsecurity.com/2026/12/03/aikido-security-370-million-funding/",
-        "resumo": "Aikido Security has raised $370 million in Series C funding at a $4 billion valuation. The pre-emptive round was led by existing investor PSG Equity, quadrupling Aikido’s valuation since its DST Global-led Series B earlier this year. Participation came from n…",
-        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp"
-    },
-    {
-        "titulo": "Warren Buffett&#x27;s Last Lesson: Irreplaceability Is a Single Point of Failure",
-        "fonte": "hackernoon.com",
-        "autor": "Denys Tsvaig",
-        "data": "2026-12-03",
-        "url": "https://hackernoon.com/warren-buffetts-last-lesson-irreplaceability-is-a-single-point-of-failure",
-        "resumo": "Warren Buffett&#x27;s principles read like secure system design. His last lesson: an irreplaceable leader is a single point of failure for any company or state.",
-        "imagem": "https://hackernoon.imgix.net/images/GwlxHSudjFXp2j21DJ7mg0SknSK2-gkd3qht.png"
-    },
-    {
-        "titulo": "Enterprise ransom demands nearly double with median hitting $2 million",
-        "fonte": "Help Net Security",
-        "autor": "Anamarija Pogorelec",
-        "data": "2026-12-03",
-        "url": "https://www.helpnetsecurity.com/2026/12/03/sophos-enterprise-ransomware-recovery-report/",
-        "resumo": "Enterprises recovered from ransomware faster for the second year in a row, and more used backups to restore encrypted data. Attackers encrypted data in more than half of enterprise incidents, according to Sophos’s The State of Ransomware in Enterprise 2026 re…",
-        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2024/08/21131914/ransomare-threat-1.webp"
-    },
-    {
-        "titulo": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-        "fonte": "Sans.edu",
-        "autor": "",
-        "data": "2026-12-03",
-        "url": "https://isc.sans.edu/diary/33546",
-        "resumo": "&amp;&amp;#x23;x26;&amp;#x23;x5b;This is a Guest Diary by Trevor Renner, an ISC intern as part of the SANS.edu Bachelor&amp;&amp;#x23;x26;&amp;#x23;39;s Degree in Applied Cybersecurity (BACS) program &amp;&amp;#x23;x26;&amp;#x23;x5b;1].",
-        "imagem": "https://isc.sans.edu/diaryimages/images/2026-12-03_figure1.PNG"
-    },
-    {
-        "titulo": "Shrinking platform teams swap million-alert days for root causes delivered in minutes",
-        "fonte": "SiliconANGLE News",
-        "autor": "Ryan Stevens",
-        "data": "2026-12-02",
-        "url": "https://siliconangle.com/2026/12/02/incident-command-shifts-ai-agents-alert-floods-grow-awsreinvent/",
-        "resumo": "Cloud estates are growing faster than the teams that run them, and the old bridge-call model of incident command is starting to break. AI site reliability engineering agents now aim to take the first seat in that room. Platform teams have long wired together …",
-        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/IMG_7571-scaled.jpg"
-    },
-    {
-        "titulo": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-        "fonte": "BleepingComputer",
-        "autor": "Lawrence Abrams",
-        "data": "2026-12-02",
-        "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-        "resumo": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
-        "imagem": "https://www.bleepstatic.com/content/hl-images/2025/10/23/AI-2.jpg"
-    },
-    {
-        "titulo": "Trade group urges lawmakers to preserve access to open-weight AI models",
-        "fonte": "Nextgov",
-        "autor": "Grace Dille",
-        "data": "2026-12-02",
-        "url": "https://www.nextgov.com/artificial-intelligence/2026/12/trade-group-urges-lawmakers-preserve-access-open-weight-ai-models/417508/",
-        "resumo": "The Business Software Alliance said the benefits of open-weight AI models, including lower AI costs, are realized across industry sectors.",
-        "imagem": "https://cdn.nextgov.com/media/img/cd/2026/12/02/GettyImages_2307193424/route-fifty-lead-image.jpg?1796223973"
-    },
-    {
-        "titulo": "Java4Shell (CVE-2026-114938): what security teams need to check right now",
+        "titulo": "Zimbra Flaws Let Attackers Hijack Mailboxes and Bypass Password Resets",
         "fonte": "Securityaffairs.com",
         "autor": "Pierluigi Paganini",
-        "data": "2026-12-02",
-        "url": "https://securityaffairs.com/204548/security/java4shell-cve-2026-114938-what-security-teams-need-to-check-right-now.html",
-        "resumo": "Java4Shell exposes OpenJDK runtimes to remote code execution, putting applications like Jenkins and Confluence at risk. Security teams know which versions of Jenkins and Confluence they run. But do they know which Java runtime sits underneath? That question h…",
-        "imagem": "https://securityaffairs.com/wp-content/uploads/2026/12/Gemini_Generated_Image_h00oquh00oquh00o-e1796223822797.jpg"
+        "data": "2026-12-04",
+        "url": "https://securityaffairs.com/204630/hacking/zimbra-flaws-let-attackers-hijack-mailboxes-and-bypass-password-resets.html",
+        "resumo": "Zimbra flaws let attackers hijack mailboxes, manipulate calendars and retain access after password resets, with five vulnerabilities still unpatched. Attackers can retain access to Zimbra mailboxes even after users change their passwords, while other flaws le…",
+        "imagem": "https://securityaffairs.com/wp-content/uploads/2021/07/zimbra.png"
     },
     {
-        "titulo": "Vulnerability Management for the AI Era: How Cisco Live Protect Helps FSI Keep Critical Infrastructure Secure",
-        "fonte": "Cisco.com",
-        "autor": "William Nellis",
-        "data": "2026-12-02",
-        "url": "https://blogs.cisco.com/cisco-devnet/vulnerability-management-for-the-ai-era-how-cisco-live-protect-helps-fsi-keep-critical-infrastructure-secure",
-        "resumo": "As AI accelerates vulnerability exploitation, financial institutions cannot wait for the next change window. Discover how Cisco Live Protect shields critical infrastructure in minutes with zero downtime or reboots.",
-        "imagem": "https://blogs.cisco.com/gcs/ciscoblogs/1/2026/12/7c1536ecd2766d763ea49e0592b358dab849f1e9-3334x1875-1.png"
+        "titulo": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+        "fonte": "Help Net Security",
+        "autor": "Sinisa Markovic",
+        "data": "2026-12-04",
+        "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
+        "resumo": "Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis’ backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns. “Exploitation of this vulnerability has been detected in the wild in limited, targete…",
+        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2026/09/16095710/acronis-1500.webp"
+    },
+    {
+        "titulo": "What is ARTEX and why is the AI-powered hacking tool such a threat?",
+        "fonte": "Abcnews.com",
+        "autor": "Matthew Glasser",
+        "data": "2026-12-04",
+        "url": "https://abcnews.com/US/artex-ai-powered-hacking-tool-threat/story?id=138653403",
+        "resumo": "ARTEX automates hacking, even for people with minimal computer skills, and significantly speeds up attacks on computer systems.",
+        "imagem": "https://i.abcnewsfe.com/a/0dd0d910-ed4b-4042-a250-3e3f865ef105/hands-on-keyboard-rf-gty-jc-200324_hpMain_13_16x9.jpg?w=1600"
+    },
+    {
+        "titulo": "DoorDash says hackers used AI tools to access customers’ home addresses and contact details: Here’s what the company says was exposed",
+        "fonte": "The Times of India",
+        "autor": "TOI Tech Desk",
+        "data": "2026-12-04",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/doordash-says-hackers-used-ai-tools-to-access-customers-home-addresses-and-contact-details-heres-what-the-company-says-was-exposed/articleshow/136446498.cms",
+        "resumo": "DoorDash recently reported a data breach where hackers accessed customer information, including names and email addresses. The company confirmed that passwords and payment details remained secure during the incident. After discovering the breach last month, D…",
+        "imagem": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136446605/136446605.jpg"
+    },
+    {
+        "titulo": "Hackers exploit new Acronis Backup vulnerability in the wild",
+        "fonte": "BleepingComputer",
+        "autor": "Sergiu Gatlan",
+        "data": "2026-12-04",
+        "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+        "resumo": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/04/Acronis.jpg"
+    },
+    {
+        "titulo": "AI-powered cyberattacks: What India can learn from Canada&#x27;s government security warning",
+        "fonte": "The Times of India",
+        "autor": "Mahendra Yadav",
+        "data": "2026-12-04",
+        "url": "https://timesofindia.indiatimes.com/technology/aiq/ai-powered-cyberattacks-what-india-can-learn-from-canadas-government-security-warning/articleshow/136437403.cms",
+        "resumo": "India&#x27;s digital public infrastructure is under increasing threat from sophisticated cyberattacks utilizing artificial intelligence. To bolster cyber defences, proactive steps like network segmentation and continuous vulnerability assessments are essential. Go…",
+        "imagem": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136437432/136437432.jpg"
+    },
+    {
+        "titulo": "DoorDash discloses data breach caused by AI-powered cyberattack",
+        "fonte": "BleepingComputer",
+        "autor": "Lawrence Abrams",
+        "data": "2026-12-04",
+        "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+        "resumo": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company&#x27;s systems and steal customer information. [...]",
+        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/03/doordash.jpg"
+    },
+    {
+        "titulo": "Assess your post-quantum readiness with Tenable One",
+        "fonte": "Tenable.com",
+        "autor": "Lucas Tamagna-Darr",
+        "data": "2026-12-03",
+        "url": "https://www.tenable.com/blog/assess-your-post-quantum-readiness-with-tenable-one",
+        "resumo": "To migrate your systems to quantum-resistant cryptography, you first need to know where your quantum-vulnerable systems and data live. This blog walks you through how to use Tenable One to inventory your cryptography footprint across your IT and cloud environ…",
+        "imagem": "https://www.tenable.com/sites/default/files/images/articles/Assess%20your%20post-quantum%20readiness%20with%20Tenable%20One.png"
+    },
+    {
+        "titulo": "Application security firm Aikido raises $370M at $4B as Method raises $140M at $1.4B",
+        "fonte": "SiliconANGLE News",
+        "autor": "Duncan Riley",
+        "data": "2026-12-03",
+        "url": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/",
+        "resumo": "Application security company Aikido Security BV and cyber operations startup Method Security Inc. today announced separate funding rounds totaling $510 million, with Aikido raising $370 million at a $4 billion valuation and Method raising $140 million at a $1…",
+        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/methodsecurityfounders-scaled.jpg"
+    },
+    {
+        "titulo": "Theoretically We Are All Safe (or in Danger) - PSW #955",
+        "fonte": "Libsyn.com",
+        "autor": "",
+        "data": "2026-12-03",
+        "url": "https://sites.libsyn.com/18678/theoretically-we-are-all-safe-or-in-danger-psw-955",
+        "resumo": "In the security news: Vulnerability database challenges Apache’s memory race AI agents face the sandbox test NFS 2 root ARTEX gets hacked back PXE ICMP RCE details Backdoored LoRA models …",
+        "imagem": "http://assets.libsyn.com/content/209595724?height=250&width=250&overlay=true"
+    },
+    {
+        "titulo": "AI-accelerated attacks shrink a company takeover to four hours",
+        "fonte": "SiliconANGLE News",
+        "autor": "Ryan Stevens",
+        "data": "2026-12-03",
+        "url": "https://siliconangle.com/2026/12/03/ai-accelerated-attacks-shrink-company-takeover-four-hours-awsreinvent/",
+        "resumo": "AI-accelerated attacks are collapsing the window between a vulnerability’s discovery and its exploitation from weeks to hours. That compression leaves traditional patch cycles a step behind adversaries that now automate everything from reconnaissance to intru…",
+        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/IMG_8598-scaled.jpg"
+    },
+    {
+        "titulo": "AI discovers potential weakness in post-quantum encryption standards",
+        "fonte": "Digital Journal",
+        "autor": "Dr Tim Sandle",
+        "data": "2026-12-03",
+        "url": "https://www.digitaljournal.com/article/ai-discovers-potential-weakness-in-post-quantum-encryption-standards/",
+        "resumo": "Artificial intelligence (AI) is beginning to challenge some of the mathematical assumptions upon which modern cybersecurity depends. The latest development comes from Anthropic, whose Claude AI models have identified a theoretical method of attacking mathemat…",
+        "imagem": "https://www.digitaljournal.com/wp-content/uploads/2023/07/quantum1.jpg"
     }
 ]
