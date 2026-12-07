@@ -1,5 +1,131 @@
 [
     {
+        "titulo": "FBI Warns AI Hackers Can Break Into Networks in Under 3 Hours as America’s Cybersecurity Crisis Grows",
+        "fonte": "Activistpost.com",
+        "autor": "",
+        "data": "2026-12-06",
+        "url": "https://activistpost.com/fbi-warns-ai-hackers-can-break-into-networks-in-under-3-hours-as-americas-cybersecurity-crisis-grows/",
+        "resumo": "As America’s banking systems, airlines, and even the NSA’s classified communications network struggle with major disruptions, the FBI is warning that hackers are now using artificial intelligence to break into computer networks at speeds that were almost unim…",
+        "imagem": "https://activistpost.com/wp-content/uploads/2026/12/ai-driven-cyberattacks-autonomous-hackers-critical-infrastructure-outages-6840-323f4f6b-original-1024x687.jpg"
+    },
+    {
+        "titulo": "Beacon",
+        "fonte": "Kitploit.com",
+        "autor": "",
+        "data": "2026-12-06",
+        "url": "https://kitploit.com/en/tools/gitlab/roxanne_ardary/beacon",
+        "resumo": "Open-source antivirus and security platform specification with real-time malware detection, AI-assisted threat analysis, ransomware protection, phishing defense, and forensic incident reporting.",
+        "imagem": "https://assets.kitploit.com/production/public/tools/62077/0a482d41689cc7485b067f1c53c8cd540a06ca6bed69d5894607e1024851948d-social-v1.webp"
+    },
+    {
+        "titulo": "Monash IVF data breach exposes fertility, patient data",
+        "fonte": "BleepingComputer",
+        "autor": "Bill Toulas",
+        "data": "2026-12-06",
+        "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+        "resumo": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/04/monash.jpg"
+    },
+    {
+        "titulo": "DoorDash data breach exposes personal info in AI attack",
+        "fonte": "Fox News",
+        "autor": "Tessa Hoyos",
+        "data": "2026-12-06",
+        "url": "https://www.foxnews.com/tech/doordash-data-breach-exposes-personal-info-ai-attack",
+        "resumo": "DoorDash says hackers used AI tools to access customer contact info, and experts warn the data breach could fuel convincing phishing scams targeting users.",
+        "imagem": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/doordash-delivery.jpg"
+    },
+    {
+        "titulo": "Cyberattack on Greek government systems ongoing as official urges users to change Taxisnet passwords",
+        "fonte": "Protothema.gr",
+        "autor": "Αλεξία Αμβράζη",
+        "data": "2026-12-06",
+        "url": "https://en.protothema.gr/2026/12/06/cyberattack-on-greek-government-systems-ongoing-as-official-urges-users-to-change-taxisnet-passwords/",
+        "resumo": "The attackers remain unidentified as officials work to keep government systems running and protect citizens’ data, while more public services are set to introduce two-factor authentication in the coming days The post Cyberattack on Greek government systems on…",
+        "imagem": "https://en.protothema.gr/wp-content/uploads/2026/12/maketa-hacker1.webp"
+    },
+    {
+        "titulo": "I&#x27;m an ex-cybercriminal. Here&#x27;s what hackers like me count on you not doing in the age of AI.",
+        "fonte": "Business Insider",
+        "autor": "Agnes Applegate",
+        "data": "2026-12-06",
+        "url": "https://www.businessinsider.com/im-ex-cybercriminal-what-ai-era-hackers-hope-youll-skip-2026-12",
+        "resumo": "Ex-cybercriminal Brett Shannon Johnson explains how AI helps scammers move faster — and shares ways businesses can protect themselves against risks.",
+        "imagem": "https://i.insider.com/6b1318061565447b48ed18d2?width=1200&format=jpeg"
+    },
+    {
+        "titulo": "Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast",
+        "fonte": "Help Net Security",
+        "autor": "",
+        "data": "2026-12-06",
+        "url": "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/",
+        "resumo": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents In this Help Net Security interview, René Christian Gehlen, CISO for the City of Zürich, e…",
+        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2023/07/16184227/week-in-review.jpg"
+    },
+    {
+        "titulo": "Why AI has accelerated the race towards post-quantum cryptography",
+        "fonte": "BusinessLine",
+        "autor": "Sindhu Hariharan",
+        "data": "2026-12-06",
+        "url": "https://www.thehindubusinessline.com/blexplainer/why-ai-has-accelerated-the-race-towards-post-quantum-cryptography/article71783385.ece",
+        "resumo": "US authorities have clarified that recent AI discoveries do not pose an immediate and widespread threat to existing cryptography and only stress the need for faster modernisation of digital infrastructure",
+        "imagem": "https://bl-i.thgim.com/public/incoming/3bp1yq/article71735954.ece/alternates/LANDSCAPE_1200/PO01_BS_AI.jpg"
+    },
+    {
+        "titulo": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+        "fonte": "CNBC",
+        "autor": "Elsa Ohlen",
+        "data": "2026-12-06",
+        "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+        "resumo": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
+        "imagem": "https://image.cnbcfm.com/api/v1/image/106576205-1591994034788tempuslab_2018.jpg?v=1776442423&w=1200&h=675"
+    },
+    {
+        "titulo": "DoorDash Reports AI-Assisted Data Breach Affecting User Contact Information",
+        "fonte": "Naturalnews.com",
+        "autor": "Edison Reed",
+        "data": "2026-12-06",
+        "url": "https://www.naturalnews.com/2026-12-06-doordash-reports-ai-data-breach-user-info.html",
+        "resumo": "DoorDash Inc. said unauthorized actors used artificial intelligence (AI) tools to gain access to information about its users during a five-week period, according to a notice the company posted on its help center. The food delivery company said it discovered t…",
+        "imagem": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/doordash-data-breach-ai-assisted-cyberattack-contact-information-leak-7755-d4bc634f-original.jpg"
+    },
+    {
+        "titulo": "Is America Ready For CyberWar?",
+        "fonte": "Americanthinker.com",
+        "autor": "",
+        "data": "2026-12-06",
+        "url": "https://www.americanthinker.com/articles/2026/12/is-america-ready-for-cyberwar/",
+        "resumo": "Photo Credit: Defense Visual Information Distribution ServiceBy Julio RiveraThe Trump administration has an opportunity to make American technological leadership and cybersecurity resilience central components of its national-security agenda.",
+        "imagem": "https://images.americanthinker.com/0c/0c7abtclrxhsxqbs0vvg_1200.jpg"
+    },
+    {
+        "titulo": "Systems Are Failing Faster — Why Preparedness Beats Panic",
+        "fonte": "Activistpost.com",
+        "autor": "",
+        "data": "2026-12-05",
+        "url": "https://activistpost.com/systems-are-failing-faster-why-preparedness-beats-panic/",
+        "resumo": "Systems Are Failing Faster I keep getting asked the same question in emails, on social media, and in many interviews: is a giant AI cyberattack about to take down everything at once? My answer has not changed. No. The big one is a distraction. Complex systems…",
+        "imagem": "https://activistpost.com/wp-content/uploads/2026/11/Tent-Night-Camping-1024x577.jpg"
+    },
+    {
+        "titulo": "Mixpanel discloses new security breach impacting customers",
+        "fonte": "BleepingComputer",
+        "autor": "Lawrence Abrams",
+        "data": "2026-12-05",
+        "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+        "resumo": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/05/mixpanel-header.jpg"
+    },
+    {
+        "titulo": "&#x27;No need to panic&#x27; (just yet) over unusual warning from AI companies about encryption, says expert",
+        "fonte": "TheJournal.ie",
+        "autor": "Diarmuid Pepper",
+        "data": "2026-12-05",
+        "url": "https://www.thejournal.ie/irish-cybersecurity-expert-says-not-to-panic-over-encryption-but-warns-of-rocky-18-months-ahead-7247062-Dec2026/",
+        "resumo": "The US National Security Agency pointed to unspecified discoveries by leading AI companies that pose ‘a significant threat to systems ​protecting sensitive information’.",
+        "imagem": "https://img2.thejournal.ie/article/7247062/river/?height=400&version=7248326"
+    },
+    {
         "titulo": "In the wreckage of Crypto, a warning for Wall Street’s tech boom",
         "fonte": "Bloomberg",
         "autor": "Bloomberg",
@@ -52,122 +178,5 @@
         "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
         "resumo": "The U.S. government says AI labs have found weaknesses in some of the encryption we all rely on, but it won&#x27;t say which ones, and the experts who could explain are staying quiet.",
         "imagem": ""
-    },
-    {
-        "titulo": "In the wreckage of crypto, a warning for Wall Street’s tech boom",
-        "fonte": "Economictimes.com",
-        "autor": "Bloomberg",
-        "data": "2026-12-05",
-        "url": "https://m.economictimes.com/markets/us-stocks/news/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/articleshow/136471398.cms",
-        "resumo": "Wall Street is currently experiencing a downturn in technology stocks as fresh concerns about artificial intelligence arise. Investors are cautious about the potential profitability of AI investments and the recent decline in cryptocurrency prices. Market ana…",
-        "imagem": "https://img.etimg.com/thumb/msid-136471516,resizemode-4,width-1200,height-900,imgsize-100952,overlay-etmarkets/articleshow.jpg"
-    },
-    {
-        "titulo": "Attackers batter open source medical record system a day after bugs disclosed",
-        "fonte": "Theregister.com",
-        "autor": "Jessica Lyons",
-        "data": "2026-12-04",
-        "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
-        "resumo": "If you use OpenEMR, update to the latest fixed version ASAP",
-        "imagem": "https://image.theregister.com/5314814.webp?width=1200"
-    },
-    {
-        "titulo": "Binance warns Chrome flaw could expose Android users’ saved passwords",
-        "fonte": "Cointelegraph",
-        "autor": "Cointelegraph by Nate Kostar",
-        "data": "2026-12-04",
-        "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords",
-        "resumo": "Binance issued a security alert over outdated Chrome versions on Android that could allow attackers to steal saved login credentials without installing software.",
-        "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9198BB2H4D59K9J9C0MA3H7/hacking-access-attack-exploit-chrome.png"
-    },
-    {
-        "titulo": "U.S. CISA adds Acronis Backup flaw to its Known Exploited Vulnerabilities catalog",
-        "fonte": "Securityaffairs.com",
-        "autor": "Pierluigi Paganini",
-        "data": "2026-12-04",
-        "url": "https://securityaffairs.com/204669/hacking/u-s-cisa-adds-acronis-backup-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
-        "resumo": "U.S. CISA adds Acronis Backup vulnerability CVE-2026-87887 to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a Perforce Puppet Enterprise flaw, tracked as CVE-2026-87887 (CVSS score of 7.5),…",
-        "imagem": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg"
-    },
-    {
-        "titulo": "RBI asks banks, lenders to plug cybersecurity gaps",
-        "fonte": "Economictimes.com",
-        "autor": "ET Bureau",
-        "data": "2026-12-04",
-        "url": "https://m.economictimes.com/industry/banking/finance/banking/rbi-asks-banks-lenders-to-plug-cybersecurity-gaps/articleshow/136465066.cms",
-        "resumo": "&quot;This is a vulnerability that has been known, and we are asking entities to verify and confirm through auditors to ensure that such vulnerabilities do not exist,&quot; RBI deputy governor J Swaminathan said at the post-monetary policy press conference on Friday.",
-        "imagem": "https://img.etimg.com/thumb/msid-136465074,resizemode-4,width-1200,height-900,imgsize-812596,overlay-etmarkets/articleshow.jpg"
-    },
-    {
-        "titulo": "Post-quantum encryption upgrades could fall to cloud AI agents",
-        "fonte": "SiliconANGLE News",
-        "autor": "Jonathan Anthony",
-        "data": "2026-12-04",
-        "url": "https://siliconangle.com/2026/12/04/post-quantum-encryption-upgrades-could-fall-cloud-ai-agents-awsreinvent/",
-        "resumo": "Warnings that artificial intelligence could weaken today’s cryptography have turned post-quantum encryption from a long-range planning item into an urgent engineering job. The hard part is less the new math than the sheer number of systems that have to change…",
-        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Jeff-Wang-Clean.jpg"
-    },
-    {
-        "titulo": "Haryana tightens cyber safeguards to protect public funds from AI-driven attacks",
-        "fonte": "The Times of India",
-        "autor": "Manvir Saini",
-        "data": "2026-12-04",
-        "url": "https://timesofindia.indiatimes.com/city/chandigarh/haryana-tightens-cyber-safeguards-to-protect-public-funds-from-ai-driven-attacks/articleshow/136464776.cms",
-        "resumo": "Haryana orders cyber and financial audits to curb AI-driven payment fraud, mandate MFA, beneficiary controls and govt cloud migration; noncompliance may halt disbursements.",
-        "imagem": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-132864836/132864836.jpg"
-    },
-    {
-        "titulo": "Woolworths Confirms Breach of Database With 14 Million Customer Records",
-        "fonte": "HackRead",
-        "autor": "Deeba Ahmed",
-        "data": "2026-12-04",
-        "url": "https://hackread.com/woolworths-database-breach-14m-customer-records/",
-        "resumo": "Woolworths confirms breach of a database holding about 14 million Australian customer and member records. The number affected is still being assessed.",
-        "imagem": "https://hackread.com/wp-content/uploads/2026/12/woolworths-database-breach-14m-customer-records.jpg"
-    },
-    {
-        "titulo": "This Week In Security: Air Force Cloud Breach, 1Password Hacked, usb2shell, Crypto Bombshells",
-        "fonte": "Hackaday",
-        "autor": "Mike Kershaw",
-        "data": "2026-12-04",
-        "url": "https://hackaday.com/2026/12/04/this-week-in-security-air-force-cloud-breach-1password-hacked-usb2shell-crypto-bombshells/",
-        "resumo": "Last week we wrapped up a bad month for federal networks, and the holiday weekend didn’t slow things down. Reuters reports that attackers have breached Cloud One, the Air Force’s …read more",
-        "imagem": "https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg"
-    },
-    {
-        "titulo": "DoorDash Hit by AI Attack, Customer Data Breached",
-        "fonte": "Infosecurity Magazine",
-        "autor": "James Coker",
-        "data": "2026-12-04",
-        "url": "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/",
-        "resumo": "Food delivery giant DoorDash said customer contact details and some delivery information was accessed after attackers use AI tools to gain initial access",
-        "imagem": "https://assets.infosecurity-magazine.com/webpage/og/4e0c1383-e1b1-4c02-aafa-3229cc73d42e.jpg"
-    },
-    {
-        "titulo": "AI-wielding crooks help themselves to DoorDash user data",
-        "fonte": "Theregister.com",
-        "autor": "Carly Page",
-        "data": "2026-12-04",
-        "url": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
-        "resumo": "Delivery giant turns the same technology against intruders, but won&#x27;t say how many people were affected",
-        "imagem": "https://image.theregister.com/5314698.webp?width=1200"
-    },
-    {
-        "titulo": "‘There is real pressure’: Irish teams defend ‘virtual State’ in Nato’s biggest cyber drills",
-        "fonte": "The Irish Times",
-        "autor": "Daniel McLaughlin",
-        "data": "2026-12-04",
-        "url": "https://www.irishtimes.com/world/europe/2026/12/04/there-is-real-pressure-irish-teams-defend-virtual-state-in-natos-biggest-cyber-drills/",
-        "resumo": "AI fears swirl as 1,800 military personnel and civilians from 34 countries fight nation-specific online threats",
-        "imagem": "https://www.irishtimes.com/resizer/v2/EB4AJ22JZ5DTFMRKBMS533CGTA.jpg?auth=5df2d68a8255d195801741b1a685854334d42f67729f91cd15e0960652b99a3a&smart=true&width=1600&height=900"
-    },
-    {
-        "titulo": "Aikido Security raises 370 million at 4 billion valuation",
-        "fonte": "Itdaily.com",
-        "autor": "Katrien Duchène",
-        "data": "2026-12-04",
-        "url": "https://itdaily.com/news/business/aikido-security-370-million-series-c/",
-        "resumo": "Aikido Security raises 370 million dollars at a valuation of 4 billion dollars and invests in cloud, endpoints and workforce security.",
-        "imagem": "https://itdaily.com/wp-content/uploads/Aikido-Series-C.jpg"
     }
 ]
