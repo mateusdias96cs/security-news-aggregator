@@ -1,182 +1,182 @@
 [
     {
-        "titulo": "U.S. CISA adds Microsoft Exchange Server flaw to its Known Exploited Vulnerabilities catalog",
-        "fonte": "Securityaffairs.com",
-        "autor": "Pierluigi Paganini",
-        "data": "2026-12-07",
-        "url": "https://securityaffairs.com/204892/hacking/u-s-cisa-adds-microsoft-exchange-server-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
-        "resumo": "U.S. CISA adds Microsoft Exchange Server vulnerability CVE-2026-145693 to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a Microsoft Exchange Server flaw, tracked as CVE-2026-145693 (CVSS sc…",
-        "imagem": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg"
+        "titulo": "Microsoft’s December 2026 Patch Tuesday Addresses 100+ Critical Vulnerabilities",
+        "fonte": "HackRead",
+        "autor": "Waqas",
+        "data": "2026-12-08",
+        "url": "https://hackread.com/microsoft-december-2026-patch-tuesday-critical-flaws/",
+        "resumo": "Microsoft’s December 2026 Patch Tuesday delivers 1,300+ fixes for products like Exchange, SharePoint and Defender, addressing over 100 critical flaws.",
+        "imagem": "https://hackread.com/wp-content/uploads/2026/12/microsoft-december-2026-patch-tuesday-critical-flaws.jpg"
     },
     {
-        "titulo": "DoorDash data haul tops 273M email addresses",
+        "titulo": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+        "fonte": "BleepingComputer",
+        "autor": "Bill Toulas",
+        "data": "2026-12-08",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+        "resumo": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/10/09/robot-hacker.jpg"
+    },
+    {
+        "titulo": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days",
         "fonte": "Theregister.com",
-        "autor": "Connor Jones",
-        "data": "2026-12-07",
-        "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
-        "resumo": "Some customers say Have I Been Pwned delivered their first warning, despite company&#x27;s notification assurances",
-        "imagem": "https://image.theregister.com/234203.webp?width=1200"
+        "autor": "Jessica Lyons",
+        "data": "2026-12-08",
+        "url": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
+        "resumo": "Record-setting year for Redmond&#x27;s security flaws",
+        "imagem": "https://image.theregister.com/5315423.webp?width=1200"
     },
     {
-        "titulo": "AI tools fuel onslaught of cyberattacks on Connecticut health",
-        "fonte": "Otrecord.news",
-        "autor": "",
-        "data": "2026-12-07",
-        "url": "https://otrecord.news/news/ai-tools-fuel-onslaught-of-cyberattacks-on-connecticut-health-1377243/",
-        "resumo": "Six major healthcare data breaches have been reported in the state to federal authorities so far in 2026, impacting more than 340,000 Connecticut residents.",
-        "imagem": "https://otrecord.news/img/news/card-1377243-d79b9114.png"
+        "titulo": "Hackers infect home and travel routers with malware",
+        "fonte": "Fox News",
+        "autor": "Kurt Knutsson CyberGuy Report",
+        "data": "2026-12-08",
+        "url": "https://www.foxnews.com/tech/hackers-infect-home-travel-routers-malware",
+        "resumo": "GL.iNet says hackers exploited its GoodCloud service to install malware on routers and KVM devices, and a firmware update alone won&#x27;t clean them.",
+        "imagem": "https://static.foxnews.com/foxnews.com/content/uploads/2026/04/wifi-data-privacy-2.jpg"
     },
     {
-        "titulo": "Kora Security launches with $20M to build and run AI agents for security teams",
-        "fonte": "SiliconANGLE News",
-        "autor": "Duncan Riley",
-        "data": "2026-12-07",
-        "url": "https://siliconangle.com/2026/12/07/kora-security-launches-with-20m-to-build-and-run-ai-agents-for-security-teams/",
-        "resumo": "Applied artificial intelligence cybersecurity startup Kora Security Ltd. formally launched today with $20 million in new funding to build and run AI agents for enterprise security teams. Founded in July, Kora offers tailored AI solutions for security teams th…",
-        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/korasecurity-800x530.jpeg"
+        "titulo": "FBI Sounds Another Alarm as AI-Driven Cyberattacks Mount",
+        "fonte": "Legalinsurrection.com",
+        "autor": "Leslie Eastman",
+        "data": "2026-12-08",
+        "url": "https://legalinsurrection.com/2026/12/fbi-sounds-another-alarm-as-ai-driven-cyberattacks-mount/",
+        "resumo": "The delivery giant&#x27; Door Dash has a breach, showing that AI-powered attacks now reach platforms used by millions of everyday Americans, not only government networks. The post FBI Sounds Another Alarm as AI-Driven Cyberattacks Mount first appeared on Le·gal In…",
+        "imagem": "https://legalinsurrection.com/wp-content/uploads/2026/02/DoorDashSeattle1.jpg"
     },
     {
-        "titulo": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
-        "fonte": "Help Net Security",
-        "autor": "Zeljka Zorz",
-        "data": "2026-12-07",
-        "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
-        "resumo": "Attackers are exploiting a new, still unpatched vulnerability (CVE-2026-145693) in Outlook Web Access (OWA) on on-premises Exchange servers, Microsoft’s Exchange Team warned on Sunday. About CVE-2026-145693 The cross-site scripting (XSS) flaw can be exploited…",
-        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2025/05/28084624/microsoft_exchange_1500.webp"
+        "titulo": "UN refugee agency pleads with hackers not to release health data of 140,000 people",
+        "fonte": "Bitdefender.com",
+        "autor": "Graham Cluley",
+        "data": "2026-12-08",
+        "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/un-refugee-hackers-release-health-data-140-000-people",
+        "resumo": "The United Nations&#x27; refugee agency has confirmed that hackers managed to breach its systems, and gained unauthorised access to the personal details of approximately 660,000 people in 11 countries. And if that wasn&#x27;t bad enough, around 140,000 of those affect…",
+        "imagem": "https://blogapp.bitdefender.com/hotforsecurity/content/images/2026/12/unhcr.jpeg"
     },
     {
-        "titulo": "Panorays Research: 94% of Enterprises Still Have Vendors Exposed to PHP2Shell One Month After Disclosure",
-        "fonte": "Next Big Future",
-        "autor": "cybernewswire",
-        "data": "2026-12-07",
-        "url": "https://www.nextbigfuture.com/2026/12/panorays-research-94-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure.html",
-        "resumo": "NEW YORK, USA, 7th December 2026, CyberNewswire",
+        "titulo": "AI Labs Have Reportedly Made a Breakthrough That Threatens Today’s Encryption, Not Just Far-Off Quantum Standards",
+        "fonte": "Futurism",
+        "autor": "Victor Tangermann",
+        "data": "2026-12-08",
+        "url": "https://futurism.com/artificial-intelligence/ai-labs-breakthrough-threatens-todays-encryption",
+        "resumo": "AI models could pose a far more immediate threat than quantum computers. The post AI Labs Have Reportedly Made a Breakthrough That Threatens Today’s Encryption, Not Just Far-Off Quantum Standards appeared first on Futurism.",
+        "imagem": "https://futurism.com/wp-content/uploads/2026/12/ai-labs-breakthrough-threatens-todays-encryption.jpg?w=1200"
+    },
+    {
+        "titulo": "Russia targeting U.K. banks could impact Americans, experts warn",
+        "fonte": "CBS News",
+        "autor": "Frank Andrews",
+        "data": "2026-12-08",
+        "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
+        "resumo": "Ukraine says Russia will target London as a global financial hub. Experts tell CBS News it already is, and it could impact &quot;ordinary American citizens.&quot;",
+        "imagem": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/08/fa6d8e25-09d8-43ba-9ed6-990f6ff12843/thumbnail/1200x630/dc3e393887c556402459871aa5c89479/gettyimages-1206758515.jpg"
+    },
+    {
+        "titulo": "The EU&#x27;s new cybersecurity law isn&#x27;t as bad for open source as you might think",
+        "fonte": "MakeUseOf",
+        "autor": "Afam Onyimadu",
+        "data": "2026-12-08",
+        "url": "https://www.makeuseof.com/eu-open-source-cyber-resilience-act/",
+        "resumo": "Most open-source developers owe the EU nothing under this law.",
+        "imagem": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/sponsorware-in-the-open-source-community.jpg?w=1600&h=900&fit=crop"
+    },
+    {
+        "titulo": "Coinbase is changing how Wall Street’s Bitcoin is stored as quantum fears accelerate",
+        "fonte": "CryptoSlate",
+        "autor": "Oluwapelumi Adejumo",
+        "data": "2026-12-08",
+        "url": "https://cryptoslate.com/coinbase-is-changing-how-wall-streets-bitcoin-is-stored-as-quantum-fears-accelerate/",
+        "resumo": "A client notice gives Dec. 16 as the start of the wallet upgrade and Jan. 19 for the default move from addresses that have already sent a withdrawal. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The C…",
+        "imagem": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-vault-rail-switch-960x720.webp"
+    },
+    {
+        "titulo": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+        "fonte": "BleepingComputer",
+        "autor": "Sponsored by Acronis",
+        "data": "2026-12-08",
+        "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+        "resumo": "[...]",
+        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/06/shield-zero-day.jpg"
+    },
+    {
+        "titulo": "If you’ve ever used DoorDash before, your personal info probably got stolen using AI",
+        "fonte": "9to5google.com",
+        "autor": "Nicholas Sutrich",
+        "data": "2026-12-08",
+        "url": "https://9to5google.com/2026/12/08/if-youve-ever-used-doordash-before-your-personal-info-probably-got-stolen-using-ai/",
+        "resumo": "Hackers used automated AI tools to breach DoorDash&#x27;s database, stealing 274 million records containing personal information.",
+        "imagem": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/doordash-icon.jpg?quality=82&strip=all"
+    },
+    {
+        "titulo": "Beyond the “Truth”: Detecting and analyzing election rumors on Truth Social during the 2024 election",
+        "fonte": "Plos.org",
+        "autor": "Etienne Casanova, R. Michael Alvarez",
+        "data": "2026-12-08",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0357817",
+        "resumo": "Large language models (LLMs) offer unprecedented opportunities for analyzing social phenomena at scale. This paper demonstrates the value of LLMs in psychological measurement by (1) compiling the first large-scale dataset of election rumors on a niche alt-tec…",
+        "imagem": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0357817.g006&size=inline"
+    },
+    {
+        "titulo": "Hackers Are Exploiting A Critical Microsoft Exchange Flaw To Hijack Email Accounts, Forcing Microsoft To Revive A Previously Removed Security Protection",
+        "fonte": "Wccftech",
+        "autor": "Sebastian Castellanos",
+        "data": "2026-12-08",
+        "url": "https://wccftech.com/hackers-are-exploiting-a-critical-microsoft-exchange-flaw-to-hijack-email-accounts-forcing-microsoft-to-revive-a-previously-removed-security-protection/",
+        "resumo": "Microsoft has sounded the alarm over a newly discovered Microsoft Exchange zero-day vulnerability that could allow hackers to read private emails and send messages on behalf of unsuspecting victims. Rated 9.3 out of 10 in terms of severity, the security flaw …",
+        "imagem": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature.jpg"
+    },
+    {
+        "titulo": "Attacker Uses AI to Target Three Companies via Open-Source Single Sign-On Tool",
+        "fonte": "Infosecurity Magazine",
+        "autor": "Kevin Poireault",
+        "data": "2026-12-08",
+        "url": "https://www.infosecurity-magazine.com/news/attacker-ai-target-companies-via/",
+        "resumo": "The attacker likely used large language models to adapt to its environment at machine speed, while retaining human control of key commands",
+        "imagem": "https://assets.infosecurity-magazine.com/webpage/og/90fb5aa6-ba91-4272-96b8-33c7264adbf6.jpg"
+    },
+    {
+        "titulo": "From JPMorgan to Nestle: Tracking Cyberattacks and Outages",
+        "fonte": "Insurance Journal",
+        "autor": "Jennifer Sealy, Jordan Robertson",
+        "data": "2026-12-08",
+        "url": "https://www.insurancejournal.com/news/international/2026/12/08/894921.htm",
+        "resumo": "In the last quarter of the year, a wave of tech outages and warnings from officials about looming cybersecurity threats has exposed growing concerns that artificial intelligence is creating a crisis unlike any that industry and governments have faced before. …",
+        "imagem": "https://www.insurancejournal.com/app/uploads/2026/12/JPMorgan-Chase-HQ-in-New-York-bloomberg-580x387.jpg"
+    },
+    {
+        "titulo": "Siemens Desigo CC, Siveillance Control",
+        "fonte": "Cisa.gov",
+        "autor": "CISA",
+        "data": "2026-12-08",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+        "resumo": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as &quot;Java4Shell&quot; (tracked as CVE-2026-114938).…",
         "imagem": ""
     },
     {
-        "titulo": "KPMG International global head of advisory: AI is not exempt from the laws of cost-benefit analysis",
-        "fonte": "Fortune",
-        "autor": "Rob Fisher",
-        "data": "2026-12-07",
-        "url": "https://fortune.com/2026/12/07/ai-roi-cost-benefit-model-routing-kpmg/",
-        "resumo": "Nearly 9 in 10 claim AI value. Only 12% weigh the cost.",
-        "imagem": "https://fortune.com/img-assets/wp-content/uploads/2026/12/rob-fisher.jpg"
+        "titulo": "Hitachi Energy RTU500 series CMU",
+        "fonte": "Cisa.gov",
+        "autor": "CISA",
+        "data": "2026-12-08",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+        "resumo": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Rec…",
+        "imagem": ""
     },
     {
-        "titulo": "Mixpanel Resets Credentials in Response to Cyberattack",
-        "fonte": "Securityweek.com",
-        "autor": "Ionut Arghire",
-        "data": "2026-12-07",
-        "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-        "resumo": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek.",
-        "imagem": "https://www.securityweek.com/wp-content/uploads/2026/07/data-tracking-report.jpeg"
+        "titulo": "CEFALY Connected",
+        "fonte": "Cisa.gov",
+        "autor": "CISA",
+        "data": "2026-12-08",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+        "resumo": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* …",
+        "imagem": ""
     },
     {
-        "titulo": "British companies told to have plan to replace outdated technology &#x27;by Monday lunch&#x27; to deal with AI threat",
-        "fonte": "Dailymail.com",
-        "autor": "Mark Duell",
-        "data": "2026-12-07",
-        "url": "https://www.dailymail.com/news/article-16350761/British-companies-told-plan-replace-outdated-technology-Monday-lunch-deal-AI-threat.html",
-        "resumo": "National Cyber Security Centre chief executive Richard Horne said society was now exposed to hackers using AI because of an underinvestment in technology in recent years.",
-        "imagem": "https://i.dailymail.com/1s/2026/12/07/11/112944063-0-image-m-8_1796641457251.jpg"
-    },
-    {
-        "titulo": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-        "fonte": "BleepingComputer",
-        "autor": "Sergiu Gatlan",
-        "data": "2026-12-07",
-        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-        "resumo": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/07/Microsoft-Azure.jpg"
-    },
-    {
-        "titulo": "CISA warns of actively exploited Microsoft Azure vulnerability",
-        "fonte": "BleepingComputer",
-        "autor": "Sergiu Gatlan",
-        "data": "2026-12-07",
-        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-        "resumo": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/07/Microsoft-Azure.jpg"
-    },
-    {
-        "titulo": "Centre alerts to threat from AI agents for India&#x27;s banking, financial sector",
-        "fonte": "Economictimes.com",
-        "autor": "ANI",
-        "data": "2026-12-07",
-        "url": "https://m.economictimes.com/industry/banking/finance/banking/centre-alerts-to-threat-from-ai-agents-for-indias-banking-financial-sector/articleshow/136521457.cms",
-        "resumo": "Growing use of Artificial Intelligence in financial transactions raises concerns about the security of banking systems. Cyber hackers are increasingly exploiting vulnerabilities in financial institutions through sophisticated attacks. The Indian Cybercrime Co…",
-        "imagem": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-75278,resizemode-75,msid-136521457/industry/banking/finance/banking/centre-alerts-to-threat-from-ai-agents-for-indias-banking-financial-sector.jpg"
-    },
-    {
-        "titulo": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-        "fonte": "BleepingComputer",
-        "autor": "Sergiu Gatlan",
-        "data": "2026-12-07",
-        "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-        "resumo": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
-        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/10/19/0_Microsoft_Exchange_Server.jpg"
-    },
-    {
-        "titulo": "Tesla, GM battery supplier shuts plants after cyberattack",
-        "fonte": "RTE",
-        "autor": "RTÉ News",
-        "data": "2026-12-07",
-        "url": "https://www.rte.ie/news/business/2026/1207/1601919-lg-energy-cyberattack/",
-        "resumo": "South Korean battery maker LG Energy Solution said today it had suspended production at all of its plants worldwide following a cyberattack.",
-        "imagem": "https://www.rte.ie/images/00257721-1600.jpg"
-    },
-    {
-        "titulo": "Four days of Cyberwar at the General Secretariat for Information Systems: “An unprecedented attack, but we’re still standing,” say officials battling the hackers",
-        "fonte": "Protothema.gr",
-        "autor": "Newsroom",
-        "data": "2026-12-07",
-        "url": "https://en.protothema.gr/2026/12/07/four-days-of-cyberwar-at-the-general-secretariat-for-information-systems-an-unprecedented-attack-but-were-still-standing-say-officials-battling-the-hackers/",
-        "resumo": "Access credentials, suspicions of hidden malware, and changes to access to the government’s digital services The post Four days of Cyberwar at the General Secretariat for Information Systems: “An unprecedented attack, but we’re still standing,” say officials …",
-        "imagem": "https://en.protothema.gr/wp-content/uploads/2026/12/maketa-hacker1-1.webp"
-    },
-    {
-        "titulo": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-        "fonte": "BleepingComputer",
-        "autor": "Ionut Ilascu",
-        "data": "2026-12-06",
-        "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-        "resumo": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to &quot;hack back&quot; and compromise the attacker&#x27;s environment. [...]",
-        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/06/ArtexPot_hacks_ARTEX_AI.png"
-    },
-    {
-        "titulo": "FBI Warns AI Hackers Can Break Into Networks in Under 3 Hours as America’s Cybersecurity Crisis Grows",
-        "fonte": "Activistpost.com",
-        "autor": "",
-        "data": "2026-12-06",
-        "url": "https://activistpost.com/fbi-warns-ai-hackers-can-break-into-networks-in-under-3-hours-as-americas-cybersecurity-crisis-grows/",
-        "resumo": "As America’s banking systems, airlines, and even the NSA’s classified communications network struggle with major disruptions, the FBI is warning that hackers are now using artificial intelligence to break into computer networks at speeds that were almost unim…",
-        "imagem": "https://activistpost.com/wp-content/uploads/2026/12/ai-driven-cyberattacks-autonomous-hackers-critical-infrastructure-outages-6840-323f4f6b-original-1024x687.jpg"
-    },
-    {
-        "titulo": "Beacon",
-        "fonte": "Kitploit.com",
-        "autor": "",
-        "data": "2026-12-06",
-        "url": "https://kitploit.com/en/tools/gitlab/roxanne_ardary/beacon",
-        "resumo": "Open-source antivirus and security platform specification with real-time malware detection, AI-assisted threat analysis, ransomware protection, phishing defense, and forensic incident reporting.",
-        "imagem": "https://assets.kitploit.com/production/public/tools/62077/0a482d41689cc7485b067f1c53c8cd540a06ca6bed69d5894607e1024851948d-social-v1.webp"
-    },
-    {
-        "titulo": "Monash IVF data breach exposes fertility, patient data",
-        "fonte": "BleepingComputer",
-        "autor": "Bill Toulas",
-        "data": "2026-12-06",
-        "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-        "resumo": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
-        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/04/monash.jpg"
-    },
-    {
-        "titulo": "DoorDash data breach exposes personal info in AI attack",
-        "fonte": "Fox News",
-        "autor": "Tessa Hoyos",
-        "data": "2026-12-06",
-        "url": "https://www.foxnews.com/tech/doordash-data-breach-exposes-personal-info-ai-attack",
-        "resumo": "DoorDash says hackers used AI tools to access customer contact info, and experts warn the data breach could fuel convincing phishing scams targeting users.",
-        "imagem": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/doordash-delivery.jpg"
+        "titulo": "Schneider Electric Oracle Java SE and OpenJDK",
+        "fonte": "Cisa.gov",
+        "autor": "CISA",
+        "data": "2026-12-08",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+        "resumo": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applicatio…",
+        "imagem": ""
     }
 ]
