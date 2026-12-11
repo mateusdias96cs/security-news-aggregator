@@ -1,182 +1,182 @@
 [
     {
-        "titulo": "Microsoft’s December 2026 Patch Tuesday Addresses 100+ Critical Vulnerabilities",
-        "fonte": "HackRead",
-        "autor": "Waqas",
-        "data": "2026-12-08",
-        "url": "https://hackread.com/microsoft-december-2026-patch-tuesday-critical-flaws/",
-        "resumo": "Microsoft’s December 2026 Patch Tuesday delivers 1,300+ fixes for products like Exchange, SharePoint and Defender, addressing over 100 critical flaws.",
-        "imagem": "https://hackread.com/wp-content/uploads/2026/12/microsoft-december-2026-patch-tuesday-critical-flaws.jpg"
+        "titulo": "China’s Hidden Cyber Risk: Beijing’s Hackers For Hire Complicate AI Cooperation With America",
+        "fonte": "Foreign Affairs",
+        "autor": "December 10",
+        "data": "2026-12-10",
+        "url": "https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk",
+        "resumo": "As the United States and China discuss high-level artificial intelligence cooperation, a new danger has emerged: systemic cybersecurity failure.",
+        "imagem": "https://cdn-live.foreignaffairs.com/sites/default/files/styles/x_large_1x/public/images/2026/12/08/2026-10-22T100308Z_737828094_RC298OA0UAQF_RTRMADP_3_CYBERSECURITY-PHP.JPG?itok=1PmmJuvv"
     },
     {
-        "titulo": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-        "fonte": "BleepingComputer",
-        "autor": "Bill Toulas",
-        "data": "2026-12-08",
-        "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-        "resumo": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
-        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/10/09/robot-hacker.jpg"
+        "titulo": "The UN, Mozilla, EFF, Citizen Lab, And Even Meta Warn Canada’s C-22 Will Break Encryption. The Senate Overwhelmingly Passes It Anyway.",
+        "fonte": "Techdirt",
+        "autor": "Mike Masnick",
+        "data": "2026-12-09",
+        "url": "http://www.techdirt.com/2026/12/09/the-un-mozilla-eff-citizen-lab-and-even-meta-warn-canadas-c-22-will-break-encryption-the-senate-overwhelmingly-passes-it-anyway/",
+        "resumo": "Things have been a bit crazy here in the US of late (if you hadn’t noticed) so I hadn’t paid as much attention as I should have to our Canadian neighbors up north and their Bill C-22. For all the talk of how Canadians are the sensible country in North America…",
+        "imagem": "http://www.techdirt.com/wp-content/themes/techdirt/assets/images/td-rect-logo-white.png"
     },
     {
-        "titulo": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days",
+        "titulo": "AI helped find a weakness in internet security – what it means for your digital privacy",
+        "fonte": "The Conversation Africa",
+        "autor": "Chetan Jaiswal",
+        "data": "2026-12-09",
+        "url": "https://theconversation.com/ai-helped-find-a-weakness-in-internet-security-what-it-means-for-your-digital-privacy-298656",
+        "resumo": "AI models are beginning to undermine cryptography – in theory. But potential future AIs pose a threat to your privacy today. Here’s how.",
+        "imagem": "https://images.theconversation.com/files/777462/original/file-20261209-62-uv44qu.jpg?ixlib=rb-4.1.1&rect=0%2C351%2C4256%2C2128&q=45&auto=format&w=1356&h=668&fit=crop"
+    },
+    {
+        "titulo": "AI agents are becoming the new online customers, but are businesses ready?",
+        "fonte": "Digital Journal",
+        "autor": "Dr Tim Sandle",
+        "data": "2026-12-09",
+        "url": "https://www.digitaljournal.com/article/ai-agents-are-becoming-the-new-online-customers-but-are-businesses-ready/",
+        "resumo": "Artificial intelligence is changing how consumers interact with businesses, with autonomous agents increasingly researching products, comparing prices and making purchasing decisions. However, this transformation is creating new challenges involving cybersecu…",
+        "imagem": "https://www.digitaljournal.com/wp-content/uploads/2026/09/1733c3dff25b8e26a3ae6f75c035ecc83dc0ee8b.jpg"
+    },
+    {
+        "titulo": "Ransomware’s new threat: Hackers target university data without breaking encryption",
+        "fonte": "Digital Journal",
+        "autor": "Dr Tim Sandle",
+        "data": "2026-12-09",
+        "url": "https://www.digitaljournal.com/article/ransomwares-new-threat-hackers-target-university-data-without-breaking-encryption/",
+        "resumo": "A new wave of cyberattacks targeting universities and healthcare institutions is exposing a significant weakness in digital security. Research from Superna suggests that stolen credentials, rather than sophisticated malware, could provide criminals with acces…",
+        "imagem": "https://www.digitaljournal.com/wp-content/uploads/2022/05/5a39a9bdd86ee020af63a22b58f5181a183c2246.jpg"
+    },
+    {
+        "titulo": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
         "fonte": "Theregister.com",
         "autor": "Jessica Lyons",
-        "data": "2026-12-08",
-        "url": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
-        "resumo": "Record-setting year for Redmond&#x27;s security flaws",
-        "imagem": "https://image.theregister.com/5315423.webp?width=1200"
+        "data": "2026-12-09",
+        "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+        "resumo": "Thanks, AI",
+        "imagem": "https://image.theregister.com/5299596.webp?width=1200"
     },
     {
-        "titulo": "Hackers infect home and travel routers with malware",
-        "fonte": "Fox News",
-        "autor": "Kurt Knutsson CyberGuy Report",
-        "data": "2026-12-08",
-        "url": "https://www.foxnews.com/tech/hackers-infect-home-travel-routers-malware",
-        "resumo": "GL.iNet says hackers exploited its GoodCloud service to install malware on routers and KVM devices, and a firmware update alone won&#x27;t clean them.",
-        "imagem": "https://static.foxnews.com/foxnews.com/content/uploads/2026/04/wifi-data-privacy-2.jpg"
+        "titulo": "Live: Labor MP breaks ranks to call for gas tax",
+        "fonte": "ABC News (AU)",
+        "autor": "Joshua Boscaini",
+        "data": "2026-12-09",
+        "url": "https://www.abc.net.au/news/2026-12-10/federal-politics-live-blog-labor-mp-calls-for-gas-tax/107481082",
+        "resumo": "Labor backbencher Gordon Reid says gas companies should &quot;pay their fair share&quot; but has stopped short of endorsing the 25 per cent figure backed by independent David Pocock. Follow live.",
+        "imagem": "https://live-production.wcms.abc-cdn.net.au/f5c2e60b9c425e69a697dde312b2826b?impolicy=wcms_crop_resize&cropH=720&cropW=1280&xPos=0&yPos=0&width=862&height=485"
     },
     {
-        "titulo": "FBI Sounds Another Alarm as AI-Driven Cyberattacks Mount",
-        "fonte": "Legalinsurrection.com",
-        "autor": "Leslie Eastman",
-        "data": "2026-12-08",
-        "url": "https://legalinsurrection.com/2026/12/fbi-sounds-another-alarm-as-ai-driven-cyberattacks-mount/",
-        "resumo": "The delivery giant&#x27; Door Dash has a breach, showing that AI-powered attacks now reach platforms used by millions of everyday Americans, not only government networks. The post FBI Sounds Another Alarm as AI-Driven Cyberattacks Mount first appeared on Le·gal In…",
-        "imagem": "https://legalinsurrection.com/wp-content/uploads/2026/02/DoorDashSeattle1.jpg"
+        "titulo": "Admins need to patch this Microsoft .NET Framework flaw right now",
+        "fonte": "Windows Central",
+        "autor": "sean.endicott@futurenet.com (Sean Endicott) , Sean Endicott",
+        "data": "2026-12-09",
+        "url": "https://www.windowscentral.com/microsoft/microsoft-warns-uk-organizations-of-critical-vulnerability-calls-for-immediate-action",
+        "resumo": "Microsoft released an urgent patch for an actively exploited .NET Framework flaw (CVE-2026-142748), highlighting the rising pace of modern cyber threats.",
+        "imagem": "https://cdn.mos.cms.futurecdn.net/FpXHKJ2cAfSGcdyRuZvcFN-1263-80.jpg"
     },
     {
-        "titulo": "UN refugee agency pleads with hackers not to release health data of 140,000 people",
-        "fonte": "Bitdefender.com",
-        "autor": "Graham Cluley",
-        "data": "2026-12-08",
-        "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/un-refugee-hackers-release-health-data-140-000-people",
-        "resumo": "The United Nations&#x27; refugee agency has confirmed that hackers managed to breach its systems, and gained unauthorised access to the personal details of approximately 660,000 people in 11 countries. And if that wasn&#x27;t bad enough, around 140,000 of those affect…",
-        "imagem": "https://blogapp.bitdefender.com/hotforsecurity/content/images/2026/12/unhcr.jpeg"
+        "titulo": "China-Nexus Threat Actor Weaponizes Cairn In Large-Scale AI-Assisted Attack",
+        "fonte": "Zscaler.com",
+        "autor": "Sudeep Singh Sr Manager",
+        "data": "2026-12-09",
+        "url": "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack",
+        "resumo": "IntroductionIn November 2026, Zscaler ThreatLabz identified a campaign conducted by an unidentified Chinese-speaking threat actor. The threat actor utilized Cairn, an open source agentic offensive framework (AOF), along with the DeepSeek-Flash-Cyber AI model …",
+        "imagem": "https://www.zscaler.com/sites/default/files/images/blogs/cairn_blog_cover.jpg"
     },
     {
-        "titulo": "AI Labs Have Reportedly Made a Breakthrough That Threatens Today’s Encryption, Not Just Far-Off Quantum Standards",
-        "fonte": "Futurism",
-        "autor": "Victor Tangermann",
-        "data": "2026-12-08",
-        "url": "https://futurism.com/artificial-intelligence/ai-labs-breakthrough-threatens-todays-encryption",
-        "resumo": "AI models could pose a far more immediate threat than quantum computers. The post AI Labs Have Reportedly Made a Breakthrough That Threatens Today’s Encryption, Not Just Far-Off Quantum Standards appeared first on Futurism.",
-        "imagem": "https://futurism.com/wp-content/uploads/2026/12/ai-labs-breakthrough-threatens-todays-encryption.jpg?w=1200"
+        "titulo": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+        "fonte": "Europa.eu",
+        "autor": "",
+        "data": "2026-12-09",
+        "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+        "resumo": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+        "imagem": "https://www.ecb.europa.eu/press/key/shared/img/socialmedia/social-default.jpg?0dbb2de262f4f1fcaeae410be132177a"
     },
     {
-        "titulo": "Russia targeting U.K. banks could impact Americans, experts warn",
-        "fonte": "CBS News",
-        "autor": "Frank Andrews",
-        "data": "2026-12-08",
-        "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
-        "resumo": "Ukraine says Russia will target London as a global financial hub. Experts tell CBS News it already is, and it could impact &quot;ordinary American citizens.&quot;",
-        "imagem": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/08/fa6d8e25-09d8-43ba-9ed6-990f6ff12843/thumbnail/1200x630/dc3e393887c556402459871aa5c89479/gettyimages-1206758515.jpg"
+        "titulo": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
+        "fonte": "Decrypt",
+        "autor": "Jose Antonio Lanz",
+        "data": "2026-12-09",
+        "url": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
+        "resumo": "Crypto Twitter gave Cloudflare CEO Matthew Prince a taste of his own medicine, spreading bogus hack rumors as the company’s shares fell more than 5% before the opening bell.",
+        "imagem": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/Chart4_red-gID_7.png"
     },
     {
-        "titulo": "The EU&#x27;s new cybersecurity law isn&#x27;t as bad for open source as you might think",
-        "fonte": "MakeUseOf",
-        "autor": "Afam Onyimadu",
-        "data": "2026-12-08",
-        "url": "https://www.makeuseof.com/eu-open-source-cyber-resilience-act/",
-        "resumo": "Most open-source developers owe the EU nothing under this law.",
-        "imagem": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/sponsorware-in-the-open-source-community.jpg?w=1600&h=900&fit=crop"
+        "titulo": "UK companies warned to &#x27;take immediate action&#x27; over &#x27;critical vulnerability&#x27; affecting Microsoft",
+        "fonte": "Dailymail.com",
+        "autor": "Rory Tingle",
+        "data": "2026-12-09",
+        "url": "https://www.dailymail.com/news/article-16357523/UK-companies-warned-immediate-action-critical-vulnerability-affecting-Microsoft.html",
+        "resumo": "The National Cyber Security Centre has advised UK organisations to take &quot;immediate action&quot; to address a &quot;critical vulnerability&quot; affecting a Microsoft service.",
+        "imagem": "https://i.dailymail.com/1s/2026/12/09/17/112992833-0-image-a-41_1796836133207.jpg"
     },
     {
-        "titulo": "Coinbase is changing how Wall Street’s Bitcoin is stored as quantum fears accelerate",
+        "titulo": "12 years of the GitHub Security Bug Bounty program",
+        "fonte": "Github.com",
+        "autor": "Shilpa Kumari",
+        "data": "2026-12-09",
+        "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+        "resumo": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here&#x27;s a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Boun…",
+        "imagem": "https://blog.github.com/wp-content/uploads/2021/06/GitHub-Bug-Bounty_for-social.png"
+    },
+    {
+        "titulo": "Enclave launches bot that connects cybersecurity engineers with proactive alerts and one-click solutions",
+        "fonte": "SiliconANGLE News",
+        "autor": "Kyt Dotson",
+        "data": "2026-12-09",
+        "url": "https://siliconangle.com/2026/12/09/enclave-launches-bot-that-connects-cybersecurity-engineers-with-proactive-alerts-and-one-click-solutions/",
+        "resumo": "Enclave AI Inc., an agentic artificial intelligence cybersecurity platform, today announced a new interface that messages engineers directly, giving them a heads-up when things change or need their attention. The newly launched Enclave Bot sends security aler…",
+        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2025/01/bluckducksecurityreport.png"
+    },
+    {
+        "titulo": "AI Uncovers Severe Windows Server Flaw, and Hackers Are Already Exploiting It",
+        "fonte": "PCMag.com",
+        "autor": "Michael Kan",
+        "data": "2026-12-09",
+        "url": "https://uk.pcmag.com/ai/168974/ai-uncovers-severe-windows-server-flaw-and-hackers-are-already-exploiting",
+        "resumo": "The flaw, CVE-2026-142748, also known as NemesIIS, received a severity score of 9.8 from Microsoft. Security firms are now detecting active exploitation. A severe vulnerability in Microsoft’s popular Windows web server software is raising fears of mass exploi…",
+        "imagem": "https://sm.pcmag.com/pcmag_uk/news/a/ai-uncover/ai-uncovers-severe-windows-server-flaw-and-hackers-are-alrea_24uy.jpg"
+    },
+    {
+        "titulo": "AI Uncovers Severe Windows Server Flaw, and Hackers Are Already Exploiting It",
+        "fonte": "PCMag.com",
+        "autor": "Michael Kan",
+        "data": "2026-12-09",
+        "url": "https://uk.pcmag.com/ai/168974/ai-uncovers-severe-windows-server-flaw-and-hackers-are-already-exploiting-it",
+        "resumo": "The flaw, CVE-2026-142748, also known as NemesIIS, received a severity score of 9.8 from Microsoft. Security firms are now detecting active exploitation. A severe vulnerability in Microsoft’s popular Windows web server software is raising fears of mass exploi…",
+        "imagem": "https://sm.pcmag.com/pcmag_uk/news/a/ai-uncover/ai-uncovers-severe-windows-server-flaw-and-hackers-are-alrea_z5um.jpg"
+    },
+    {
+        "titulo": "Anthropic Bans Use of Claude To Research Vulnerabilities In Widely Used Encryption",
+        "fonte": "Slashdot.org",
+        "autor": "BeauHD",
+        "data": "2026-12-09",
+        "url": "https://it.slashdot.org/story/26/12/08/2318231/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
+        "resumo": "Anthropic has banned all Claude users from using its latest models to discover vulnerabilities in widely used cryptographic algorithms, their post-quantum replacements and secure communication protocols. The restrictions extend even to verified cybersecurity …",
+        "imagem": "https://a.fsdn.com/sd/topics/encryption_64.png"
+    },
+    {
+        "titulo": "Ethereum Foundation enters ‘war mode’ to deliver quantum-resistant transactions by Q1 2027",
         "fonte": "CryptoSlate",
         "autor": "Oluwapelumi Adejumo",
-        "data": "2026-12-08",
-        "url": "https://cryptoslate.com/coinbase-is-changing-how-wall-streets-bitcoin-is-stored-as-quantum-fears-accelerate/",
-        "resumo": "A client notice gives Dec. 16 as the start of the wallet upgrade and Jan. 19 for the default move from addresses that have already sent a withdrawal. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The C…",
-        "imagem": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-vault-rail-switch-960x720.webp"
+        "data": "2026-12-09",
+        "url": "https://cryptoslate.com/ethereum-foundation-enters-war-mode-to-deliver-quantum-resistant-transactions-by-q1-2027/",
+        "resumo": "The Foundation favors rolling out Hegotá in early 2027, while a separate plan to protect validator signatures is still taking shape. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your i…",
+        "imagem": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-signature-lock-retrofit-960x720.webp"
     },
     {
-        "titulo": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-        "fonte": "BleepingComputer",
-        "autor": "Sponsored by Acronis",
-        "data": "2026-12-08",
-        "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-        "resumo": "[...]",
-        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/06/shield-zero-day.jpg"
+        "titulo": "Deepfakes are coming for Europe’s corporate reputations—and few companies are ready",
+        "fonte": "Fortune",
+        "autor": "Anna Desmarais",
+        "data": "2026-12-09",
+        "url": "https://fortune.com/2026/12/09/deepfakes-coming-for-europe-corporate-reputations-few-companies-are-ready/",
+        "resumo": "From fabricated incidents involving major brands and impersonations of executives, AI-enabled attacks are exposing businesses to reputational damage and financial losses—often for events that never happened.",
+        "imagem": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1167464772.jpg"
     },
     {
-        "titulo": "If you’ve ever used DoorDash before, your personal info probably got stolen using AI",
-        "fonte": "9to5google.com",
-        "autor": "Nicholas Sutrich",
-        "data": "2026-12-08",
-        "url": "https://9to5google.com/2026/12/08/if-youve-ever-used-doordash-before-your-personal-info-probably-got-stolen-using-ai/",
-        "resumo": "Hackers used automated AI tools to breach DoorDash&#x27;s database, stealing 274 million records containing personal information.",
-        "imagem": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/doordash-icon.jpg?quality=82&strip=all"
-    },
-    {
-        "titulo": "Beyond the “Truth”: Detecting and analyzing election rumors on Truth Social during the 2024 election",
-        "fonte": "Plos.org",
-        "autor": "Etienne Casanova, R. Michael Alvarez",
-        "data": "2026-12-08",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0357817",
-        "resumo": "Large language models (LLMs) offer unprecedented opportunities for analyzing social phenomena at scale. This paper demonstrates the value of LLMs in psychological measurement by (1) compiling the first large-scale dataset of election rumors on a niche alt-tec…",
-        "imagem": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0357817.g006&size=inline"
-    },
-    {
-        "titulo": "Hackers Are Exploiting A Critical Microsoft Exchange Flaw To Hijack Email Accounts, Forcing Microsoft To Revive A Previously Removed Security Protection",
-        "fonte": "Wccftech",
-        "autor": "Sebastian Castellanos",
-        "data": "2026-12-08",
-        "url": "https://wccftech.com/hackers-are-exploiting-a-critical-microsoft-exchange-flaw-to-hijack-email-accounts-forcing-microsoft-to-revive-a-previously-removed-security-protection/",
-        "resumo": "Microsoft has sounded the alarm over a newly discovered Microsoft Exchange zero-day vulnerability that could allow hackers to read private emails and send messages on behalf of unsuspecting victims. Rated 9.3 out of 10 in terms of severity, the security flaw …",
-        "imagem": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature.jpg"
-    },
-    {
-        "titulo": "Attacker Uses AI to Target Three Companies via Open-Source Single Sign-On Tool",
-        "fonte": "Infosecurity Magazine",
-        "autor": "Kevin Poireault",
-        "data": "2026-12-08",
-        "url": "https://www.infosecurity-magazine.com/news/attacker-ai-target-companies-via/",
-        "resumo": "The attacker likely used large language models to adapt to its environment at machine speed, while retaining human control of key commands",
-        "imagem": "https://assets.infosecurity-magazine.com/webpage/og/90fb5aa6-ba91-4272-96b8-33c7264adbf6.jpg"
-    },
-    {
-        "titulo": "From JPMorgan to Nestle: Tracking Cyberattacks and Outages",
-        "fonte": "Insurance Journal",
-        "autor": "Jennifer Sealy, Jordan Robertson",
-        "data": "2026-12-08",
-        "url": "https://www.insurancejournal.com/news/international/2026/12/08/894921.htm",
-        "resumo": "In the last quarter of the year, a wave of tech outages and warnings from officials about looming cybersecurity threats has exposed growing concerns that artificial intelligence is creating a crisis unlike any that industry and governments have faced before. …",
-        "imagem": "https://www.insurancejournal.com/app/uploads/2026/12/JPMorgan-Chase-HQ-in-New-York-bloomberg-580x387.jpg"
-    },
-    {
-        "titulo": "Siemens Desigo CC, Siveillance Control",
-        "fonte": "Cisa.gov",
-        "autor": "CISA",
-        "data": "2026-12-08",
-        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-        "resumo": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as &quot;Java4Shell&quot; (tracked as CVE-2026-114938).…",
-        "imagem": ""
-    },
-    {
-        "titulo": "Hitachi Energy RTU500 series CMU",
-        "fonte": "Cisa.gov",
-        "autor": "CISA",
-        "data": "2026-12-08",
-        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-        "resumo": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Rec…",
-        "imagem": ""
-    },
-    {
-        "titulo": "CEFALY Connected",
-        "fonte": "Cisa.gov",
-        "autor": "CISA",
-        "data": "2026-12-08",
-        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
-        "resumo": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* …",
-        "imagem": ""
-    },
-    {
-        "titulo": "Schneider Electric Oracle Java SE and OpenJDK",
-        "fonte": "Cisa.gov",
-        "autor": "CISA",
-        "data": "2026-12-08",
-        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-        "resumo": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applicatio…",
-        "imagem": ""
+        "titulo": "AWS and Lightspeed on your budget: If you spend 30% more on cyber, how much safer are you?",
+        "fonte": "Fortune",
+        "autor": "Wen Shao",
+        "data": "2026-12-09",
+        "url": "https://fortune.com/2026/12/09/cybersecurity-budget-spending-risk-aws-lightspeed-nir-zuk-brainstorm-ai/",
+        "resumo": "Palo Alto Networks founder Nir Zuk had a client whose agents ate through its budget but couldn&#x27;t do real work: &quot;What problems were you trying to solve?&quot;",
+        "imagem": "https://fortune.com/img-assets/wp-content/uploads/2026/12/nir-zuk-chet-kapoor-brainstorm-ai-2026-cyber-60.jpg"
     }
 ]
