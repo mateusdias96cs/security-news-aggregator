@@ -1,182 +1,182 @@
 [
     {
-        "titulo": "China’s Hidden Cyber Risk: Beijing’s Hackers For Hire Complicate AI Cooperation With America",
-        "fonte": "Foreign Affairs",
-        "autor": "December 10",
-        "data": "2026-12-10",
-        "url": "https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk",
-        "resumo": "As the United States and China discuss high-level artificial intelligence cooperation, a new danger has emerged: systemic cybersecurity failure.",
-        "imagem": "https://cdn-live.foreignaffairs.com/sites/default/files/styles/x_large_1x/public/images/2026/12/08/2026-10-22T100308Z_737828094_RC298OA0UAQF_RTRMADP_3_CYBERSECURITY-PHP.JPG?itok=1PmmJuvv"
-    },
-    {
-        "titulo": "The UN, Mozilla, EFF, Citizen Lab, And Even Meta Warn Canada’s C-22 Will Break Encryption. The Senate Overwhelmingly Passes It Anyway.",
-        "fonte": "Techdirt",
-        "autor": "Mike Masnick",
-        "data": "2026-12-09",
-        "url": "http://www.techdirt.com/2026/12/09/the-un-mozilla-eff-citizen-lab-and-even-meta-warn-canadas-c-22-will-break-encryption-the-senate-overwhelmingly-passes-it-anyway/",
-        "resumo": "Things have been a bit crazy here in the US of late (if you hadn’t noticed) so I hadn’t paid as much attention as I should have to our Canadian neighbors up north and their Bill C-22. For all the talk of how Canadians are the sensible country in North America…",
-        "imagem": "http://www.techdirt.com/wp-content/themes/techdirt/assets/images/td-rect-logo-white.png"
-    },
-    {
-        "titulo": "AI helped find a weakness in internet security – what it means for your digital privacy",
-        "fonte": "The Conversation Africa",
-        "autor": "Chetan Jaiswal",
-        "data": "2026-12-09",
-        "url": "https://theconversation.com/ai-helped-find-a-weakness-in-internet-security-what-it-means-for-your-digital-privacy-298656",
-        "resumo": "AI models are beginning to undermine cryptography – in theory. But potential future AIs pose a threat to your privacy today. Here’s how.",
-        "imagem": "https://images.theconversation.com/files/777462/original/file-20261209-62-uv44qu.jpg?ixlib=rb-4.1.1&rect=0%2C351%2C4256%2C2128&q=45&auto=format&w=1356&h=668&fit=crop"
-    },
-    {
-        "titulo": "AI agents are becoming the new online customers, but are businesses ready?",
-        "fonte": "Digital Journal",
-        "autor": "Dr Tim Sandle",
-        "data": "2026-12-09",
-        "url": "https://www.digitaljournal.com/article/ai-agents-are-becoming-the-new-online-customers-but-are-businesses-ready/",
-        "resumo": "Artificial intelligence is changing how consumers interact with businesses, with autonomous agents increasingly researching products, comparing prices and making purchasing decisions. However, this transformation is creating new challenges involving cybersecu…",
-        "imagem": "https://www.digitaljournal.com/wp-content/uploads/2026/09/1733c3dff25b8e26a3ae6f75c035ecc83dc0ee8b.jpg"
-    },
-    {
-        "titulo": "Ransomware’s new threat: Hackers target university data without breaking encryption",
-        "fonte": "Digital Journal",
-        "autor": "Dr Tim Sandle",
-        "data": "2026-12-09",
-        "url": "https://www.digitaljournal.com/article/ransomwares-new-threat-hackers-target-university-data-without-breaking-encryption/",
-        "resumo": "A new wave of cyberattacks targeting universities and healthcare institutions is exposing a significant weakness in digital security. Research from Superna suggests that stolen credentials, rather than sophisticated malware, could provide criminals with acces…",
-        "imagem": "https://www.digitaljournal.com/wp-content/uploads/2022/05/5a39a9bdd86ee020af63a22b58f5181a183c2246.jpg"
-    },
-    {
-        "titulo": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
-        "fonte": "Theregister.com",
-        "autor": "Jessica Lyons",
-        "data": "2026-12-09",
-        "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
-        "resumo": "Thanks, AI",
-        "imagem": "https://image.theregister.com/5299596.webp?width=1200"
-    },
-    {
-        "titulo": "Live: Labor MP breaks ranks to call for gas tax",
-        "fonte": "ABC News (AU)",
-        "autor": "Joshua Boscaini",
-        "data": "2026-12-09",
-        "url": "https://www.abc.net.au/news/2026-12-10/federal-politics-live-blog-labor-mp-calls-for-gas-tax/107481082",
-        "resumo": "Labor backbencher Gordon Reid says gas companies should &quot;pay their fair share&quot; but has stopped short of endorsing the 25 per cent figure backed by independent David Pocock. Follow live.",
-        "imagem": "https://live-production.wcms.abc-cdn.net.au/f5c2e60b9c425e69a697dde312b2826b?impolicy=wcms_crop_resize&cropH=720&cropW=1280&xPos=0&yPos=0&width=862&height=485"
-    },
-    {
-        "titulo": "Admins need to patch this Microsoft .NET Framework flaw right now",
-        "fonte": "Windows Central",
-        "autor": "sean.endicott@futurenet.com (Sean Endicott) , Sean Endicott",
-        "data": "2026-12-09",
-        "url": "https://www.windowscentral.com/microsoft/microsoft-warns-uk-organizations-of-critical-vulnerability-calls-for-immediate-action",
-        "resumo": "Microsoft released an urgent patch for an actively exploited .NET Framework flaw (CVE-2026-142748), highlighting the rising pace of modern cyber threats.",
-        "imagem": "https://cdn.mos.cms.futurecdn.net/FpXHKJ2cAfSGcdyRuZvcFN-1263-80.jpg"
-    },
-    {
-        "titulo": "China-Nexus Threat Actor Weaponizes Cairn In Large-Scale AI-Assisted Attack",
-        "fonte": "Zscaler.com",
-        "autor": "Sudeep Singh Sr Manager",
-        "data": "2026-12-09",
-        "url": "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack",
-        "resumo": "IntroductionIn November 2026, Zscaler ThreatLabz identified a campaign conducted by an unidentified Chinese-speaking threat actor. The threat actor utilized Cairn, an open source agentic offensive framework (AOF), along with the DeepSeek-Flash-Cyber AI model …",
-        "imagem": "https://www.zscaler.com/sites/default/files/images/blogs/cairn_blog_cover.jpg"
-    },
-    {
-        "titulo": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-        "fonte": "Europa.eu",
-        "autor": "",
-        "data": "2026-12-09",
-        "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-        "resumo": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
-        "imagem": "https://www.ecb.europa.eu/press/key/shared/img/socialmedia/social-default.jpg?0dbb2de262f4f1fcaeae410be132177a"
-    },
-    {
-        "titulo": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
-        "fonte": "Decrypt",
-        "autor": "Jose Antonio Lanz",
-        "data": "2026-12-09",
-        "url": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
-        "resumo": "Crypto Twitter gave Cloudflare CEO Matthew Prince a taste of his own medicine, spreading bogus hack rumors as the company’s shares fell more than 5% before the opening bell.",
-        "imagem": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/Chart4_red-gID_7.png"
-    },
-    {
-        "titulo": "UK companies warned to &#x27;take immediate action&#x27; over &#x27;critical vulnerability&#x27; affecting Microsoft",
-        "fonte": "Dailymail.com",
-        "autor": "Rory Tingle",
-        "data": "2026-12-09",
-        "url": "https://www.dailymail.com/news/article-16357523/UK-companies-warned-immediate-action-critical-vulnerability-affecting-Microsoft.html",
-        "resumo": "The National Cyber Security Centre has advised UK organisations to take &quot;immediate action&quot; to address a &quot;critical vulnerability&quot; affecting a Microsoft service.",
-        "imagem": "https://i.dailymail.com/1s/2026/12/09/17/112992833-0-image-a-41_1796836133207.jpg"
-    },
-    {
-        "titulo": "12 years of the GitHub Security Bug Bounty program",
+        "titulo": "Artex: AI autonomous penetration testing system",
         "fonte": "Github.com",
-        "autor": "Shilpa Kumari",
-        "data": "2026-12-09",
-        "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-        "resumo": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here&#x27;s a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Boun…",
-        "imagem": "https://blog.github.com/wp-content/uploads/2021/06/GitHub-Bug-Bounty_for-social.png"
+        "autor": "",
+        "data": "2026-12-11",
+        "url": "https://github.com/BaaRai/ARTEX",
+        "resumo": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. - BaaRai/ARTEX",
+        "imagem": "https://opengraph.githubassets.com/2a90b772408215baf0d6691e6ef91a64fe1240d3e1eb82a8f259f0687a653361/BaaRai/ARTEX"
     },
     {
-        "titulo": "Enclave launches bot that connects cybersecurity engineers with proactive alerts and one-click solutions",
-        "fonte": "SiliconANGLE News",
-        "autor": "Kyt Dotson",
-        "data": "2026-12-09",
-        "url": "https://siliconangle.com/2026/12/09/enclave-launches-bot-that-connects-cybersecurity-engineers-with-proactive-alerts-and-one-click-solutions/",
-        "resumo": "Enclave AI Inc., an agentic artificial intelligence cybersecurity platform, today announced a new interface that messages engineers directly, giving them a heads-up when things change or need their attention. The newly launched Enclave Bot sends security aler…",
-        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2025/01/bluckducksecurityreport.png"
+        "titulo": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+        "fonte": "Sans.edu",
+        "autor": "",
+        "data": "2026-12-11",
+        "url": "https://isc.sans.edu/diary/33604",
+        "resumo": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVS…",
+        "imagem": "https://isc.sans.edu/diaryimages/images/Dec_2026_1_1.png"
     },
     {
-        "titulo": "AI Uncovers Severe Windows Server Flaw, and Hackers Are Already Exploiting It",
+        "titulo": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+        "fonte": "BleepingComputer",
+        "autor": "Lawrence Abrams",
+        "data": "2026-12-10",
+        "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+        "resumo": "An exposed ransomware staging server has revealed a threat actor&#x27;s compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+        "imagem": "https://www.bleepstatic.com/content/hl-images/2024/12/10/hacker-box.jpg"
+    },
+    {
+        "titulo": "Microsoft rushes out second IIS fix for another exploited bug",
+        "fonte": "iTnews",
+        "autor": "Juha Saarinen",
+        "data": "2026-12-10",
+        "url": "https://www.itnews.com.au/news/microsoft-rushes-out-second-iis-fix-for-another-exploited-bug-631049",
+        "resumo": "Out-of-band emergency update follows patch for exploited NemesIIS vulnerability.",
+        "imagem": "https://i.nextmedia.com.au/News/avalanche.jpg"
+    },
+    {
+        "titulo": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+        "fonte": "BleepingComputer",
+        "autor": "Bill Toulas",
+        "data": "2026-12-10",
+        "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+        "resumo": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/11/25/paloalto.jpg"
+    },
+    {
+        "titulo": "Not Just NemesIIS: Microsoft Discloses Similar Flaw Also Being Exploited",
         "fonte": "PCMag.com",
         "autor": "Michael Kan",
-        "data": "2026-12-09",
-        "url": "https://uk.pcmag.com/ai/168974/ai-uncovers-severe-windows-server-flaw-and-hackers-are-already-exploiting",
-        "resumo": "The flaw, CVE-2026-142748, also known as NemesIIS, received a severity score of 9.8 from Microsoft. Security firms are now detecting active exploitation. A severe vulnerability in Microsoft’s popular Windows web server software is raising fears of mass exploi…",
-        "imagem": "https://sm.pcmag.com/pcmag_uk/news/a/ai-uncover/ai-uncovers-severe-windows-server-flaw-and-hackers-are-alrea_24uy.jpg"
+        "data": "2026-12-10",
+        "url": "https://uk.pcmag.com/security/168997/not-just-nemesiis-microsoft-discloses-similar-flaw-also-being-exploited",
+        "resumo": "Microsoft just released an emergency patch for a new vulnerability, which it lists as an 8.1 for severity with a &#x27;high&#x27; attack complexity. When it rains, it pours: Microsoft has just released an emergency patch for another serious flaw in its server software …",
+        "imagem": "https://sm.pcmag.com/pcmag_uk/news/n/not-just-n/not-just-nemesiis-microsoft-discloses-similar-flaw-also-bein_dr7d.jpg"
     },
     {
-        "titulo": "AI Uncovers Severe Windows Server Flaw, and Hackers Are Already Exploiting It",
+        "titulo": "KeyScope",
+        "fonte": "Kitploit.com",
+        "autor": "",
+        "data": "2026-12-10",
+        "url": "https://kitploit.com/en/tools/github/insider77circle/keyscope",
+        "resumo": "How AI turns password attacks from blind enumeration into adaptive campaigns - and the detection rules and countermeasures that stop them. Research and defenses, no working attack code.",
+        "imagem": "https://assets.kitploit.com/production/public/tools/65871/4d0092f8b931054920502b6aedd5340bce5f6c148d1fcac2b9877f88c4339f3a-social-v1.webp"
+    },
+    {
+        "titulo": "We Mean It. NemesIIS Changes Everything, Again. (But For Real This Time).",
+        "fonte": "Forrester.com",
+        "autor": "Erik Nost",
+        "data": "2026-12-10",
+        "url": "https://www.forrester.com/blogs/we-mean-it-nemesiis-changes-everything-again-but-for-real-this-time/",
+        "resumo": "I don’t like blogging about specific vulnerabilities because we’re industry analysts, not threat analysts. We have amazing perspectives on cyber programs, what your peers are doing, and how the market is responding. There are hundreds of incredible threat res…",
+        "imagem": "https://go.forrester.com/wp-content/uploads/2026/12/We-Mean-It.-NemesIIS-Changes-Everything-Again.-But-For-Real-This-Time.--scaled.jpg"
+    },
+    {
+        "titulo": "N.B. government websites impacted by ‘global cyber security threat’ getting back online",
+        "fonte": "CBC News",
+        "autor": "Oliver Pearson",
+        "data": "2026-12-10",
+        "url": "https://www.cbc.ca/news/canada/new-brunswick/new-brunswick-cyber-security-threat-webpages-9.7456452",
+        "resumo": "The majority of the New Brunswick government’s webpages impacted on Wednesday have been restored and no government or personal data has been compromised, according to the province.",
+        "imagem": "https://i.cbc.ca/ais/8f941959-4385-42f8-8dde-f063266e1b83,1762198528882/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+    },
+    {
+        "titulo": "Australian government says wave of cyberattacks to weigh on sentiment and economy",
+        "fonte": "CNA",
+        "autor": "",
+        "data": "2026-12-10",
+        "url": "https://www.channelnewsasia.com/business/australian-government-says-wave-cyberattacks-weigh-sentiment-and-economy-6708931",
+        "resumo": "SYDNEY, Dec 11 : A wave of cyberattacks across retail, banking and service sectors will hurt Australia&#x27;s economy, the government said on Friday, as the country&#x27;s biggest grocer remained offline for a fourth day during the key pre-Christmas shopping period.In …",
+        "imagem": "https://dam.mediacorp.sg/image/upload/s--UlCHcfJt--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-10T214504Z_1_LYNXMPEMB92H3_RTROPTP_3_AUSTRALIA-NORTHERNMINERALS-LAWSUIT.JPG?itok=A2WPcHBn"
+    },
+    {
+        "titulo": "New TurnTag ICS malware changed settings in attacks on water utilities",
+        "fonte": "BleepingComputer",
+        "autor": "Bill Toulas",
+        "data": "2026-12-10",
+        "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+        "resumo": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
+        "imagem": "https://www.bleepstatic.com/content/hl-images/2023/08/11/industrial-control-system.jpg"
+    },
+    {
+        "titulo": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+        "fonte": "BleepingComputer",
+        "autor": "Lawrence Abrams",
+        "data": "2026-12-10",
+        "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+        "resumo": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
+        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/05/27/FBI.jpg"
+    },
+    {
+        "titulo": "Hackers Exploit Critical NemesIIS Flaw to Breach Microsoft IIS Servers",
+        "fonte": "HackRead",
+        "autor": "Deeba Ahmed",
+        "data": "2026-12-10",
+        "url": "https://hackread.com/hackers-exploit-nemesiis-flaw-breach-microsoft-iis-servers/",
+        "resumo": "Attackers are exploiting the critical NemesIIS flaw in Microsoft IIS. See which servers need patching and how to check for signs of a past compromise.",
+        "imagem": "https://hackread.com/wp-content/uploads/2026/12/hackers-exploit-nemesiis-flaw-breach-microsoft-iis-servers.jpg"
+    },
+    {
+        "titulo": "Kash Patel Faces Demand to Testify After Congressman Accuses FBI Chief of Trying to Conceal Major Cybersecurity Breach",
+        "fonte": "Radaronline.com",
+        "autor": "Radar Staff",
+        "data": "2026-12-10",
+        "url": "https://radaronline.com/p/kash-patel-testify-congressman-accuses-trying-conceal-cybersecurity-breach/",
+        "resumo": "A House Democrat claimed that Kash Patel ordered employees not to document the investigation into a hack of the National Crime Information Center.",
+        "imagem": "https://media.radaronline.com/brand-img/BTZYygNFB/0x0/kash-patel-testify-congressman-accuses-trying-conceal-cybersecurity-breach-1796915265640.jpg"
+    },
+    {
+        "titulo": "Planning for the holidays, and your next cybersecurity event",
+        "fonte": "Talosintelligence.com",
+        "autor": "Pierre Cadieux",
+        "data": "2026-12-10",
+        "url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
+        "resumo": "Pierre offers tips on staying ahead of new security threats while making sure to acknowledge your team&#x27;s hard work during this busy season.",
+        "imagem": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/size/w1200/2026/12/threat_source-1.jpg"
+    },
+    {
+        "titulo": "NemesIIS Flaw in Windows Server Software Now Widely Exploited",
         "fonte": "PCMag.com",
         "autor": "Michael Kan",
-        "data": "2026-12-09",
-        "url": "https://uk.pcmag.com/ai/168974/ai-uncovers-severe-windows-server-flaw-and-hackers-are-already-exploiting-it",
-        "resumo": "The flaw, CVE-2026-142748, also known as NemesIIS, received a severity score of 9.8 from Microsoft. Security firms are now detecting active exploitation. A severe vulnerability in Microsoft’s popular Windows web server software is raising fears of mass exploi…",
-        "imagem": "https://sm.pcmag.com/pcmag_uk/news/a/ai-uncover/ai-uncovers-severe-windows-server-flaw-and-hackers-are-alrea_z5um.jpg"
+        "data": "2026-12-10",
+        "url": "https://uk.pcmag.com/security/168993/nemesiis-flaw-in-windows-server-software-now-widely-exploited",
+        "resumo": "Researchers have seen a surge in exploitation attempts, including efforts to deploy malware and ransomware on affected web servers, thanks to the easy-to-abuse NemesIIS flaw. As experts feared, the newly disclosed critical flaw in Microsoft’s web server softw…",
+        "imagem": "https://sm.pcmag.com/pcmag_uk/news/n/nemesiis-f/nemesiis-flaw-in-windows-server-software-now-widely-exploite_vcy2.jpg"
     },
     {
-        "titulo": "Anthropic Bans Use of Claude To Research Vulnerabilities In Widely Used Encryption",
-        "fonte": "Slashdot.org",
-        "autor": "BeauHD",
-        "data": "2026-12-09",
-        "url": "https://it.slashdot.org/story/26/12/08/2318231/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
-        "resumo": "Anthropic has banned all Claude users from using its latest models to discover vulnerabilities in widely used cryptographic algorithms, their post-quantum replacements and secure communication protocols. The restrictions extend even to verified cybersecurity …",
-        "imagem": "https://a.fsdn.com/sd/topics/encryption_64.png"
+        "titulo": "Insignary Launches Clarity RX to Show Which Vulnerable Software Is Running and Exposed",
+        "fonte": "HackRead",
+        "autor": "CyberNewswire",
+        "data": "2026-12-10",
+        "url": "https://hackread.com/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed/",
+        "resumo": "Toronto, Canada, 10th December 2026, CyberNewswire",
+        "imagem": "https://hackread.com/wp-content/uploads/2026/10/insignary_logo_1791211062PNrqmaRSIt.jpg"
     },
     {
-        "titulo": "Ethereum Foundation enters ‘war mode’ to deliver quantum-resistant transactions by Q1 2027",
-        "fonte": "CryptoSlate",
-        "autor": "Oluwapelumi Adejumo",
-        "data": "2026-12-09",
-        "url": "https://cryptoslate.com/ethereum-foundation-enters-war-mode-to-deliver-quantum-resistant-transactions-by-q1-2027/",
-        "resumo": "The Foundation favors rolling out Hegotá in early 2027, while a separate plan to protect validator signatures is still taking shape. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your i…",
-        "imagem": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-signature-lock-retrofit-960x720.webp"
+        "titulo": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+        "fonte": "BleepingComputer",
+        "autor": "Bill Toulas",
+        "data": "2026-12-10",
+        "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+        "resumo": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
+        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/06/19/Fortinet.jpg"
     },
     {
-        "titulo": "Deepfakes are coming for Europe’s corporate reputations—and few companies are ready",
-        "fonte": "Fortune",
-        "autor": "Anna Desmarais",
-        "data": "2026-12-09",
-        "url": "https://fortune.com/2026/12/09/deepfakes-coming-for-europe-corporate-reputations-few-companies-are-ready/",
-        "resumo": "From fabricated incidents involving major brands and impersonations of executives, AI-enabled attacks are exposing businesses to reputational damage and financial losses—often for events that never happened.",
-        "imagem": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1167464772.jpg"
+        "titulo": "Why Australia’s Corporate Giants Make Juicy Targets for Hackers",
+        "fonte": "Insurance Journal",
+        "autor": "Karen Leigh, Brandon Livesay, Ainslie Chandler",
+        "data": "2026-12-10",
+        "url": "https://www.insurancejournal.com/news/international/2026/12/10/895360.htm",
+        "resumo": "Hackers are wreaking havoc in Australia in an unprecedented wave of cyberattacks, disrupting operations everywhere from banks to supermarkets. Retail giant Wesfarmers Ltd. became the latest victim on Thursday as the company said it was investigating a cyberse…",
+        "imagem": "https://www.insurancejournal.com/app/uploads/2026/12/woolworths-app-on-smartphone-bloomberg-scaled.jpg"
     },
     {
-        "titulo": "AWS and Lightspeed on your budget: If you spend 30% more on cyber, how much safer are you?",
-        "fonte": "Fortune",
-        "autor": "Wen Shao",
-        "data": "2026-12-09",
-        "url": "https://fortune.com/2026/12/09/cybersecurity-budget-spending-risk-aws-lightspeed-nir-zuk-brainstorm-ai/",
-        "resumo": "Palo Alto Networks founder Nir Zuk had a client whose agents ate through its budget but couldn&#x27;t do real work: &quot;What problems were you trying to solve?&quot;",
-        "imagem": "https://fortune.com/img-assets/wp-content/uploads/2026/12/nir-zuk-chet-kapoor-brainstorm-ai-2026-cyber-60.jpg"
+        "titulo": "Show HN: An open database of 1,300 AI benchmarks for LLMs, agents and robots",
+        "fonte": "Github.com",
+        "autor": "thywis",
+        "data": "2026-12-10",
+        "url": "https://github.com/FrontierMiningLab/awesome-ai-benchmarks",
+        "resumo": "A map of 1,319 benchmarks for LLMs, AI agents and physical AI since 2025, by domain and by model: what each tests, who made it, open or closed, and frontier models&amp;#39; scores. - FrontierMiningLab/...",
+        "imagem": "https://opengraph.githubassets.com/d46d2ab5b2e09a31e1c014aef9f0b2bc72ba4762a081f3977bc401018797fc0d/FrontierMiningLab/awesome-ai-benchmarks"
     }
 ]
