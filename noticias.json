@@ -1,182 +1,182 @@
 [
     {
-        "titulo": "Artex: AI autonomous penetration testing system",
-        "fonte": "Github.com",
+        "titulo": "Passport scandal: UK, Sri Lanka launch probes",
+        "fonte": "The Punch",
+        "autor": "Dare Akogun",
+        "data": "2026-12-11",
+        "url": "https://punchng.com/passport-scandal-uk-sri-lanka-launch-probes/",
+        "resumo": "UK and Sri Lanka launch probes into a passport data breach exposing records of millions across six countries, with Nigeria reportedly the worst hit. Read More: https://punchng.com/passport-scandal-uk-sri-lanka-launch-probes/",
+        "imagem": "https://cdn.punchng.com/wp-content/uploads/2016/10/17155511/punchlogo.png"
+    },
+    {
+        "titulo": "Trump gives civilian agencies 90 days to assess cyber risks on internet-facing systems",
+        "fonte": "Nextgov",
+        "autor": "David DiMolfetta",
+        "data": "2026-12-11",
+        "url": "https://www.nextgov.com/cybersecurity/2026/12/trump-gives-civilian-agencies-90-days-assess-cyber-risks-internet-facing-systems/417749/",
+        "resumo": "The memo directs agencies to use AI in their reviews and gives regulators 60 days to set terms for penalty relief when companies promptly disclose and fix security flaws.",
+        "imagem": "https://cdn.nextgov.com/media/img/cd/2026/12/11/121126WHNG/route-fifty-lead-image.jpg?1797029304"
+    },
+    {
+        "titulo": "Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say | CNN Politics",
+        "fonte": "CNN",
+        "autor": "Sean Lyngaas",
+        "data": "2026-12-11",
+        "url": "https://www.cnn.com/2026/12/11/politics/chinese-speaking-hackers-ai-breach-80-us-government-websites",
+        "resumo": "Chinese-speaking hackers used an AI tool to compromise more than 80 different US government websites in a matter of hours this week, according to new research, underscoring the frantic pace at which AI-assisted hacks are stretching government defenses.",
+        "imagem": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1249029712.jpg?c=original"
+    },
+    {
+        "titulo": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies - Newsday",
+        "fonte": "Newsday",
+        "autor": "The Associated Press",
+        "data": "2026-12-11",
+        "url": "https://www.newsday.com/news/nation/unemployment-systems-offline-cyberattacks-ai-states-r06299",
+        "resumo": "Maryland Gov. Wes Moore declared a state of emergency Friday over the cyberattacks that touched off shutdowns of government web portals in multiple states over the past week.",
+        "imagem": "https://cdn.newsday.com/ace/c:ZTE5YWMyY2QtNTRkZS00:MWIwM2I4NTUtYjNlYS00/landscape/1280"
+    },
+    {
+        "titulo": "Britain&#x27;s biggest DIY stores, Ryanair, and Boots all are targeted in apparent cyber-attack",
+        "fonte": "Dailymail.com",
+        "autor": "Robert Folker",
+        "data": "2026-12-11",
+        "url": "https://www.dailymail.com/news/article-16363281/DIY-stores-cyber-attack-Ryanair-passengers-leaked-data-breach.html",
+        "resumo": "Three of Britain&#x27;s biggest DIY retailers have been targeted by what appears to be a coordinated cyber-attack as 500,000 Ryanair passengers&#x27; details are leaked in a data breach.",
+        "imagem": "https://i.dailymail.com/1s/2026/12/11/19/113041031-0-image-m-53_1797018001190.jpg"
+    },
+    {
+        "titulo": "Maryland Declares State Of Emergency After Cyberattacks Throttle Government Agencies",
+        "fonte": "HuffPost",
+        "autor": "AP",
+        "data": "2026-12-11",
+        "url": "https://www.huffpost.com/entry/maryland-cyberattacks-state-of-emergency-ai_n_6b1c5038e4b09299d34998ce",
+        "resumo": "Unemployment portals in several states have been hit.",
+        "imagem": "https://img.huffingtonpost.com/asset/6b1c53631800009da9d9aef2.jpeg?cache=3wv3oNDmf1&ops=1778_1000"
+    },
+    {
+        "titulo": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+        "fonte": "KPRC Click2Houston",
+        "autor": "Geoff Mulvihill",
+        "data": "2026-12-11",
+        "url": "https://www.click2houston.com/business/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
+        "resumo": "Maryland Gov. Wes Moore declared a state of emergency Friday over the cyberattacks that touched off shutdowns of government web portals in multiple states over the past week.",
+        "imagem": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/MJPZAEZVNFHINPZCXTMRL2SKTQ.jpg?api_key=click2houston_85fdeb57f8cd3635"
+    },
+    {
+        "titulo": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+        "fonte": "Theregister.com",
+        "autor": "Jessica Lyons",
+        "data": "2026-12-11",
+        "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+        "resumo": "&#x27;One of the most dangerous vulnerabilities I’ve seen in my career,&#x27; ThreatLocker CEO tells The Reg",
+        "imagem": "https://image.theregister.com/5314340.webp?width=1200"
+    },
+    {
+        "titulo": "Cook, Continuous Improvement in Financial Stability Analysis",
+        "fonte": "Federalreserve.gov",
         "autor": "",
         "data": "2026-12-11",
-        "url": "https://github.com/BaaRai/ARTEX",
-        "resumo": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. - BaaRai/ARTEX",
-        "imagem": "https://opengraph.githubassets.com/2a90b772408215baf0d6691e6ef91a64fe1240d3e1eb82a8f259f0687a653361/BaaRai/ARTEX"
+        "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+        "resumo": "Thank you, Yelena, for the kind introduction. 1 It is always a pleasure to be back in New York. The early training and education I received in this city a",
+        "imagem": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
     },
     {
-        "titulo": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
-        "fonte": "Sans.edu",
-        "autor": "",
+        "titulo": "A Staggering Exploit Is Letting Hackers Attack Microsoft Windows Machines",
+        "fonte": "Futurism",
+        "autor": "Frank Landymore",
         "data": "2026-12-11",
-        "url": "https://isc.sans.edu/diary/33604",
-        "resumo": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVS…",
-        "imagem": "https://isc.sans.edu/diaryimages/images/Dec_2026_1_1.png"
+        "url": "https://futurism.com/artificial-intelligence/staggering-exploit-microsoft-windows",
+        "resumo": "A critical Windows vulnerability is actively being exploited by hackers to breach organization&#x27;s cloud infrastructure and install backdoors.",
+        "imagem": "https://futurism.com/wp-content/uploads/2026/12/exploit-hackers-microsoft-windows.jpg?w=1200"
     },
     {
-        "titulo": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-        "fonte": "BleepingComputer",
-        "autor": "Lawrence Abrams",
-        "data": "2026-12-10",
-        "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-        "resumo": "An exposed ransomware staging server has revealed a threat actor&#x27;s compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
-        "imagem": "https://www.bleepstatic.com/content/hl-images/2024/12/10/hacker-box.jpg"
+        "titulo": "FG takes over NIS data, visa systems after breach",
+        "fonte": "The Punch",
+        "autor": "Fawzi Kehinde",
+        "data": "2026-12-11",
+        "url": "https://punchng.com/fg-takes-over-nis-data-visa-systems-after-breach/",
+        "resumo": "The FG has moved NIS data and visa systems into government-owned infrastructure after a breach exposed travel records, Interior Minister Tunji-Ojo says. Read More: https://punchng.com/fg-takes-over-nis-data-visa-systems-after-breach/",
+        "imagem": "https://punchng.com/wp-content/uploads/2026/06/Tunji-Ojo_1782550569.webp"
     },
     {
-        "titulo": "Microsoft rushes out second IIS fix for another exploited bug",
-        "fonte": "iTnews",
-        "autor": "Juha Saarinen",
-        "data": "2026-12-10",
-        "url": "https://www.itnews.com.au/news/microsoft-rushes-out-second-iis-fix-for-another-exploited-bug-631049",
-        "resumo": "Out-of-band emergency update follows patch for exploited NemesIIS vulnerability.",
-        "imagem": "https://i.nextmedia.com.au/News/avalanche.jpg"
+        "titulo": "ShadowWraith &amp; FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+        "fonte": "Microsoft.com",
+        "autor": "Microsoft Threat Intelligence",
+        "data": "2026-12-11",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+        "resumo": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered com…",
+        "imagem": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/ShadowWraith-and-FrostyMorph-Secret-Blizzard-featured.png"
     },
     {
-        "titulo": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-        "fonte": "BleepingComputer",
-        "autor": "Bill Toulas",
-        "data": "2026-12-10",
-        "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-        "resumo": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
-        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/11/25/paloalto.jpg"
+        "titulo": "Microsoft issues emergency security patch to business users after ‘active exploitation’",
+        "fonte": "ZDNet",
+        "autor": "Kyle Kucharski",
+        "data": "2026-12-11",
+        "url": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/",
+        "resumo": "A second security flaw is discovered in Windows’ Internet Information Services, potentially allowing for remote code injection.",
+        "imagem": "https://www.zdnet.com/wp-content/uploads/sites/3/0db8769d-f77b-40a2-b1a4-a5ec1b33a583.jpg?resize=1200,675"
     },
     {
-        "titulo": "Not Just NemesIIS: Microsoft Discloses Similar Flaw Also Being Exploited",
-        "fonte": "PCMag.com",
-        "autor": "Michael Kan",
-        "data": "2026-12-10",
-        "url": "https://uk.pcmag.com/security/168997/not-just-nemesiis-microsoft-discloses-similar-flaw-also-being-exploited",
-        "resumo": "Microsoft just released an emergency patch for a new vulnerability, which it lists as an 8.1 for severity with a &#x27;high&#x27; attack complexity. When it rains, it pours: Microsoft has just released an emergency patch for another serious flaw in its server software …",
-        "imagem": "https://sm.pcmag.com/pcmag_uk/news/n/not-just-n/not-just-nemesiis-microsoft-discloses-similar-flaw-also-bein_dr7d.jpg"
+        "titulo": "Meghan Markle &amp; Prince Harry’s Passports Leaked in Major Security Breach: Report",
+        "fonte": "The Hollywood Gossip",
+        "autor": "Tyler Johnson",
+        "data": "2026-12-11",
+        "url": "https://www.thehollywoodgossip.com/meghan-markle-prince-harrys-passports-leaked-in-major-security-breach-report/",
+        "resumo": "Reading Time: 3 minutesHarry and Meghan are victims of a shocking security breach. Meghan Markle &amp; Prince Harry’s Passports Leaked in Major Security Breach: Report was originally published on The Hollywood Gossip.",
+        "imagem": "https://cdn.thehollywoodgossip.com/uploads/2026/12/GettyImages-2271711930-4-scaled.jpg"
     },
     {
-        "titulo": "KeyScope",
-        "fonte": "Kitploit.com",
-        "autor": "",
-        "data": "2026-12-10",
-        "url": "https://kitploit.com/en/tools/github/insider77circle/keyscope",
-        "resumo": "How AI turns password attacks from blind enumeration into adaptive campaigns - and the detection rules and countermeasures that stop them. Research and defenses, no working attack code.",
-        "imagem": "https://assets.kitploit.com/production/public/tools/65871/4d0092f8b931054920502b6aedd5340bce5f6c148d1fcac2b9877f88c4339f3a-social-v1.webp"
+        "titulo": "ShinyHunter’s FBI data raid affected 100,000+ people, congressman reveals",
+        "fonte": "Theregister.com",
+        "autor": "Connor Jones",
+        "data": "2026-12-11",
+        "url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
+        "resumo": "Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct",
+        "imagem": "https://image.theregister.com/5316165.webp?width=1200"
     },
     {
-        "titulo": "We Mean It. NemesIIS Changes Everything, Again. (But For Real This Time).",
-        "fonte": "Forrester.com",
-        "autor": "Erik Nost",
-        "data": "2026-12-10",
-        "url": "https://www.forrester.com/blogs/we-mean-it-nemesiis-changes-everything-again-but-for-real-this-time/",
-        "resumo": "I don’t like blogging about specific vulnerabilities because we’re industry analysts, not threat analysts. We have amazing perspectives on cyber programs, what your peers are doing, and how the market is responding. There are hundreds of incredible threat res…",
-        "imagem": "https://go.forrester.com/wp-content/uploads/2026/12/We-Mean-It.-NemesIIS-Changes-Everything-Again.-But-For-Real-This-Time.--scaled.jpg"
+        "titulo": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+        "fonte": "Securityweek.com",
+        "autor": "SecurityWeek News",
+        "data": "2026-12-11",
+        "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+        "resumo": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber Command Hack, Celebrity Passports Expose…",
+        "imagem": "https://www.securityweek.com/wp-content/uploads/2023/10/cybersecurity-news.jpg"
     },
     {
-        "titulo": "N.B. government websites impacted by ‘global cyber security threat’ getting back online",
-        "fonte": "CBC News",
-        "autor": "Oliver Pearson",
-        "data": "2026-12-10",
-        "url": "https://www.cbc.ca/news/canada/new-brunswick/new-brunswick-cyber-security-threat-webpages-9.7456452",
-        "resumo": "The majority of the New Brunswick government’s webpages impacted on Wednesday have been restored and no government or personal data has been compromised, according to the province.",
-        "imagem": "https://i.cbc.ca/ais/8f941959-4385-42f8-8dde-f063266e1b83,1762198528882/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-    },
-    {
-        "titulo": "Australian government says wave of cyberattacks to weigh on sentiment and economy",
-        "fonte": "CNA",
-        "autor": "",
-        "data": "2026-12-10",
-        "url": "https://www.channelnewsasia.com/business/australian-government-says-wave-cyberattacks-weigh-sentiment-and-economy-6708931",
-        "resumo": "SYDNEY, Dec 11 : A wave of cyberattacks across retail, banking and service sectors will hurt Australia&#x27;s economy, the government said on Friday, as the country&#x27;s biggest grocer remained offline for a fourth day during the key pre-Christmas shopping period.In …",
-        "imagem": "https://dam.mediacorp.sg/image/upload/s--UlCHcfJt--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-10T214504Z_1_LYNXMPEMB92H3_RTROPTP_3_AUSTRALIA-NORTHERNMINERALS-LAWSUIT.JPG?itok=A2WPcHBn"
-    },
-    {
-        "titulo": "New TurnTag ICS malware changed settings in attacks on water utilities",
-        "fonte": "BleepingComputer",
-        "autor": "Bill Toulas",
-        "data": "2026-12-10",
-        "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-        "resumo": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
-        "imagem": "https://www.bleepstatic.com/content/hl-images/2023/08/11/industrial-control-system.jpg"
-    },
-    {
-        "titulo": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-        "fonte": "BleepingComputer",
-        "autor": "Lawrence Abrams",
-        "data": "2026-12-10",
-        "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-        "resumo": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
-        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/05/27/FBI.jpg"
-    },
-    {
-        "titulo": "Hackers Exploit Critical NemesIIS Flaw to Breach Microsoft IIS Servers",
+        "titulo": "Hackers Target Unemployment Systems in 17 US States, Disrupt Online Portals",
         "fonte": "HackRead",
         "autor": "Deeba Ahmed",
-        "data": "2026-12-10",
-        "url": "https://hackread.com/hackers-exploit-nemesiis-flaw-breach-microsoft-iis-servers/",
-        "resumo": "Attackers are exploiting the critical NemesIIS flaw in Microsoft IIS. See which servers need patching and how to check for signs of a past compromise.",
-        "imagem": "https://hackread.com/wp-content/uploads/2026/12/hackers-exploit-nemesiis-flaw-breach-microsoft-iis-servers.jpg"
+        "data": "2026-12-11",
+        "url": "https://hackread.com/hackers-unemployment-systems-us-states-disrupt-portals/",
+        "resumo": "Cyberattacks hit unemployment systems in 17 US states, forcing portal shutdowns, exposing claimant data and prompting a federal fraud investigation.",
+        "imagem": "https://hackread.com/wp-content/uploads/2026/12/hackers-unemployment-systems-us-states-disrupt-portals.jpg"
     },
     {
-        "titulo": "Kash Patel Faces Demand to Testify After Congressman Accuses FBI Chief of Trying to Conceal Major Cybersecurity Breach",
-        "fonte": "Radaronline.com",
-        "autor": "Radar Staff",
-        "data": "2026-12-10",
-        "url": "https://radaronline.com/p/kash-patel-testify-congressman-accuses-trying-conceal-cybersecurity-breach/",
-        "resumo": "A House Democrat claimed that Kash Patel ordered employees not to document the investigation into a hack of the National Crime Information Center.",
-        "imagem": "https://media.radaronline.com/brand-img/BTZYygNFB/0x0/kash-patel-testify-congressman-accuses-trying-conceal-cybersecurity-breach-1796915265640.jpg"
+        "titulo": "Hackers Are Mass-Exploiting A Critical Windows Vulnerability Discovered With AI, Forcing Microsoft To Issue Another Emergency Security Update",
+        "fonte": "Wccftech",
+        "autor": "Sebastian Castellanos",
+        "data": "2026-12-11",
+        "url": "https://wccftech.com/hackers-are-mass-exploiting-a-critical-windows-vulnerability-discovered-with-ai-forcing-microsoft-to-issue-another-emergency-security-update/",
+        "resumo": "Microsoft&#x27;s cybersecurity nightmare continues. Just two days after addressing a staggering 1,329 security vulnerabilities as part of its December 2026 Patch Tuesday, the Redmond giant has been forced to release another emergency security update as hackers agg…",
+        "imagem": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Windows_Security_Feature_1080p.jpg"
     },
     {
-        "titulo": "Planning for the holidays, and your next cybersecurity event",
-        "fonte": "Talosintelligence.com",
-        "autor": "Pierre Cadieux",
-        "data": "2026-12-10",
-        "url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
-        "resumo": "Pierre offers tips on staying ahead of new security threats while making sure to acknowledge your team&#x27;s hard work during this busy season.",
-        "imagem": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/size/w1200/2026/12/threat_source-1.jpg"
+        "titulo": "This Week In Security: Shaky Curves, NemesIIS, HashiCorp Keys, Malicious Slicers",
+        "fonte": "Hackaday",
+        "autor": "Mike Kershaw",
+        "data": "2026-12-11",
+        "url": "https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/",
+        "resumo": "Last week we ended with the NSA telling National Security Systems to move to post-quantum cryptography immediately, citing discoveries disclosed by unnamed “frontier SI companies,” and [Filippo Valsorda] reading between …read more",
+        "imagem": "https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg"
     },
     {
-        "titulo": "NemesIIS Flaw in Windows Server Software Now Widely Exploited",
-        "fonte": "PCMag.com",
-        "autor": "Michael Kan",
-        "data": "2026-12-10",
-        "url": "https://uk.pcmag.com/security/168993/nemesiis-flaw-in-windows-server-software-now-widely-exploited",
-        "resumo": "Researchers have seen a surge in exploitation attempts, including efforts to deploy malware and ransomware on affected web servers, thanks to the easy-to-abuse NemesIIS flaw. As experts feared, the newly disclosed critical flaw in Microsoft’s web server softw…",
-        "imagem": "https://sm.pcmag.com/pcmag_uk/news/n/nemesiis-f/nemesiis-flaw-in-windows-server-software-now-widely-exploite_vcy2.jpg"
-    },
-    {
-        "titulo": "Insignary Launches Clarity RX to Show Which Vulnerable Software Is Running and Exposed",
-        "fonte": "HackRead",
-        "autor": "CyberNewswire",
-        "data": "2026-12-10",
-        "url": "https://hackread.com/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed/",
-        "resumo": "Toronto, Canada, 10th December 2026, CyberNewswire",
-        "imagem": "https://hackread.com/wp-content/uploads/2026/10/insignary_logo_1791211062PNrqmaRSIt.jpg"
-    },
-    {
-        "titulo": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-        "fonte": "BleepingComputer",
-        "autor": "Bill Toulas",
-        "data": "2026-12-10",
-        "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-        "resumo": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
-        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/06/19/Fortinet.jpg"
-    },
-    {
-        "titulo": "Why Australia’s Corporate Giants Make Juicy Targets for Hackers",
-        "fonte": "Insurance Journal",
-        "autor": "Karen Leigh, Brandon Livesay, Ainslie Chandler",
-        "data": "2026-12-10",
-        "url": "https://www.insurancejournal.com/news/international/2026/12/10/895360.htm",
-        "resumo": "Hackers are wreaking havoc in Australia in an unprecedented wave of cyberattacks, disrupting operations everywhere from banks to supermarkets. Retail giant Wesfarmers Ltd. became the latest victim on Thursday as the company said it was investigating a cyberse…",
-        "imagem": "https://www.insurancejournal.com/app/uploads/2026/12/woolworths-app-on-smartphone-bloomberg-scaled.jpg"
-    },
-    {
-        "titulo": "Show HN: An open database of 1,300 AI benchmarks for LLMs, agents and robots",
-        "fonte": "Github.com",
-        "autor": "thywis",
-        "data": "2026-12-10",
-        "url": "https://github.com/FrontierMiningLab/awesome-ai-benchmarks",
-        "resumo": "A map of 1,319 benchmarks for LLMs, AI agents and physical AI since 2025, by domain and by model: what each tests, who made it, open or closed, and frontier models&amp;#39; scores. - FrontierMiningLab/...",
-        "imagem": "https://opengraph.githubassets.com/d46d2ab5b2e09a31e1c014aef9f0b2bc72ba4762a081f3977bc401018797fc0d/FrontierMiningLab/awesome-ai-benchmarks"
+        "titulo": "EXPLOSIVE REVELATION: CISA Scans of Election Systems Found “Remote Access” Had The Most Types of Vulnerabilities! Taking Months or Years to Fix Known Exploited Liabilities",
+        "fonte": "Thegatewaypundit.com",
+        "autor": "Jim Hoft",
+        "data": "2026-12-11",
+        "url": "https://www.thegatewaypundit.com/2026/12/explosive-revelation-cisa-election-scans-found-remote-access/",
+        "resumo": "CISA Election Scans Found &quot;Remote Access&quot; Had The Most Types of Vulnerabilities! The post EXPLOSIVE REVELATION: CISA Scans of Election Systems Found “Remote Access” Had The Most Types of Vulnerabilities! Taking Months or Years to Fix Known Exploited Liabiliti…",
+        "imagem": "https://www.thegatewaypundit.com/wp-content/uploads/2026/12/cisa-skyline-featured-1200x630.png"
     }
 ]
