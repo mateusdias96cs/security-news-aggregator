@@ -1,5 +1,113 @@
 [
     {
+        "titulo": "Microsoft Issues Patches for 2 Major Bugs Exploited by Hackers This Week",
+        "fonte": "CNET",
+        "autor": "Omar Gallaga",
+        "data": "2026-12-12",
+        "url": "https://www.cnet.com/tech/services-and-software/microsoft-patches-2-major-bugs-exploited-hackers-this-week/",
+        "resumo": "The more severe flaw was uncovered with the help of AI, and attacks have already hit more than 3,000 servers.",
+        "imagem": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2304464253.jpg?resize=1200,675"
+    },
+    {
+        "titulo": "UK Atomic Energy Authority hit by cyber incident",
+        "fonte": "CNA",
+        "autor": "",
+        "data": "2026-12-12",
+        "url": "https://www.channelnewsasia.com/business/uk-atomic-energy-authority-hit-cyber-incident-6712016",
+        "resumo": "Dec 12 : The UK Atomic Energy Authority has been hit by a cyber incident and has closed some of its Microsoft services as a precautionary measure, it said in a notice on its website.All of its operational sites and activity remain safe and secure, the UKAEA s…",
+        "imagem": "https://dam.mediacorp.sg/image/upload/s--ZGRh9oFM--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-12T125319Z_1_LYNXMPEMBB09Y_RTROPTP_3_BRITAIN-ENERGY-NUCLEARPOWER.JPG?itok=i8PsI7oo"
+    },
+    {
+        "titulo": "Elite hackers share how they use unreleased AI models to crack the software you rely on",
+        "fonte": "Business Insider",
+        "autor": "Stephen Council",
+        "data": "2026-12-12",
+        "url": "https://www.businessinsider.com/calif-hackers-openai-anthropic-ai-cybersecurity-2026-12",
+        "resumo": "The startup Calif, led by Thai Duong, has done work that shows the staggering improvements OpenAI and Anthropic models have made in cybersecurity.",
+        "imagem": "https://i.insider.com/6b1c3c96b54e5809c74e11ce?width=1200&format=jpeg"
+    },
+    {
+        "titulo": "Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system",
+        "fonte": "BusinessLine",
+        "autor": "Reuters",
+        "data": "2026-12-12",
+        "url": "https://www.thehindubusinessline.com/news/world/maryland-governor-declares-state-of-emergency-amid-cyberattacks-on-unemployment-insurance-system/article71806883.ece",
+        "resumo": "Cybersecurity incidents have led to at least a dozen US states taking their online unemployment insurance or benefits systems ⁠at least partially offline this week",
+        "imagem": "https://bl-i.thgim.com/public/incoming/p9nfh1/article71807082.ece/alternates/LANDSCAPE_1200/2026-12-11T233505Z_439842498_RC2KCLA0QQBD_RTRMADP_3_USA-CYBER-UNEMPLOYMENT-HACKS.JPG"
+    },
+    {
+        "titulo": "Maryland Becomes First State to Declare Emergency Over Cyberattacks",
+        "fonte": "PBS",
+        "autor": "PBS News Hour, PBS News Hour",
+        "data": "2026-12-12",
+        "url": "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies",
+        "resumo": "Source: PBS News Hour Maryland Governor Wes Moore declared a state of emergency Friday over the cyberattacks that touched off shutdowns of government web portals in states across the U.S. over the past week. Moore, a Democrat, is the first governor to take s…",
+        "imagem": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-09-23T023709Z_709766586_RC2PONAZENAZ_RTRMADP_3_USA-POLITICS-1024x683.jpg"
+    },
+    {
+        "titulo": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+        "fonte": "Economictimes.com",
+        "autor": "AP",
+        "data": "2026-12-12",
+        "url": "https://m.economictimes.com/news/international/world-news/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/articleshow/136671557.cms",
+        "resumo": "After cyberattacks disrupted state services, Maryland Governor Wes Moore declared an emergency Friday and mobilized National Guard cyber specialists. Unemployment, payment and health insurance portals were affected across several states, leading to federal in…",
+        "imagem": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-106004,resizemode-75,msid-136671557/news/international/world-news/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies.jpg"
+    },
+    {
+        "titulo": "witchcraft_fex",
+        "fonte": "Kitploit.com",
+        "autor": "",
+        "data": "2026-12-12",
+        "url": "https://kitploit.com/en/tools/github/cosmic-zip/witchcraft_fex",
+        "resumo": "Modular offensive security toolkit and automation engine exposing pentesting, OSINT, forensics, web and vulnerability scanning, payload generation, and rule-based playbooks via CLI, WebUI, and API.",
+        "imagem": "https://assets.kitploit.com/production/public/tools/66106/7781d89c029e152821491df4c6584ad914a7ac50101ee40b542be083607bcdfd-social-v1.webp"
+    },
+    {
+        "titulo": "Queen Mary&#x27;s details exposed in global passport data breach",
+        "fonte": "ABC News (AU)",
+        "autor": "",
+        "data": "2026-12-12",
+        "url": "https://www.abc.net.au/news/2026-12-12/queen-mary-world-figures-caught-passport-visa-data-breach/107492374",
+        "resumo": "Not even royals are are safe from hackers, with Australian-born Queen Mary among dozens of high-profile figures caught up in a potential global data breach.",
+        "imagem": "https://live-production.wcms.abc-cdn.net.au/efcac310e349e79cb9df82c334a01073?impolicy=wcms_crop_resize&cropH=2449&cropW=4354&xPos=208&yPos=312&width=862&height=485"
+    },
+    {
+        "titulo": "Maryland becomes first state to declare emergency over cyberattacks",
+        "fonte": "Abcnews.com",
+        "autor": "GEOFF MULVIHILL Associated Press, MARC LEVY Associated Press, SARAH RANKIN Associated Press",
+        "data": "2026-12-12",
+        "url": "https://abcnews.com/Health/wireStory/maryland-state-declare-emergency-cyberattacks-targeting-government-agencies-138862488",
+        "resumo": "Maryland Gov. Wes Moore declared a state of emergency Friday over the cyberattacks that touched off shutdowns of government web portals in multiple states over the past week",
+        "imagem": "https://i.abcnewsfe.com/a/0d43e8e8-9660-4b23-a74b-9af9112efd45/wirestory_f1b7a062c2e6266ad4f1fb999c92f292_16x9.jpg?w=1600"
+    },
+    {
+        "titulo": "Ryanair cyberattack exposes personal data of 500,000 passengers",
+        "fonte": "Protothema.gr",
+        "autor": "",
+        "data": "2026-12-12",
+        "url": "https://en.protothema.gr/2026/12/12/ryanair-cyberattack-exposes-personal-data-of-500000-passengers/",
+        "resumo": "A security breach at an external payment provider exposed personal information, but no bank card or passport details – The airline has issued advice to affected customers on what travellers should watch out for The post Ryanair cyberattack exposes personal da…",
+        "imagem": "https://en.protothema.gr/wp-content/uploads/2026/12/ryanair-mak.jpg"
+    },
+    {
+        "titulo": "Air Force Restricts Software Platform After Discovery of Chinese Code",
+        "fonte": "Legalinsurrection.com",
+        "autor": "Leslie Eastman",
+        "data": "2026-12-12",
+        "url": "https://legalinsurrection.com/2026/12/air-force-restricts-software-platform-after-discovery-of-chinese-code/",
+        "resumo": "After AI-powered breaches at the CIA, FBI, and USDA came through the front door, the Air Force&#x27;s Platform One lockdown over Chinese-company code points to possible back door access. The post Air Force Restricts Software Platform After Discovery of Chinese Cod…",
+        "imagem": "https://legalinsurrection.com/wp-content/uploads/2026/11/United-States-Air-Force.jpg"
+    },
+    {
+        "titulo": "Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system",
+        "fonte": "CNA",
+        "autor": "",
+        "data": "2026-12-11",
+        "url": "https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551",
+        "resumo": "Dec 11 : Maryland Governor Wes Moore declared a state of emergency on Friday in connection with what he called AI-driven cybersecurity incidents that forced state officials to temporarily pull the state’s unemployment insurance system offline.Maryland is one …",
+        "imagem": "https://dam.mediacorp.sg/image/upload/s--4Sr9AZdj--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-11T234148Z_2_LYNXMPEMBA1YG_RTROPTP_3_USA-CYBER-UNEMPLOYMENT-HACKS.JPG?itok=Fg3djWZe"
+    },
+    {
         "titulo": "Passport scandal: UK, Sri Lanka launch probes",
         "fonte": "The Punch",
         "autor": "Dare Akogun",
@@ -70,113 +178,5 @@
         "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
         "resumo": "&#x27;One of the most dangerous vulnerabilities I’ve seen in my career,&#x27; ThreatLocker CEO tells The Reg",
         "imagem": "https://image.theregister.com/5314340.webp?width=1200"
-    },
-    {
-        "titulo": "Cook, Continuous Improvement in Financial Stability Analysis",
-        "fonte": "Federalreserve.gov",
-        "autor": "",
-        "data": "2026-12-11",
-        "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
-        "resumo": "Thank you, Yelena, for the kind introduction. 1 It is always a pleasure to be back in New York. The early training and education I received in this city a",
-        "imagem": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-    },
-    {
-        "titulo": "A Staggering Exploit Is Letting Hackers Attack Microsoft Windows Machines",
-        "fonte": "Futurism",
-        "autor": "Frank Landymore",
-        "data": "2026-12-11",
-        "url": "https://futurism.com/artificial-intelligence/staggering-exploit-microsoft-windows",
-        "resumo": "A critical Windows vulnerability is actively being exploited by hackers to breach organization&#x27;s cloud infrastructure and install backdoors.",
-        "imagem": "https://futurism.com/wp-content/uploads/2026/12/exploit-hackers-microsoft-windows.jpg?w=1200"
-    },
-    {
-        "titulo": "FG takes over NIS data, visa systems after breach",
-        "fonte": "The Punch",
-        "autor": "Fawzi Kehinde",
-        "data": "2026-12-11",
-        "url": "https://punchng.com/fg-takes-over-nis-data-visa-systems-after-breach/",
-        "resumo": "The FG has moved NIS data and visa systems into government-owned infrastructure after a breach exposed travel records, Interior Minister Tunji-Ojo says. Read More: https://punchng.com/fg-takes-over-nis-data-visa-systems-after-breach/",
-        "imagem": "https://punchng.com/wp-content/uploads/2026/06/Tunji-Ojo_1782550569.webp"
-    },
-    {
-        "titulo": "ShadowWraith &amp; FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
-        "fonte": "Microsoft.com",
-        "autor": "Microsoft Threat Intelligence",
-        "data": "2026-12-11",
-        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-        "resumo": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered com…",
-        "imagem": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/ShadowWraith-and-FrostyMorph-Secret-Blizzard-featured.png"
-    },
-    {
-        "titulo": "Microsoft issues emergency security patch to business users after ‘active exploitation’",
-        "fonte": "ZDNet",
-        "autor": "Kyle Kucharski",
-        "data": "2026-12-11",
-        "url": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/",
-        "resumo": "A second security flaw is discovered in Windows’ Internet Information Services, potentially allowing for remote code injection.",
-        "imagem": "https://www.zdnet.com/wp-content/uploads/sites/3/0db8769d-f77b-40a2-b1a4-a5ec1b33a583.jpg?resize=1200,675"
-    },
-    {
-        "titulo": "Meghan Markle &amp; Prince Harry’s Passports Leaked in Major Security Breach: Report",
-        "fonte": "The Hollywood Gossip",
-        "autor": "Tyler Johnson",
-        "data": "2026-12-11",
-        "url": "https://www.thehollywoodgossip.com/meghan-markle-prince-harrys-passports-leaked-in-major-security-breach-report/",
-        "resumo": "Reading Time: 3 minutesHarry and Meghan are victims of a shocking security breach. Meghan Markle &amp; Prince Harry’s Passports Leaked in Major Security Breach: Report was originally published on The Hollywood Gossip.",
-        "imagem": "https://cdn.thehollywoodgossip.com/uploads/2026/12/GettyImages-2271711930-4-scaled.jpg"
-    },
-    {
-        "titulo": "ShinyHunter’s FBI data raid affected 100,000+ people, congressman reveals",
-        "fonte": "Theregister.com",
-        "autor": "Connor Jones",
-        "data": "2026-12-11",
-        "url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
-        "resumo": "Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct",
-        "imagem": "https://image.theregister.com/5316165.webp?width=1200"
-    },
-    {
-        "titulo": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
-        "fonte": "Securityweek.com",
-        "autor": "SecurityWeek News",
-        "data": "2026-12-11",
-        "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
-        "resumo": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber Command Hack, Celebrity Passports Expose…",
-        "imagem": "https://www.securityweek.com/wp-content/uploads/2023/10/cybersecurity-news.jpg"
-    },
-    {
-        "titulo": "Hackers Target Unemployment Systems in 17 US States, Disrupt Online Portals",
-        "fonte": "HackRead",
-        "autor": "Deeba Ahmed",
-        "data": "2026-12-11",
-        "url": "https://hackread.com/hackers-unemployment-systems-us-states-disrupt-portals/",
-        "resumo": "Cyberattacks hit unemployment systems in 17 US states, forcing portal shutdowns, exposing claimant data and prompting a federal fraud investigation.",
-        "imagem": "https://hackread.com/wp-content/uploads/2026/12/hackers-unemployment-systems-us-states-disrupt-portals.jpg"
-    },
-    {
-        "titulo": "Hackers Are Mass-Exploiting A Critical Windows Vulnerability Discovered With AI, Forcing Microsoft To Issue Another Emergency Security Update",
-        "fonte": "Wccftech",
-        "autor": "Sebastian Castellanos",
-        "data": "2026-12-11",
-        "url": "https://wccftech.com/hackers-are-mass-exploiting-a-critical-windows-vulnerability-discovered-with-ai-forcing-microsoft-to-issue-another-emergency-security-update/",
-        "resumo": "Microsoft&#x27;s cybersecurity nightmare continues. Just two days after addressing a staggering 1,329 security vulnerabilities as part of its December 2026 Patch Tuesday, the Redmond giant has been forced to release another emergency security update as hackers agg…",
-        "imagem": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Windows_Security_Feature_1080p.jpg"
-    },
-    {
-        "titulo": "This Week In Security: Shaky Curves, NemesIIS, HashiCorp Keys, Malicious Slicers",
-        "fonte": "Hackaday",
-        "autor": "Mike Kershaw",
-        "data": "2026-12-11",
-        "url": "https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/",
-        "resumo": "Last week we ended with the NSA telling National Security Systems to move to post-quantum cryptography immediately, citing discoveries disclosed by unnamed “frontier SI companies,” and [Filippo Valsorda] reading between …read more",
-        "imagem": "https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg"
-    },
-    {
-        "titulo": "EXPLOSIVE REVELATION: CISA Scans of Election Systems Found “Remote Access” Had The Most Types of Vulnerabilities! Taking Months or Years to Fix Known Exploited Liabilities",
-        "fonte": "Thegatewaypundit.com",
-        "autor": "Jim Hoft",
-        "data": "2026-12-11",
-        "url": "https://www.thegatewaypundit.com/2026/12/explosive-revelation-cisa-election-scans-found-remote-access/",
-        "resumo": "CISA Election Scans Found &quot;Remote Access&quot; Had The Most Types of Vulnerabilities! The post EXPLOSIVE REVELATION: CISA Scans of Election Systems Found “Remote Access” Had The Most Types of Vulnerabilities! Taking Months or Years to Fix Known Exploited Liabiliti…",
-        "imagem": "https://www.thegatewaypundit.com/wp-content/uploads/2026/12/cisa-skyline-featured-1200x630.png"
     }
 ]
