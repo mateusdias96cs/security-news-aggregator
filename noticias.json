@@ -1,5 +1,140 @@
 [
     {
+        "titulo": "From origin to UK atomic: Tracking cyberattacks and outages",
+        "fonte": "Bloomberg",
+        "autor": "Bloomberg",
+        "data": "2026-12-14",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-07/from-jpmorgan-to-lg-tracking-global-cyberattacks-and-outages",
+        "resumo": "Rising AI-driven disruptions push global systems—from energy to finance—to the brink, as attackers exploit new tools and patchwork networks strain under pressure",
+        "imagem": "https://bl-i.thgim.com/public/incoming/6ynyse/article71812749.ece/alternates/LANDSCAPE_1200/IMG_Cyber_security_IT_en_4_1_5RDQ8R98.jpg"
+    },
+    {
+        "titulo": "Maryland Declares Emergency as Cyberattacks Target Government Agencies",
+        "fonte": "Insurance Journal",
+        "autor": "Geoff Mulvihill, Sarah Rankin, Marc Levy",
+        "data": "2026-12-14",
+        "url": "https://www.insurancejournal.com/news/east/2026/12/13/895642.htm",
+        "resumo": "Maryland Gov. Wes Moore declared a state of emergency Friday over the cyberattacks that touched off shutdowns of government web portals in states across the U.S. over the past week. Attacks have impacted the unemployment or payment systems — and …",
+        "imagem": "https://www.insurancejournal.com/app/uploads/2026/12/Maryland-Gov-Moore-AP-photo-scaled.jpg"
+    },
+    {
+        "titulo": "9 takeaways from Anthropic CEO Dario Amodei&#x27;s 60 Minutes interview",
+        "fonte": "CBS News",
+        "autor": "Joe Walsh",
+        "data": "2026-12-14",
+        "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+        "resumo": "Anthropic CEO Dario Amodei spoke with 60 Minutes about the risks and benefits of AI, his meeting at the White House and why the industry needs to develop an &quot;ethos of deep concern about safety.&quot;",
+        "imagem": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/13/2e28a4f8-ff68-4a0b-9510-49c513252fdf/thumbnail/1200x630/7d88b778a1ab51a14d8b6a74484eca25/dario-amodei-video-takeaways.jpg"
+    },
+    {
+        "titulo": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+        "fonte": "Cointelegraph",
+        "autor": "Cointelegraph by Andrew Fenton",
+        "data": "2026-12-13",
+        "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest",
+        "resumo": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
+        "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RM9HFDN6GV4R72QHK0CCK1/pqai-oz-cover-1450x960-1280x847.webp"
+    },
+    {
+        "titulo": "From Nvidia to Chinese EVs: The national security threat Washington cannot ignore",
+        "fonte": "Wnd.com",
+        "autor": "RealClearWire",
+        "data": "2026-12-13",
+        "url": "https://www.wnd.com/2026/12/nvidia-chinese-evs-national-security-threat-washington-cannot/",
+        "resumo": "Revealed: Vulnerability in America&#x27;s secrets architecture",
+        "imagem": "https://www.wnd.com/wp-content/uploads/2025/11/xi-jinping-smiling-china-chinese-flags-1200x630.jpg"
+    },
+    {
+        "titulo": "AI is writing the code, but who is checking it? The software security challenge for 2027",
+        "fonte": "Digital Journal",
+        "autor": "Dr Tim Sandle",
+        "data": "2026-12-13",
+        "url": "https://www.digitaljournal.com/article/ai-is-writing-the-code-but-who-is-checking-it-the-software-security-challenge-for-2027/",
+        "resumo": "As artificial intelligence transforms software development, engineers are approving code they do not fully understand, while AI-powered security tools are uncovering thousands of vulnerabilities. Industry experts predict that 2027 will bring a fundamental ret…",
+        "imagem": "https://www.digitaljournal.com/wp-content/uploads/2026/11/c54e1e5dda7b6b9ee88159d16ed6163568903e7c.jpg"
+    },
+    {
+        "titulo": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 12",
+        "fonte": "Securityaffairs.com",
+        "autor": "Pierluigi Paganini",
+        "data": "2026-12-13",
+        "url": "https://securityaffairs.com/205441/ai/security-affairs-ai-cybersecurity-newsletter-round-12.html",
+        "resumo": "Security Affairs AI-CYBERSECURITY newsletter includes a collection of the best articles and research on AI in the international landscape Artificial intelligence is rapidly changing cybersecurity, reshaping both the techniques used by attackers and the tools …",
+        "imagem": "https://securityaffairs.com/wp-content/uploads/2026/09/Security-Affairs-NewsLetter-AI-Cyber.jpg"
+    },
+    {
+        "titulo": "DHS Inspector General Says CISA Never Properly Tested Cyber Tools Used By 96 Fed Agencies – It Actually Works Like a Slush Fund; a Boondoggle Leftover From Obama",
+        "fonte": "Thegatewaypundit.com",
+        "autor": "Jim Hoft",
+        "data": "2026-12-13",
+        "url": "https://www.thegatewaypundit.com/2026/12/dhs-inspector-general-says-cisa-never-properly-tested/",
+        "resumo": "A new report released by the DHS Office of Inspector General (OIG) reveals that the Cybersecurity and Infrastructure Security Agency (CISA) failed to complete testing of cybersecurity tools deployed across 96 federal agencies. The post DHS Inspector General S…",
+        "imagem": "https://www.thegatewaypundit.com/wp-content/uploads/2026/12/dhs-oig-newly-released-report-banner-1200x630.png"
+    },
+    {
+        "titulo": "Emergency Patching for Microsoft Flaw Takes MyChart Offline, Testing Health System Downtime Plans",
+        "fonte": "Healthsystemcio.com",
+        "autor": "Anthony Guerra",
+        "data": "2026-12-13",
+        "url": "https://healthsystemcio.com/2026/12/13/mychart-outages-microsoft-patching/",
+        "resumo": "Downtime plans usually cover EHR upgrades and cyberattacks. In December, emergency patching for a Microsoft web server flaw took MyChart offline at several health systems, and a patch alone may leave attackers inside the network. Source: Emergency Patching fo…",
+        "imagem": "https://healthsystemcio.com/wp-content/uploads/2026/05/news-200.png"
+    },
+    {
+        "titulo": "U.S. CISA adds Vite flaw to its Known Exploited Vulnerabilities catalog",
+        "fonte": "Securityaffairs.com",
+        "autor": "Pierluigi Paganini",
+        "data": "2026-12-13",
+        "url": "https://securityaffairs.com/205403/security/u-s-cisa-adds-vite-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
+        "resumo": "U.S. CISA adds Vite vulnerability CVE-2026-140097 to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a Vite flaw, tracked as CVE-2026-140097 (CVSS score of 9.1), to its Known Exploited Vulner…",
+        "imagem": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg"
+    },
+    {
+        "titulo": "Security Affairs newsletter Round 608 by Pierluigi Paganini – INTERNATIONAL EDITION",
+        "fonte": "Securityaffairs.com",
+        "autor": "Pierluigi Paganini",
+        "data": "2026-12-13",
+        "url": "https://securityaffairs.com/205392/security/security-affairs-newsletter-round-608-by-pierluigi-paganini-international-edition.html",
+        "resumo": "A new round of the weekly Security Affairs newsletter has arrived! Every week, the best security articles from Security Affairs are free in your email box. Enjoy a new round of the weekly SecurityAffairs newsletter, including international press. Anthropic wa…",
+        "imagem": "https://securityaffairs.com/wp-content/uploads/2026/09/securityaffairs-newsletter.jpg"
+    },
+    {
+        "titulo": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+        "fonte": "Cointelegraph",
+        "autor": "Cointelegraph by Michael Millard",
+        "data": "2026-12-13",
+        "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20",
+        "resumo": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.",
+        "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1-1280x853.webp"
+    },
+    {
+        "titulo": "Indian IT sector eyes opportunity in cyber threat remediation amidst AI-led security threats",
+        "fonte": "BusinessLine",
+        "autor": "BL Chennai Bureau",
+        "data": "2026-12-13",
+        "url": "https://www.thehindubusinessline.com/info-tech/indian-it-sector-eyes-opportunity-in-cyber-threat-remediation-amidst-ai-led-security-threats/article71810358.ece",
+        "resumo": "As sophisticated AI increases the identification and exploiting software vulnerabilities, the next big opportunity for IT service majors is expected to be in helping enterprises with cyber remediation.",
+        "imagem": "https://bl-i.thgim.com/public/incoming/gol4g6/article71810375.ece/alternates/LANDSCAPE_1200/IMG_iStock-2287745041_2_1_CKGHIOJN.jpg"
+    },
+    {
+        "titulo": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
+        "fonte": "Help Net Security",
+        "autor": "",
+        "data": "2026-12-13",
+        "url": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
+        "resumo": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Most risky AI agent behavior needs no attacker Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they…",
+        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2024/03/25124832/cybersecurity-week-review-2-1500.webp"
+    },
+    {
+        "titulo": "US Cyber Command, Air Force Hit with Cyberattacks, Military Operations Unclear - Newsweek",
+        "fonte": "Newsweek",
+        "autor": "amy",
+        "data": "2026-12-13",
+        "url": "https://www.newsweek.com/cyber-command-hack-cyberattack-ai-military-pentagon-hegseth-12813537",
+        "resumo": "The U.S. Defense Department is facing multiple cybersecurity concerns.",
+        "imagem": "https://assets.newsweek.com/wp-content/uploads/2026/12/AP26329444491392.jpg?w=1600&h=900&q=88"
+    },
+    {
         "titulo": "Microsoft Issues Patches for 2 Major Bugs Exploited by Hackers This Week",
         "fonte": "CNET",
         "autor": "Omar Gallaga",
@@ -43,140 +178,5 @@
         "url": "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies",
         "resumo": "Source: PBS News Hour Maryland Governor Wes Moore declared a state of emergency Friday over the cyberattacks that touched off shutdowns of government web portals in states across the U.S. over the past week. Moore, a Democrat, is the first governor to take s…",
         "imagem": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-09-23T023709Z_709766586_RC2PONAZENAZ_RTRMADP_3_USA-POLITICS-1024x683.jpg"
-    },
-    {
-        "titulo": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
-        "fonte": "Economictimes.com",
-        "autor": "AP",
-        "data": "2026-12-12",
-        "url": "https://m.economictimes.com/news/international/world-news/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/articleshow/136671557.cms",
-        "resumo": "After cyberattacks disrupted state services, Maryland Governor Wes Moore declared an emergency Friday and mobilized National Guard cyber specialists. Unemployment, payment and health insurance portals were affected across several states, leading to federal in…",
-        "imagem": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-106004,resizemode-75,msid-136671557/news/international/world-news/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies.jpg"
-    },
-    {
-        "titulo": "witchcraft_fex",
-        "fonte": "Kitploit.com",
-        "autor": "",
-        "data": "2026-12-12",
-        "url": "https://kitploit.com/en/tools/github/cosmic-zip/witchcraft_fex",
-        "resumo": "Modular offensive security toolkit and automation engine exposing pentesting, OSINT, forensics, web and vulnerability scanning, payload generation, and rule-based playbooks via CLI, WebUI, and API.",
-        "imagem": "https://assets.kitploit.com/production/public/tools/66106/7781d89c029e152821491df4c6584ad914a7ac50101ee40b542be083607bcdfd-social-v1.webp"
-    },
-    {
-        "titulo": "Queen Mary&#x27;s details exposed in global passport data breach",
-        "fonte": "ABC News (AU)",
-        "autor": "",
-        "data": "2026-12-12",
-        "url": "https://www.abc.net.au/news/2026-12-12/queen-mary-world-figures-caught-passport-visa-data-breach/107492374",
-        "resumo": "Not even royals are are safe from hackers, with Australian-born Queen Mary among dozens of high-profile figures caught up in a potential global data breach.",
-        "imagem": "https://live-production.wcms.abc-cdn.net.au/efcac310e349e79cb9df82c334a01073?impolicy=wcms_crop_resize&cropH=2449&cropW=4354&xPos=208&yPos=312&width=862&height=485"
-    },
-    {
-        "titulo": "Maryland becomes first state to declare emergency over cyberattacks",
-        "fonte": "Abcnews.com",
-        "autor": "GEOFF MULVIHILL Associated Press, MARC LEVY Associated Press, SARAH RANKIN Associated Press",
-        "data": "2026-12-12",
-        "url": "https://abcnews.com/Health/wireStory/maryland-state-declare-emergency-cyberattacks-targeting-government-agencies-138862488",
-        "resumo": "Maryland Gov. Wes Moore declared a state of emergency Friday over the cyberattacks that touched off shutdowns of government web portals in multiple states over the past week",
-        "imagem": "https://i.abcnewsfe.com/a/0d43e8e8-9660-4b23-a74b-9af9112efd45/wirestory_f1b7a062c2e6266ad4f1fb999c92f292_16x9.jpg?w=1600"
-    },
-    {
-        "titulo": "Ryanair cyberattack exposes personal data of 500,000 passengers",
-        "fonte": "Protothema.gr",
-        "autor": "",
-        "data": "2026-12-12",
-        "url": "https://en.protothema.gr/2026/12/12/ryanair-cyberattack-exposes-personal-data-of-500000-passengers/",
-        "resumo": "A security breach at an external payment provider exposed personal information, but no bank card or passport details – The airline has issued advice to affected customers on what travellers should watch out for The post Ryanair cyberattack exposes personal da…",
-        "imagem": "https://en.protothema.gr/wp-content/uploads/2026/12/ryanair-mak.jpg"
-    },
-    {
-        "titulo": "Air Force Restricts Software Platform After Discovery of Chinese Code",
-        "fonte": "Legalinsurrection.com",
-        "autor": "Leslie Eastman",
-        "data": "2026-12-12",
-        "url": "https://legalinsurrection.com/2026/12/air-force-restricts-software-platform-after-discovery-of-chinese-code/",
-        "resumo": "After AI-powered breaches at the CIA, FBI, and USDA came through the front door, the Air Force&#x27;s Platform One lockdown over Chinese-company code points to possible back door access. The post Air Force Restricts Software Platform After Discovery of Chinese Cod…",
-        "imagem": "https://legalinsurrection.com/wp-content/uploads/2026/11/United-States-Air-Force.jpg"
-    },
-    {
-        "titulo": "Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system",
-        "fonte": "CNA",
-        "autor": "",
-        "data": "2026-12-11",
-        "url": "https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551",
-        "resumo": "Dec 11 : Maryland Governor Wes Moore declared a state of emergency on Friday in connection with what he called AI-driven cybersecurity incidents that forced state officials to temporarily pull the state’s unemployment insurance system offline.Maryland is one …",
-        "imagem": "https://dam.mediacorp.sg/image/upload/s--4Sr9AZdj--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-11T234148Z_2_LYNXMPEMBA1YG_RTROPTP_3_USA-CYBER-UNEMPLOYMENT-HACKS.JPG?itok=Fg3djWZe"
-    },
-    {
-        "titulo": "Passport scandal: UK, Sri Lanka launch probes",
-        "fonte": "The Punch",
-        "autor": "Dare Akogun",
-        "data": "2026-12-11",
-        "url": "https://punchng.com/passport-scandal-uk-sri-lanka-launch-probes/",
-        "resumo": "UK and Sri Lanka launch probes into a passport data breach exposing records of millions across six countries, with Nigeria reportedly the worst hit. Read More: https://punchng.com/passport-scandal-uk-sri-lanka-launch-probes/",
-        "imagem": "https://cdn.punchng.com/wp-content/uploads/2016/10/17155511/punchlogo.png"
-    },
-    {
-        "titulo": "Trump gives civilian agencies 90 days to assess cyber risks on internet-facing systems",
-        "fonte": "Nextgov",
-        "autor": "David DiMolfetta",
-        "data": "2026-12-11",
-        "url": "https://www.nextgov.com/cybersecurity/2026/12/trump-gives-civilian-agencies-90-days-assess-cyber-risks-internet-facing-systems/417749/",
-        "resumo": "The memo directs agencies to use AI in their reviews and gives regulators 60 days to set terms for penalty relief when companies promptly disclose and fix security flaws.",
-        "imagem": "https://cdn.nextgov.com/media/img/cd/2026/12/11/121126WHNG/route-fifty-lead-image.jpg?1797029304"
-    },
-    {
-        "titulo": "Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say | CNN Politics",
-        "fonte": "CNN",
-        "autor": "Sean Lyngaas",
-        "data": "2026-12-11",
-        "url": "https://www.cnn.com/2026/12/11/politics/chinese-speaking-hackers-ai-breach-80-us-government-websites",
-        "resumo": "Chinese-speaking hackers used an AI tool to compromise more than 80 different US government websites in a matter of hours this week, according to new research, underscoring the frantic pace at which AI-assisted hacks are stretching government defenses.",
-        "imagem": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1249029712.jpg?c=original"
-    },
-    {
-        "titulo": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies - Newsday",
-        "fonte": "Newsday",
-        "autor": "The Associated Press",
-        "data": "2026-12-11",
-        "url": "https://www.newsday.com/news/nation/unemployment-systems-offline-cyberattacks-ai-states-r06299",
-        "resumo": "Maryland Gov. Wes Moore declared a state of emergency Friday over the cyberattacks that touched off shutdowns of government web portals in multiple states over the past week.",
-        "imagem": "https://cdn.newsday.com/ace/c:ZTE5YWMyY2QtNTRkZS00:MWIwM2I4NTUtYjNlYS00/landscape/1280"
-    },
-    {
-        "titulo": "Britain&#x27;s biggest DIY stores, Ryanair, and Boots all are targeted in apparent cyber-attack",
-        "fonte": "Dailymail.com",
-        "autor": "Robert Folker",
-        "data": "2026-12-11",
-        "url": "https://www.dailymail.com/news/article-16363281/DIY-stores-cyber-attack-Ryanair-passengers-leaked-data-breach.html",
-        "resumo": "Three of Britain&#x27;s biggest DIY retailers have been targeted by what appears to be a coordinated cyber-attack as 500,000 Ryanair passengers&#x27; details are leaked in a data breach.",
-        "imagem": "https://i.dailymail.com/1s/2026/12/11/19/113041031-0-image-m-53_1797018001190.jpg"
-    },
-    {
-        "titulo": "Maryland Declares State Of Emergency After Cyberattacks Throttle Government Agencies",
-        "fonte": "HuffPost",
-        "autor": "AP",
-        "data": "2026-12-11",
-        "url": "https://www.huffpost.com/entry/maryland-cyberattacks-state-of-emergency-ai_n_6b1c5038e4b09299d34998ce",
-        "resumo": "Unemployment portals in several states have been hit.",
-        "imagem": "https://img.huffingtonpost.com/asset/6b1c53631800009da9d9aef2.jpeg?cache=3wv3oNDmf1&ops=1778_1000"
-    },
-    {
-        "titulo": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
-        "fonte": "KPRC Click2Houston",
-        "autor": "Geoff Mulvihill",
-        "data": "2026-12-11",
-        "url": "https://www.click2houston.com/business/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
-        "resumo": "Maryland Gov. Wes Moore declared a state of emergency Friday over the cyberattacks that touched off shutdowns of government web portals in multiple states over the past week.",
-        "imagem": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/MJPZAEZVNFHINPZCXTMRL2SKTQ.jpg?api_key=click2houston_85fdeb57f8cd3635"
-    },
-    {
-        "titulo": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
-        "fonte": "Theregister.com",
-        "autor": "Jessica Lyons",
-        "data": "2026-12-11",
-        "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
-        "resumo": "&#x27;One of the most dangerous vulnerabilities I’ve seen in my career,&#x27; ThreatLocker CEO tells The Reg",
-        "imagem": "https://image.theregister.com/5314340.webp?width=1200"
     }
 ]
