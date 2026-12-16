@@ -1,182 +1,173 @@
 [
     {
-        "titulo": "From origin to UK atomic: Tracking cyberattacks and outages",
-        "fonte": "Bloomberg",
-        "autor": "Bloomberg",
+        "titulo": "Revealed: How an L.A. firm supplied phone-hacking ammo to Israeli spyware maker Intellexa",
+        "fonte": "Haaretz",
+        "autor": "Omer Benjakob",
+        "data": "2026-12-15",
+        "url": "https://www.haaretz.com/israel-news/security-aviation/2026-12-15/ty-article-magazine/inside-the-shadowy-u-s-firm-that-fueled-intellexas-global-spyware-empire/000001a2-6a26-d4c5-a9aa-ea670edb0000",
+        "resumo": "Sloppy censorship and digital traces reveal how an unknown L.A. firm became the key supplier for Israeli spyware maker Intellexa, which is linked to hacking into politicians&#x27; and journalists&#x27; phones",
+        "imagem": "https://img.haarets.co.il/bs/000001a2-6a23-d4c5-a9aa-ea63bebe0000/5b/cd/d9cf1c2e4890b48a6e517a77a6eb/lr-website-v1-4.png?precrop=1857,1080,x243,y75"
+    },
+    {
+        "titulo": "Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say",
+        "fonte": "Economictimes.com",
+        "autor": "AP",
+        "data": "2026-12-15",
+        "url": "https://m.economictimes.com/tech/technology/hackers-exploited-microsoft-flaw-to-target-federal-state-and-local-agencies-security-firms-say/articleshow/136744801.cms",
+        "resumo": "The revelations come amid heightened concern around cyberattacks, which increasingly involve tools that deploy AI agents in multi-step hacks. Last week, several states took their unemployment portals offline because of cybersecurity issues.",
+        "imagem": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-8646586,resizemode-75,msid-136744801/tech/technology/hackers-exploited-microsoft-flaw-to-target-federal-state-and-local-agencies-security-firms-say.jpg"
+    },
+    {
+        "titulo": "Hackers exploit Microsoft software flaw to target US govt agencies",
+        "fonte": "Business Standard",
+        "autor": "AP",
+        "data": "2026-12-15",
+        "url": "https://www.business-standard.com/technology/tech-news/hackers-exploit-microsoft-software-flaw-to-target-us-govt-agencies-126121500089_1.html",
+        "resumo": "Several federal, state and local government agencies across the US have been targeted in cyberattacks that exploited a recently disclosed vulnerability in Microsoft&#x27;s software, according to research from three cybersecurity firms. The researchers described an…",
+        "imagem": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/08/full/1796721205-521.JPG"
+    },
+    {
+        "titulo": "White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn about the requirements, deadlines, and how Tenable can help",
+        "fonte": "Tenable.com",
+        "autor": "Christopher Day",
         "data": "2026-12-14",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-07/from-jpmorgan-to-lg-tracking-global-cyberattacks-and-outages",
-        "resumo": "Rising AI-driven disruptions push global systems—from energy to finance—to the brink, as attackers exploit new tools and patchwork networks strain under pressure",
-        "imagem": "https://bl-i.thgim.com/public/incoming/6ynyse/article71812749.ece/alternates/LANDSCAPE_1200/IMG_Cyber_security_IT_en_4_1_5RDQ8R98.jpg"
+        "url": "https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management",
+        "resumo": "The White House has given federal civilian agencies until Jan. 10 to inventory internet-facing IT and OT systems. Find out how Tenable One can help federal civilian agencies comply with NSPM-19’s deadlines. Key takeawaysNSPM-19 directs federal civilia…",
+        "imagem": "https://www.tenable.com/sites/default/files/images/articles/White%20House%20memo%20NSPM-19%20urges%20fed%20agencies%20to%20use%20SI%20to%20inventory%20assets.png"
     },
     {
-        "titulo": "Maryland Declares Emergency as Cyberattacks Target Government Agencies",
-        "fonte": "Insurance Journal",
-        "autor": "Geoff Mulvihill, Sarah Rankin, Marc Levy",
+        "titulo": "Suspected Chinese Hackers Target NASA in Sweeping AI-Powered Cyberattack",
+        "fonte": "Legalinsurrection.com",
+        "autor": "Leslie Eastman",
         "data": "2026-12-14",
-        "url": "https://www.insurancejournal.com/news/east/2026/12/13/895642.htm",
-        "resumo": "Maryland Gov. Wes Moore declared a state of emergency Friday over the cyberattacks that touched off shutdowns of government web portals in states across the U.S. over the past week. Attacks have impacted the unemployment or payment systems — and …",
-        "imagem": "https://www.insurancejournal.com/app/uploads/2026/12/Maryland-Gov-Moore-AP-photo-scaled.jpg"
+        "url": "https://legalinsurrection.com/2026/12/suspected-chinese-hackers-target-nasa-in-sweeping-ai-powered-cyberattack/",
+        "resumo": "Hackers exploited a single Microsoft security flaw to target dozens of government agencies, potentially compromising sensitive American research. The post Suspected Chinese Hackers Target NASA in Sweeping AI-Powered Cyberattack first appeared on Le·gal In·sur…",
+        "imagem": "https://legalinsurrection.com/wp-content/uploads/2022/03/NASA.jpg"
     },
     {
-        "titulo": "9 takeaways from Anthropic CEO Dario Amodei&#x27;s 60 Minutes interview",
-        "fonte": "CBS News",
-        "autor": "Joe Walsh",
+        "titulo": "NASA Is One of Over 80 Government Agencies to Fall to Latest AI Hack",
+        "fonte": "The New Republic",
+        "autor": "Ellie Quinlan Houghtaling",
         "data": "2026-12-14",
-        "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
-        "resumo": "Anthropic CEO Dario Amodei spoke with 60 Minutes about the risks and benefits of AI, his meeting at the White House and why the industry needs to develop an &quot;ethos of deep concern about safety.&quot;",
-        "imagem": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/13/2e28a4f8-ff68-4a0b-9510-49c513252fdf/thumbnail/1200x630/7d88b778a1ab51a14d8b6a74484eca25/dario-amodei-video-takeaways.jpg"
+        "url": "https://newrepublic.com/post/218983/nasa-department-energy-80-government-agencies-ai-hack",
+        "resumo": "More artificial intelligence hacks have hit the government, impacting more than 80 agencies at the federal, state, and local levels.Some of the impacted departments include NASA, the Department of Energy, and the Patent Office, Reuters reported Monday. It was…",
+        "imagem": "https://images.newrepublic.com/4de137919482b9d6da0da13a7590f303389f5b6e.jpeg?w=1200&h=630&crop=faces&fit=crop&fm=jpg"
     },
     {
-        "titulo": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-        "fonte": "Cointelegraph",
-        "autor": "Cointelegraph by Andrew Fenton",
-        "data": "2026-12-13",
-        "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest",
-        "resumo": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
-        "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RM9HFDN6GV4R72QHK0CCK1/pqai-oz-cover-1450x960-1280x847.webp"
-    },
-    {
-        "titulo": "From Nvidia to Chinese EVs: The national security threat Washington cannot ignore",
-        "fonte": "Wnd.com",
-        "autor": "RealClearWire",
-        "data": "2026-12-13",
-        "url": "https://www.wnd.com/2026/12/nvidia-chinese-evs-national-security-threat-washington-cannot/",
-        "resumo": "Revealed: Vulnerability in America&#x27;s secrets architecture",
-        "imagem": "https://www.wnd.com/wp-content/uploads/2025/11/xi-jinping-smiling-china-chinese-flags-1200x630.jpg"
-    },
-    {
-        "titulo": "AI is writing the code, but who is checking it? The software security challenge for 2027",
-        "fonte": "Digital Journal",
-        "autor": "Dr Tim Sandle",
-        "data": "2026-12-13",
-        "url": "https://www.digitaljournal.com/article/ai-is-writing-the-code-but-who-is-checking-it-the-software-security-challenge-for-2027/",
-        "resumo": "As artificial intelligence transforms software development, engineers are approving code they do not fully understand, while AI-powered security tools are uncovering thousands of vulnerabilities. Industry experts predict that 2027 will bring a fundamental ret…",
-        "imagem": "https://www.digitaljournal.com/wp-content/uploads/2026/11/c54e1e5dda7b6b9ee88159d16ed6163568903e7c.jpg"
-    },
-    {
-        "titulo": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 12",
-        "fonte": "Securityaffairs.com",
-        "autor": "Pierluigi Paganini",
-        "data": "2026-12-13",
-        "url": "https://securityaffairs.com/205441/ai/security-affairs-ai-cybersecurity-newsletter-round-12.html",
-        "resumo": "Security Affairs AI-CYBERSECURITY newsletter includes a collection of the best articles and research on AI in the international landscape Artificial intelligence is rapidly changing cybersecurity, reshaping both the techniques used by attackers and the tools …",
-        "imagem": "https://securityaffairs.com/wp-content/uploads/2026/09/Security-Affairs-NewsLetter-AI-Cyber.jpg"
-    },
-    {
-        "titulo": "DHS Inspector General Says CISA Never Properly Tested Cyber Tools Used By 96 Fed Agencies – It Actually Works Like a Slush Fund; a Boondoggle Leftover From Obama",
-        "fonte": "Thegatewaypundit.com",
-        "autor": "Jim Hoft",
-        "data": "2026-12-13",
-        "url": "https://www.thegatewaypundit.com/2026/12/dhs-inspector-general-says-cisa-never-properly-tested/",
-        "resumo": "A new report released by the DHS Office of Inspector General (OIG) reveals that the Cybersecurity and Infrastructure Security Agency (CISA) failed to complete testing of cybersecurity tools deployed across 96 federal agencies. The post DHS Inspector General S…",
-        "imagem": "https://www.thegatewaypundit.com/wp-content/uploads/2026/12/dhs-oig-newly-released-report-banner-1200x630.png"
-    },
-    {
-        "titulo": "Emergency Patching for Microsoft Flaw Takes MyChart Offline, Testing Health System Downtime Plans",
-        "fonte": "Healthsystemcio.com",
-        "autor": "Anthony Guerra",
-        "data": "2026-12-13",
-        "url": "https://healthsystemcio.com/2026/12/13/mychart-outages-microsoft-patching/",
-        "resumo": "Downtime plans usually cover EHR upgrades and cyberattacks. In December, emergency patching for a Microsoft web server flaw took MyChart offline at several health systems, and a patch alone may leave attackers inside the network. Source: Emergency Patching fo…",
-        "imagem": "https://healthsystemcio.com/wp-content/uploads/2026/05/news-200.png"
-    },
-    {
-        "titulo": "U.S. CISA adds Vite flaw to its Known Exploited Vulnerabilities catalog",
-        "fonte": "Securityaffairs.com",
-        "autor": "Pierluigi Paganini",
-        "data": "2026-12-13",
-        "url": "https://securityaffairs.com/205403/security/u-s-cisa-adds-vite-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
-        "resumo": "U.S. CISA adds Vite vulnerability CVE-2026-140097 to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a Vite flaw, tracked as CVE-2026-140097 (CVSS score of 9.1), to its Known Exploited Vulner…",
-        "imagem": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg"
-    },
-    {
-        "titulo": "Security Affairs newsletter Round 608 by Pierluigi Paganini – INTERNATIONAL EDITION",
-        "fonte": "Securityaffairs.com",
-        "autor": "Pierluigi Paganini",
-        "data": "2026-12-13",
-        "url": "https://securityaffairs.com/205392/security/security-affairs-newsletter-round-608-by-pierluigi-paganini-international-edition.html",
-        "resumo": "A new round of the weekly Security Affairs newsletter has arrived! Every week, the best security articles from Security Affairs are free in your email box. Enjoy a new round of the weekly SecurityAffairs newsletter, including international press. Anthropic wa…",
-        "imagem": "https://securityaffairs.com/wp-content/uploads/2026/09/securityaffairs-newsletter.jpg"
-    },
-    {
-        "titulo": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-        "fonte": "Cointelegraph",
-        "autor": "Cointelegraph by Michael Millard",
-        "data": "2026-12-13",
-        "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20",
-        "resumo": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.",
-        "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1-1280x853.webp"
-    },
-    {
-        "titulo": "Indian IT sector eyes opportunity in cyber threat remediation amidst AI-led security threats",
-        "fonte": "BusinessLine",
-        "autor": "BL Chennai Bureau",
-        "data": "2026-12-13",
-        "url": "https://www.thehindubusinessline.com/info-tech/indian-it-sector-eyes-opportunity-in-cyber-threat-remediation-amidst-ai-led-security-threats/article71810358.ece",
-        "resumo": "As sophisticated AI increases the identification and exploiting software vulnerabilities, the next big opportunity for IT service majors is expected to be in helping enterprises with cyber remediation.",
-        "imagem": "https://bl-i.thgim.com/public/incoming/gol4g6/article71810375.ece/alternates/LANDSCAPE_1200/IMG_iStock-2287745041_2_1_CKGHIOJN.jpg"
-    },
-    {
-        "titulo": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
-        "fonte": "Help Net Security",
-        "autor": "",
-        "data": "2026-12-13",
-        "url": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
-        "resumo": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Most risky AI agent behavior needs no attacker Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they…",
-        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2024/03/25124832/cybersecurity-week-review-2-1500.webp"
-    },
-    {
-        "titulo": "US Cyber Command, Air Force Hit with Cyberattacks, Military Operations Unclear - Newsweek",
-        "fonte": "Newsweek",
-        "autor": "amy",
-        "data": "2026-12-13",
-        "url": "https://www.newsweek.com/cyber-command-hack-cyberattack-ai-military-pentagon-hegseth-12813537",
-        "resumo": "The U.S. Defense Department is facing multiple cybersecurity concerns.",
-        "imagem": "https://assets.newsweek.com/wp-content/uploads/2026/12/AP26329444491392.jpg?w=1600&h=900&q=88"
-    },
-    {
-        "titulo": "Microsoft Issues Patches for 2 Major Bugs Exploited by Hackers This Week",
-        "fonte": "CNET",
-        "autor": "Omar Gallaga",
-        "data": "2026-12-12",
-        "url": "https://www.cnet.com/tech/services-and-software/microsoft-patches-2-major-bugs-exploited-hackers-this-week/",
-        "resumo": "The more severe flaw was uncovered with the help of AI, and attacks have already hit more than 3,000 servers.",
-        "imagem": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2304464253.jpg?resize=1200,675"
-    },
-    {
-        "titulo": "UK Atomic Energy Authority hit by cyber incident",
-        "fonte": "CNA",
-        "autor": "",
-        "data": "2026-12-12",
-        "url": "https://www.channelnewsasia.com/business/uk-atomic-energy-authority-hit-cyber-incident-6712016",
-        "resumo": "Dec 12 : The UK Atomic Energy Authority has been hit by a cyber incident and has closed some of its Microsoft services as a precautionary measure, it said in a notice on its website.All of its operational sites and activity remain safe and secure, the UKAEA s…",
-        "imagem": "https://dam.mediacorp.sg/image/upload/s--ZGRh9oFM--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-12T125319Z_1_LYNXMPEMBB09Y_RTROPTP_3_BRITAIN-ENERGY-NUCLEARPOWER.JPG?itok=i8PsI7oo"
-    },
-    {
-        "titulo": "Elite hackers share how they use unreleased AI models to crack the software you rely on",
-        "fonte": "Business Insider",
-        "autor": "Stephen Council",
-        "data": "2026-12-12",
-        "url": "https://www.businessinsider.com/calif-hackers-openai-anthropic-ai-cybersecurity-2026-12",
-        "resumo": "The startup Calif, led by Thai Duong, has done work that shows the staggering improvements OpenAI and Anthropic models have made in cybersecurity.",
-        "imagem": "https://i.insider.com/6b1c3c96b54e5809c74e11ce?width=1200&format=jpeg"
-    },
-    {
-        "titulo": "Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system",
-        "fonte": "BusinessLine",
+        "titulo": "AI hack wave hits US space, energy and patent agencies",
+        "fonte": "The Times of India",
         "autor": "Reuters",
-        "data": "2026-12-12",
-        "url": "https://www.thehindubusinessline.com/news/world/maryland-governor-declares-state-of-emergency-amid-cyberattacks-on-unemployment-insurance-system/article71806883.ece",
-        "resumo": "Cybersecurity incidents have led to at least a dozen US states taking their online unemployment insurance or benefits systems ⁠at least partially offline this week",
-        "imagem": "https://bl-i.thgim.com/public/incoming/p9nfh1/article71807082.ece/alternates/LANDSCAPE_1200/2026-12-11T233505Z_439842498_RC2KCLA0QQBD_RTRMADP_3_USA-CYBER-UNEMPLOYMENT-HACKS.JPG"
+        "data": "2026-12-14",
+        "url": "https://timesofindia.indiatimes.com/world/us/ai-hack-wave-hits-us-space-energy-and-patent-agencies/articleshow/136740454.cms",
+        "resumo": "WASHINGTON: A fresh wave of AI-powered hacks has hit the US space agency Nasa, the department of energy and Patent Office, along with nearly 80 other",
+        "imagem": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136740557/136740557.jpg"
     },
     {
-        "titulo": "Maryland Becomes First State to Declare Emergency Over Cyberattacks",
-        "fonte": "PBS",
-        "autor": "PBS News Hour, PBS News Hour",
-        "data": "2026-12-12",
-        "url": "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies",
-        "resumo": "Source: PBS News Hour Maryland Governor Wes Moore declared a state of emergency Friday over the cyberattacks that touched off shutdowns of government web portals in states across the U.S. over the past week. Moore, a Democrat, is the first governor to take s…",
-        "imagem": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-09-23T023709Z_709766586_RC2PONAZENAZ_RTRMADP_3_USA-POLITICS-1024x683.jpg"
+        "titulo": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+        "fonte": "Theregister.com",
+        "autor": "Jessica Lyons",
+        "data": "2026-12-14",
+        "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
+        "resumo": "From break-in to webshell and SYSTEM-level execution in under 13 hours",
+        "imagem": "https://image.theregister.com/5304691.webp?width=1200"
+    },
+    {
+        "titulo": "NASA, US energy and patent agencies hit by new AI-powered hacking wave",
+        "fonte": "Business Standard",
+        "autor": "Reuters",
+        "data": "2026-12-14",
+        "url": "https://www.business-standard.com/world-news/nasa-us-energy-and-patent-agencies-hit-by-new-ai-powered-hacking-wave-126121401581_1.html",
+        "resumo": "AI-powered hackers exploited a Microsoft software vulnerability to target nearly 80 US government agencies, including NASA, the Energy Department and the Patent Office.",
+        "imagem": "https://bsmedia.business-standard.com/_media/bs/img/article/2024-05/07/full/1715073234-9842.jpg"
+    },
+    {
+        "titulo": "Hackers exploit Microsoft vulnerability, use AI to breach 80 government agencies, alarming data shows",
+        "fonte": "New York Post",
+        "autor": "Reuters",
+        "data": "2026-12-14",
+        "url": "https://nypost.com/2026/12/14/business/hackers-exploit-microsoft-vulnerability-use-ai-to-breach-80-government-agencies/",
+        "resumo": "Experts expressed alarm at how quickly the discovery of a single crack in commonly deployed software could escalate into a global cybercrime spree.",
+        "imagem": "https://nypost.com/wp-content/uploads/sites/2/2026/12/microsoft-hacking.jpg?quality=75&strip=all&1797251012&w=1200"
+    },
+    {
+        "titulo": "Where data intrusions actually begin — evidence from a year of network traffic",
+        "fonte": "TechRadar",
+        "autor": "Sponsored",
+        "data": "2026-12-14",
+        "url": "https://www.techradar.com/pro/security/data-intrusion-network-phishing-comcast-business",
+        "resumo": "Phishing hasn’t gone away, but it’s no longer the biggest data breach contributor.",
+        "imagem": "https://cdn.mos.cms.futurecdn.net/8ERGNCSGUZzKANzxFZU8Vb-1920-80.jpg"
+    },
+    {
+        "titulo": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+        "fonte": "Lighthousereports.com",
+        "autor": "",
+        "data": "2026-12-14",
+        "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+        "resumo": "US cybersecurity firm Kryptos Logic provided the code which powered Intellexa’s Predator spyware. It fuelled a global hacking spree.",
+        "imagem": "https://www.lighthousereports.com/wp-content/uploads/2026/12/dissolve-blacklight1-scaled.png"
+    },
+    {
+        "titulo": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+        "fonte": "Cloudflare.com",
+        "autor": "Emily Hancock Halsey Bertenthal",
+        "data": "2026-12-14",
+        "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+        "resumo": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+        "imagem": "https://blog.cloudflare.com/_emdash/api/media/file/01M9KZBY18DHAB9J6ZXHA84035.png"
+    },
+    {
+        "titulo": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
+        "fonte": "Decrypt",
+        "autor": "Jose Antonio Lanz",
+        "data": "2026-12-14",
+        "url": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
+        "resumo": "Researchers uncovered an AI-assisted hacking campaign targeting dozens of U.S. government agencies, days after Microsoft released a patch for the vulnerability.",
+        "imagem": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/08/crime_hacker-gID_7.png"
+    },
+    {
+        "titulo": "80 federal, state and local govt agencies hacked...",
+        "fonte": "Yahoo Entertainment",
+        "autor": "Raphael Satter",
+        "data": "2026-12-14",
+        "url": "https://www.yahoo.com/news/us/articles/exclusive-us-space-energy-patent-110625895.html",
+        "resumo": "WASHINGTON, Dec 14 (Reuters) - A fresh wave of AI-powered hacks has hit the US space agency NASA, the Department of Energy and the Patent Office, along with...",
+        "imagem": "https://s.yimg.com/lo/mysterio/api/8d478f0d88241dfb4a2b1be16c089ceb8911e50afd27735f549ce4cf11c9c079/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Ffa4c188dd0260d71b9c68d95cf4147d6.jpg_up.jpg"
+    },
+    {
+        "titulo": "US Patent Office confirms hacking, says impact ‘very limited’",
+        "fonte": "The Times of India",
+        "autor": "TOI Tech Desk",
+        "data": "2026-12-14",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/us-patent-office-confirms-hacking-says-impact-very-limited/articleshow/136735162.cms",
+        "resumo": "USPTO confirmed a limited-impact intrusion, with no evidence of compromised data. Reuters reported AI-assisted attacks on NASA, DOE and nearly 80 agencies after a flaw emerged in Microsoft IIS. Researchers traced the campaign after hackers posted data online;…",
+        "imagem": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136735180/136735180.jpg"
+    },
+    {
+        "titulo": "81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know",
+        "fonte": "ZDNet",
+        "autor": "Radhika Rajkumar",
+        "data": "2026-12-14",
+        "url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/",
+        "resumo": "Security firms suspect hackers used an open source AI tool to get credentials from several agencies including NASA in just 13 hours.",
+        "imagem": "https://www.zdnet.com/wp-content/uploads/sites/3/aicapitol-GettyImages-2292320621.jpg?resize=1200,675"
+    },
+    {
+        "titulo": "Electric Citizen: Drupal Security for the Rest of Us",
+        "fonte": "Electriccitizen.com",
+        "autor": "Dan Moriarty",
+        "data": "2026-12-14",
+        "url": "https://electriccitizen.com/insights/drupal-security-for-site-owners",
+        "resumo": "A plain-language guide to Drupal security for site owners: keeping up with updates, protecting logins and data, and knowing when to call in expert help.",
+        "imagem": "https://electriccitizen.com/sites/default/files/2026-12/featured-drupal-security_0.jpg"
+    },
+    {
+        "titulo": "REPORT: New Wave Of Cyber Attacks Impact Nearly 100 US Federal, State, And Local Gov’t Agencies",
+        "fonte": "The Daily Caller",
+        "autor": "Derek VanBuskirk",
+        "data": "2026-12-14",
+        "url": "https://dailycaller.com/2026/12/14/new-wave-cyber-attacks-impact-nearly-100-us-federal-state-local-govt-agencies-ai-nasa-department-energy-socradar-hudson-rock/",
+        "resumo": "Hackers have attacked approximately 80 U.S. government agencies by exploiting recently discovered Microsoft vulnerabilities, a Monday report found.",
+        "imagem": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https%3A%2F%2Fcdn01.dailycaller.com%2Fwp-content%2Fuploads%2F2026%2F12%2FGettyImages-2287018414%25202.jpg"
     }
 ]
