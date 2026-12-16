@@ -1,173 +1,182 @@
 [
     {
-        "titulo": "Revealed: How an L.A. firm supplied phone-hacking ammo to Israeli spyware maker Intellexa",
-        "fonte": "Haaretz",
-        "autor": "Omer Benjakob",
-        "data": "2026-12-15",
-        "url": "https://www.haaretz.com/israel-news/security-aviation/2026-12-15/ty-article-magazine/inside-the-shadowy-u-s-firm-that-fueled-intellexas-global-spyware-empire/000001a2-6a26-d4c5-a9aa-ea670edb0000",
-        "resumo": "Sloppy censorship and digital traces reveal how an unknown L.A. firm became the key supplier for Israeli spyware maker Intellexa, which is linked to hacking into politicians&#x27; and journalists&#x27; phones",
-        "imagem": "https://img.haarets.co.il/bs/000001a2-6a23-d4c5-a9aa-ea63bebe0000/5b/cd/d9cf1c2e4890b48a6e517a77a6eb/lr-website-v1-4.png?precrop=1857,1080,x243,y75"
-    },
-    {
-        "titulo": "Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say",
-        "fonte": "Economictimes.com",
-        "autor": "AP",
-        "data": "2026-12-15",
-        "url": "https://m.economictimes.com/tech/technology/hackers-exploited-microsoft-flaw-to-target-federal-state-and-local-agencies-security-firms-say/articleshow/136744801.cms",
-        "resumo": "The revelations come amid heightened concern around cyberattacks, which increasingly involve tools that deploy AI agents in multi-step hacks. Last week, several states took their unemployment portals offline because of cybersecurity issues.",
-        "imagem": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-8646586,resizemode-75,msid-136744801/tech/technology/hackers-exploited-microsoft-flaw-to-target-federal-state-and-local-agencies-security-firms-say.jpg"
-    },
-    {
-        "titulo": "Hackers exploit Microsoft software flaw to target US govt agencies",
-        "fonte": "Business Standard",
-        "autor": "AP",
-        "data": "2026-12-15",
-        "url": "https://www.business-standard.com/technology/tech-news/hackers-exploit-microsoft-software-flaw-to-target-us-govt-agencies-126121500089_1.html",
-        "resumo": "Several federal, state and local government agencies across the US have been targeted in cyberattacks that exploited a recently disclosed vulnerability in Microsoft&#x27;s software, according to research from three cybersecurity firms. The researchers described an…",
-        "imagem": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/08/full/1796721205-521.JPG"
-    },
-    {
-        "titulo": "White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn about the requirements, deadlines, and how Tenable can help",
-        "fonte": "Tenable.com",
-        "autor": "Christopher Day",
-        "data": "2026-12-14",
-        "url": "https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management",
-        "resumo": "The White House has given federal civilian agencies until Jan. 10 to inventory internet-facing IT and OT systems. Find out how Tenable One can help federal civilian agencies comply with NSPM-19’s deadlines. Key takeawaysNSPM-19 directs federal civilia…",
-        "imagem": "https://www.tenable.com/sites/default/files/images/articles/White%20House%20memo%20NSPM-19%20urges%20fed%20agencies%20to%20use%20SI%20to%20inventory%20assets.png"
-    },
-    {
-        "titulo": "Suspected Chinese Hackers Target NASA in Sweeping AI-Powered Cyberattack",
-        "fonte": "Legalinsurrection.com",
-        "autor": "Leslie Eastman",
-        "data": "2026-12-14",
-        "url": "https://legalinsurrection.com/2026/12/suspected-chinese-hackers-target-nasa-in-sweeping-ai-powered-cyberattack/",
-        "resumo": "Hackers exploited a single Microsoft security flaw to target dozens of government agencies, potentially compromising sensitive American research. The post Suspected Chinese Hackers Target NASA in Sweeping AI-Powered Cyberattack first appeared on Le·gal In·sur…",
-        "imagem": "https://legalinsurrection.com/wp-content/uploads/2022/03/NASA.jpg"
-    },
-    {
-        "titulo": "NASA Is One of Over 80 Government Agencies to Fall to Latest AI Hack",
-        "fonte": "The New Republic",
-        "autor": "Ellie Quinlan Houghtaling",
-        "data": "2026-12-14",
-        "url": "https://newrepublic.com/post/218983/nasa-department-energy-80-government-agencies-ai-hack",
-        "resumo": "More artificial intelligence hacks have hit the government, impacting more than 80 agencies at the federal, state, and local levels.Some of the impacted departments include NASA, the Department of Energy, and the Patent Office, Reuters reported Monday. It was…",
-        "imagem": "https://images.newrepublic.com/4de137919482b9d6da0da13a7590f303389f5b6e.jpeg?w=1200&h=630&crop=faces&fit=crop&fm=jpg"
-    },
-    {
-        "titulo": "AI hack wave hits US space, energy and patent agencies",
-        "fonte": "The Times of India",
-        "autor": "Reuters",
-        "data": "2026-12-14",
-        "url": "https://timesofindia.indiatimes.com/world/us/ai-hack-wave-hits-us-space-energy-and-patent-agencies/articleshow/136740454.cms",
-        "resumo": "WASHINGTON: A fresh wave of AI-powered hacks has hit the US space agency Nasa, the department of energy and Patent Office, along with nearly 80 other",
-        "imagem": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136740557/136740557.jpg"
-    },
-    {
-        "titulo": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
-        "fonte": "Theregister.com",
-        "autor": "Jessica Lyons",
-        "data": "2026-12-14",
-        "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
-        "resumo": "From break-in to webshell and SYSTEM-level execution in under 13 hours",
-        "imagem": "https://image.theregister.com/5304691.webp?width=1200"
-    },
-    {
-        "titulo": "NASA, US energy and patent agencies hit by new AI-powered hacking wave",
-        "fonte": "Business Standard",
-        "autor": "Reuters",
-        "data": "2026-12-14",
-        "url": "https://www.business-standard.com/world-news/nasa-us-energy-and-patent-agencies-hit-by-new-ai-powered-hacking-wave-126121401581_1.html",
-        "resumo": "AI-powered hackers exploited a Microsoft software vulnerability to target nearly 80 US government agencies, including NASA, the Energy Department and the Patent Office.",
-        "imagem": "https://bsmedia.business-standard.com/_media/bs/img/article/2024-05/07/full/1715073234-9842.jpg"
-    },
-    {
-        "titulo": "Hackers exploit Microsoft vulnerability, use AI to breach 80 government agencies, alarming data shows",
-        "fonte": "New York Post",
-        "autor": "Reuters",
-        "data": "2026-12-14",
-        "url": "https://nypost.com/2026/12/14/business/hackers-exploit-microsoft-vulnerability-use-ai-to-breach-80-government-agencies/",
-        "resumo": "Experts expressed alarm at how quickly the discovery of a single crack in commonly deployed software could escalate into a global cybercrime spree.",
-        "imagem": "https://nypost.com/wp-content/uploads/sites/2/2026/12/microsoft-hacking.jpg?quality=75&strip=all&1797251012&w=1200"
-    },
-    {
-        "titulo": "Where data intrusions actually begin — evidence from a year of network traffic",
-        "fonte": "TechRadar",
-        "autor": "Sponsored",
-        "data": "2026-12-14",
-        "url": "https://www.techradar.com/pro/security/data-intrusion-network-phishing-comcast-business",
-        "resumo": "Phishing hasn’t gone away, but it’s no longer the biggest data breach contributor.",
-        "imagem": "https://cdn.mos.cms.futurecdn.net/8ERGNCSGUZzKANzxFZU8Vb-1920-80.jpg"
-    },
-    {
-        "titulo": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-        "fonte": "Lighthousereports.com",
-        "autor": "",
-        "data": "2026-12-14",
-        "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-        "resumo": "US cybersecurity firm Kryptos Logic provided the code which powered Intellexa’s Predator spyware. It fuelled a global hacking spree.",
-        "imagem": "https://www.lighthousereports.com/wp-content/uploads/2026/12/dissolve-blacklight1-scaled.png"
-    },
-    {
-        "titulo": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
-        "fonte": "Cloudflare.com",
-        "autor": "Emily Hancock Halsey Bertenthal",
-        "data": "2026-12-14",
-        "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
-        "resumo": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
-        "imagem": "https://blog.cloudflare.com/_emdash/api/media/file/01M9KZBY18DHAB9J6ZXHA84035.png"
-    },
-    {
-        "titulo": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
-        "fonte": "Decrypt",
-        "autor": "Jose Antonio Lanz",
-        "data": "2026-12-14",
-        "url": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
-        "resumo": "Researchers uncovered an AI-assisted hacking campaign targeting dozens of U.S. government agencies, days after Microsoft released a patch for the vulnerability.",
-        "imagem": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/08/crime_hacker-gID_7.png"
-    },
-    {
-        "titulo": "80 federal, state and local govt agencies hacked...",
-        "fonte": "Yahoo Entertainment",
-        "autor": "Raphael Satter",
-        "data": "2026-12-14",
-        "url": "https://www.yahoo.com/news/us/articles/exclusive-us-space-energy-patent-110625895.html",
-        "resumo": "WASHINGTON, Dec 14 (Reuters) - A fresh wave of AI-powered hacks has hit the US space agency NASA, the Department of Energy and the Patent Office, along with...",
-        "imagem": "https://s.yimg.com/lo/mysterio/api/8d478f0d88241dfb4a2b1be16c089ceb8911e50afd27735f549ce4cf11c9c079/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Ffa4c188dd0260d71b9c68d95cf4147d6.jpg_up.jpg"
-    },
-    {
-        "titulo": "US Patent Office confirms hacking, says impact ‘very limited’",
-        "fonte": "The Times of India",
-        "autor": "TOI Tech Desk",
-        "data": "2026-12-14",
-        "url": "https://timesofindia.indiatimes.com/technology/tech-news/us-patent-office-confirms-hacking-says-impact-very-limited/articleshow/136735162.cms",
-        "resumo": "USPTO confirmed a limited-impact intrusion, with no evidence of compromised data. Reuters reported AI-assisted attacks on NASA, DOE and nearly 80 agencies after a flaw emerged in Microsoft IIS. Researchers traced the campaign after hackers posted data online;…",
-        "imagem": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136735180/136735180.jpg"
-    },
-    {
-        "titulo": "81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know",
+        "titulo": "Report: 95% of businesses use AI, but only 10% have the security to back it up",
         "fonte": "ZDNet",
-        "autor": "Radhika Rajkumar",
-        "data": "2026-12-14",
-        "url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/",
-        "resumo": "Security firms suspect hackers used an open source AI tool to get credentials from several agencies including NASA in just 13 hours.",
-        "imagem": "https://www.zdnet.com/wp-content/uploads/sites/3/aicapitol-GettyImages-2292320621.jpg?resize=1200,675"
+        "autor": "Maria Diaz",
+        "data": "2026-12-15",
+        "url": "https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness/",
+        "resumo": "AI-enabled cyberattacks are on the rise, and companies aren’t keeping up, says a new report from Accenture.",
+        "imagem": "https://www.zdnet.com/wp-content/uploads/sites/3/lenovo-yoga-9i-hero_93c301.jpg?resize=1200,675"
     },
     {
-        "titulo": "Electric Citizen: Drupal Security for the Rest of Us",
-        "fonte": "Electriccitizen.com",
-        "autor": "Dan Moriarty",
-        "data": "2026-12-14",
-        "url": "https://electriccitizen.com/insights/drupal-security-for-site-owners",
-        "resumo": "A plain-language guide to Drupal security for site owners: keeping up with updates, protecting logins and data, and knowing when to call in expert help.",
-        "imagem": "https://electriccitizen.com/sites/default/files/2026-12/featured-drupal-security_0.jpg"
+        "titulo": "Severity of Woolworths hack critical to recovery timelines, experts say",
+        "fonte": "ABC News (AU)",
+        "autor": "Ange Lavoipierre",
+        "data": "2026-12-15",
+        "url": "https://www.abc.net.au/news/2026-12-16/woolworths-hack-behind-the-scenes/107500700",
+        "resumo": "There are several possible reasons why Woolworths is still offline more than a week after being hacked, cybersecurity experts say.",
+        "imagem": "https://live-production.wcms.abc-cdn.net.au/d37cc3b275a0408d1a014b2321765bb4?impolicy=wcms_crop_resize&cropH=3790&cropW=6739&xPos=0&yPos=352&width=862&height=485"
     },
     {
-        "titulo": "REPORT: New Wave Of Cyber Attacks Impact Nearly 100 US Federal, State, And Local Gov’t Agencies",
-        "fonte": "The Daily Caller",
-        "autor": "Derek VanBuskirk",
-        "data": "2026-12-14",
-        "url": "https://dailycaller.com/2026/12/14/new-wave-cyber-attacks-impact-nearly-100-us-federal-state-local-govt-agencies-ai-nasa-department-energy-socradar-hudson-rock/",
-        "resumo": "Hackers have attacked approximately 80 U.S. government agencies by exploiting recently discovered Microsoft vulnerabilities, a Monday report found.",
-        "imagem": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https%3A%2F%2Fcdn01.dailycaller.com%2Fwp-content%2Fuploads%2F2026%2F12%2FGettyImages-2287018414%25202.jpg"
+        "titulo": "Automated AI hacking tools blamed for cyberattack surge - as experts claim we face at least another year of major incidents",
+        "fonte": "Dailymail.com",
+        "autor": "Wiliam Hunter",
+        "data": "2026-12-15",
+        "url": "https://www.dailymail.com/sciencetech/article-16371465/Automated-AI-hacking-tools-cyberattacks.html",
+        "resumo": "Automated AI hacking tools have been blamed for the recent surge in cyberattacks that have hit companies and governments worldwide.",
+        "imagem": "https://i.dailymail.com/1s/2026/12/15/16/113103147-0-image-a-8_1797353574544.jpg"
+    },
+    {
+        "titulo": "When systems fail, leadership is put to the test",
+        "fonte": "BusinessLine",
+        "autor": "Sandeep Mittal",
+        "data": "2026-12-15",
+        "url": "https://www.thehindubusinessline.com/opinion/when-systems-fail-leadership-is-put-to-the-test/article71818771.ece",
+        "resumo": "The Microsoft-IndiGo disruption should serve as a reminder why business continuity must become a boardroom priority",
+        "imagem": "https://bl-i.thgim.com/public/incoming/9870vq/article71819119.ece/alternates/LANDSCAPE_1200/BVR_0205.JPG"
+    },
+    {
+        "titulo": "Trend Micro discloses data breach after NemesIIS attacks",
+        "fonte": "BleepingComputer",
+        "autor": "Lawrence Abrams",
+        "data": "2026-12-15",
+        "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+        "resumo": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/15/0_trend-micro-header.jpg"
+    },
+    {
+        "titulo": "NemesIIS Windows Server Flaw Used to Breach Antivirus Provider Trend Micro",
+        "fonte": "PCMag.com",
+        "autor": "Michael Kan",
+        "data": "2026-12-15",
+        "url": "https://uk.pcmag.com/security/169041/nemesiis-windows-server-flaw-used-to-breach-antivirus-provider-trend-micro",
+        "resumo": "Hackers stole customer information, including full name, company name, email address, username, and a partner portal login password. The NemesIIS vulnerability in Windows Server software has enabled hackers to breach a growing number of companies, including a…",
+        "imagem": "https://sm.pcmag.com/pcmag_uk/news/n/nemesiis-w/nemesiis-windows-server-flaw-used-to-breach-antivirus-provid_e7dz.jpg"
+    },
+    {
+        "titulo": "Act Security uncovers PickBucket flaw in 30+ S3-compatible storage products",
+        "fonte": "Help Net Security",
+        "autor": "Industry News",
+        "data": "2026-12-15",
+        "url": "https://www.helpnetsecurity.com/2026/12/15/act-security-pickbucket-flaw/",
+        "resumo": "Think of an upload link as a drop slot: a customer can slide a single document into a company’s storage, but should never be able to reach in and pull anything out. Cybersecurity company Act Security, which maps what is actually reachable inside an organizati…",
+        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp"
+    },
+    {
+        "titulo": "Why We’re Facing 12+ Months of Accelerating Cyber Disruptions",
+        "fonte": "Activistpost.com",
+        "autor": "",
+        "data": "2026-12-15",
+        "url": "https://activistpost.com/why-were-facing-12-months-of-accelerating-cyber-disruptions/",
+        "resumo": "12+ Months of Accelerating Cyber Disruptions I believe we are entering at least a year or two of major, accelerating cyber disruptions and systems failures. That conviction is not a prediction of a single doomsday event but of a long, grinding unraveling in w…",
+        "imagem": "https://activistpost.com/wp-content/uploads/2026/12/most-visited-websites-web-819x1024.webp"
+    },
+    {
+        "titulo": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+        "fonte": "Help Net Security",
+        "autor": "Zeljka Zorz",
+        "data": "2026-12-15",
+        "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
+        "resumo": "Attackers are looking for publicly-accessible Vite development server instances and exploiting a new(ish) vulnerability (CVE-2026-140097) to deploy implants and steal credentials, threat intelligence firm Lupovis warns. Actively xploited weeks before CISA’s w…",
+        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/15140958/vite-1500.webp"
+    },
+    {
+        "titulo": "British Anthropic co-founder warns of the &#x27;severe risk&#x27; AI could unleash biological weapon amid warnings world is &#x27;weeks away&#x27; from &#x27;dangerous incident&#x27;",
+        "fonte": "Dailymail.com",
+        "autor": "Martin Robinson",
+        "data": "2026-12-15",
+        "url": "https://www.dailymail.com/news/article-16370489/British-Anthropic-founder-warns-severe-risk-AI-unleash-biological-weapon-Burnham-fears-world-weeks-away-dangerous-incident.html",
+        "resumo": "Jack Clark has predicted that AI development will accelerate even more dramatically in 2027, creating new &#x27;highly significant and severe risks&#x27; to humanity.",
+        "imagem": "https://i.dailymail.com/1s/2026/12/15/12/113097851-0-image-m-11_1797336694079.jpg"
+    },
+    {
+        "titulo": "ZEVENET: How AI Is Reshaping Security and Application Delivery: Six Trends for 2027",
+        "fonte": "Skudonet.com",
+        "autor": "Isabel Perez",
+        "data": "2026-12-15",
+        "url": "https://www.skudonet.com/blog/ai-in-cybersecurity-application-delivery-trends-2027/",
+        "resumo": "Artificial intelligence is reshaping how organizations develop, deliver, protect and maintain their applications, and its impact goes well beyond new AI-powered features. The role of AI in cybersecurity is already visible in faster vulnerability discovery and…",
+        "imagem": "https://www.skudonet.com/wp-content/uploads/2026/12/AI-in-Cybersecurity.jpg"
+    },
+    {
+        "titulo": "Siemens Private Mendix Platform",
+        "fonte": "Cisa.gov",
+        "autor": "CISA",
+        "data": "2026-12-15",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
+        "resumo": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as &quot;Java4Shell&quot; (tracked as CVE-2026-114938).…",
+        "imagem": ""
+    },
+    {
+        "titulo": "Siemens SIMATIC S7 PLCs Web Server",
+        "fonte": "Cisa.gov",
+        "autor": "CISA",
+        "data": "2026-12-15",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+        "resumo": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind…",
+        "imagem": ""
+    },
+    {
+        "titulo": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+        "fonte": "Cisa.gov",
+        "autor": "CISA",
+        "data": "2026-12-15",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+        "resumo": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided …",
+        "imagem": ""
+    },
+    {
+        "titulo": "Schneider Electric PowerLogic Engineering Suite",
+        "fonte": "Cisa.gov",
+        "autor": "CISA",
+        "data": "2026-12-15",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+        "resumo": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a u…",
+        "imagem": ""
+    },
+    {
+        "titulo": "Siemens SICAM FCM Configurator",
+        "fonte": "Cisa.gov",
+        "autor": "CISA",
+        "data": "2026-12-15",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+        "resumo": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where f…",
+        "imagem": ""
+    },
+    {
+        "titulo": "Schneider Electric Google Brotli Decoder",
+        "fonte": "Cisa.gov",
+        "autor": "CISA",
+        "data": "2026-12-15",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+        "resumo": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party softw…",
+        "imagem": ""
+    },
+    {
+        "titulo": "Siemens debsbom",
+        "fonte": "Cisa.gov",
+        "autor": "CISA",
+        "data": "2026-12-15",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+        "resumo": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downl…",
+        "imagem": ""
+    },
+    {
+        "titulo": "Siemens WIBU CodeMeter Runtime",
+        "fonte": "Cisa.gov",
+        "autor": "CISA",
+        "data": "2026-12-15",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+        "resumo": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for sev…",
+        "imagem": ""
+    },
+    {
+        "titulo": "Siemens SENTRON 7KT PAC1261 Data Manager",
+        "fonte": "Cisa.gov",
+        "autor": "CISA",
+        "data": "2026-12-15",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+        "resumo": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial…",
+        "imagem": ""
     }
 ]
