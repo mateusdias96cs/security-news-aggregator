@@ -1,182 +1,182 @@
 [
     {
-        "titulo": "Report: 95% of businesses use AI, but only 10% have the security to back it up",
-        "fonte": "ZDNet",
-        "autor": "Maria Diaz",
-        "data": "2026-12-15",
-        "url": "https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness/",
-        "resumo": "AI-enabled cyberattacks are on the rise, and companies aren’t keeping up, says a new report from Accenture.",
-        "imagem": "https://www.zdnet.com/wp-content/uploads/sites/3/lenovo-yoga-9i-hero_93c301.jpg?resize=1200,675"
+        "titulo": "Exclusive: Elastio launches Pursuit to find attackers who got in before the patch",
+        "fonte": "SiliconANGLE News",
+        "autor": "Duncan Riley",
+        "data": "2026-12-16",
+        "url": "https://siliconangle.com/2026/12/16/exclusive-elastio-launches-pursuit-to-find-attackers-who-got-in-before-the-patch/",
+        "resumo": "Ransomware recovery company Elastio Software Inc. today launched Elastio Pursuit, a new offering that uses artificial intelligence agents to investigate whether attackers are already inside a company’s critical systems. With Pursuit, Elastio is looking to tel…",
+        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/elastiopursuit.png"
     },
     {
-        "titulo": "Severity of Woolworths hack critical to recovery timelines, experts say",
-        "fonte": "ABC News (AU)",
-        "autor": "Ange Lavoipierre",
-        "data": "2026-12-15",
-        "url": "https://www.abc.net.au/news/2026-12-16/woolworths-hack-behind-the-scenes/107500700",
-        "resumo": "There are several possible reasons why Woolworths is still offline more than a week after being hacked, cybersecurity experts say.",
-        "imagem": "https://live-production.wcms.abc-cdn.net.au/d37cc3b275a0408d1a014b2321765bb4?impolicy=wcms_crop_resize&cropH=3790&cropW=6739&xPos=0&yPos=352&width=862&height=485"
+        "titulo": "Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked",
+        "fonte": "Infosecurity Magazine",
+        "autor": "Kevin Poireault",
+        "data": "2026-12-16",
+        "url": "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/",
+        "resumo": "Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack",
+        "imagem": "https://assets.infosecurity-magazine.com/webpage/og/120f1549-c77b-4979-b97c-e8f5dbf669ac.jpg"
     },
     {
-        "titulo": "Automated AI hacking tools blamed for cyberattack surge - as experts claim we face at least another year of major incidents",
-        "fonte": "Dailymail.com",
-        "autor": "Wiliam Hunter",
-        "data": "2026-12-15",
-        "url": "https://www.dailymail.com/sciencetech/article-16371465/Automated-AI-hacking-tools-cyberattacks.html",
-        "resumo": "Automated AI hacking tools have been blamed for the recent surge in cyberattacks that have hit companies and governments worldwide.",
-        "imagem": "https://i.dailymail.com/1s/2026/12/15/16/113103147-0-image-a-8_1797353574544.jpg"
+        "titulo": "AI attacks are now inevitable. Blackouts don’t have to be",
+        "fonte": "Fortune",
+        "autor": "Qing-Chang Zhong",
+        "data": "2026-12-16",
+        "url": "https://fortune.com/2026/12/16/ai-cyberattacks-power-grid-blackouts-autonomous-power-systems/",
+        "resumo": "Keeping our lights on through autonomous power systems",
+        "imagem": "https://fortune.com/img-assets/wp-content/uploads/2026/12/dsc_3475_1280x850.jpg"
     },
     {
-        "titulo": "When systems fail, leadership is put to the test",
+        "titulo": "AI Agent Uncovers HDMI Copy Protection Keys Affecting 303 Monitor Models From 31 Brands, Helps Researcher Record Protected 4K Netflix Video",
+        "fonte": "Wccftech",
+        "autor": "Sebastian Castellanos",
+        "data": "2026-12-16",
+        "url": "https://wccftech.com/ai-agent-uncovers-hdmi-copy-protection-keys-affecting-303-monitor-models-from-31-brands-helps-researcher-record-protected-4k-netflix-video/",
+        "resumo": "What began as an investigation into whether computer monitors secretly spy on their owners has turned into a remarkable cybersecurity discovery. With the assistance of artificial intelligence, security researcher Xusheng Li uncovered confidential encryption k…",
+        "imagem": "https://cdn.wccftech.com/wp-content/uploads/2026/12/KTC-Netflix.avif"
+    },
+    {
+        "titulo": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers",
+        "fonte": "Help Net Security",
+        "autor": "Zeljka Zorz",
+        "data": "2026-12-16",
+        "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
+        "resumo": "Attackers exploited the NemesIIS vulnerability (CVE-2026-142748) to breach one of Trend Micro’s IIS servers and steal partner portal login data, the security company has confirmed. The compromised data includes partners’ first and last names, company names, e…",
+        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/16084810/nemesiis-1500.webp"
+    },
+    {
+        "titulo": "Microsoft outage and Indigo disruption: The responsibility for business resilience begins in the boardroom",
         "fonte": "BusinessLine",
         "autor": "Sandeep Mittal",
-        "data": "2026-12-15",
-        "url": "https://www.thehindubusinessline.com/opinion/when-systems-fail-leadership-is-put-to-the-test/article71818771.ece",
+        "data": "2026-12-16",
+        "url": "https://www.thehindubusinessline.com/opinion/microsoft-outage-and-indigo-disruption-the-responsibility-for-business-resilience-begins-in-the-boardroom/article71818771.ece",
         "resumo": "The Microsoft-IndiGo disruption should serve as a reminder why business continuity must become a boardroom priority",
         "imagem": "https://bl-i.thgim.com/public/incoming/9870vq/article71819119.ece/alternates/LANDSCAPE_1200/BVR_0205.JPG"
     },
     {
-        "titulo": "Trend Micro discloses data breach after NemesIIS attacks",
+        "titulo": "AI is lowering barriers of entry for cybercriminals—the world must do something before it&#x27;s too late",
+        "fonte": "Livemint",
+        "autor": "Catherine Thorbecke",
+        "data": "2026-12-16",
+        "url": "https://www.livemint.com/opinion/online-views/ai-is-lowering-barriers-of-entry-for-cybercriminals-the-world-must-do-something-before-its-too-late-11797326105358.html",
+        "resumo": "Bad actors are using accessible artificial intelligence tools to exploit cyber weaknesses that are easy to detect. Waiting to act until after a major crisis could have far-reaching consequences among an increasingly AI-wary public that’s still questioning how…",
+        "imagem": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/2-0-888633839-iStock-653027122-0_1679647276653_1797343552790_u7bV_4c403725-da0d-48d8-ae93-0149f38bfa2e_GSWl.jpg"
+    },
+    {
+        "titulo": "AI toys for Christmas: What the teddy bear hears",
+        "fonte": "Notebookcheck.net",
+        "autor": "Steffen Zahn",
+        "data": "2026-12-16",
+        "url": "https://www.notebookcheck.net/AI-toys-for-Christmas-What-the-teddy-bear-hears.1476056.0.html",
+        "resumo": "AI toys are one of the toy industry&#x27;s big trends, but all five models in a US safety test failed. Amazon and eBay have responded, and New York will soon ban such toys. Here is what the rules are in Germany and the EU and what to check before you buy one.",
+        "imagem": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/ki-spielzeug-teddy-teaser.jpg"
+    },
+    {
+        "titulo": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
         "fonte": "BleepingComputer",
-        "autor": "Lawrence Abrams",
-        "data": "2026-12-15",
-        "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-        "resumo": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/15/0_trend-micro-header.jpg"
+        "autor": "Sergiu Gatlan",
+        "data": "2026-12-16",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+        "resumo": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/16/VMware.jpg"
     },
     {
-        "titulo": "NemesIIS Windows Server Flaw Used to Breach Antivirus Provider Trend Micro",
-        "fonte": "PCMag.com",
-        "autor": "Michael Kan",
-        "data": "2026-12-15",
-        "url": "https://uk.pcmag.com/security/169041/nemesiis-windows-server-flaw-used-to-breach-antivirus-provider-trend-micro",
-        "resumo": "Hackers stole customer information, including full name, company name, email address, username, and a partner portal login password. The NemesIIS vulnerability in Windows Server software has enabled hackers to breach a growing number of companies, including a…",
-        "imagem": "https://sm.pcmag.com/pcmag_uk/news/n/nemesiis-w/nemesiis-windows-server-flaw-used-to-breach-antivirus-provid_e7dz.jpg"
+        "titulo": "U.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog",
+        "fonte": "Securityaffairs.com",
+        "autor": "Pierluigi Paganini",
+        "data": "2026-12-16",
+        "url": "https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+        "resumo": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws t…",
+        "imagem": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg"
     },
     {
-        "titulo": "Act Security uncovers PickBucket flaw in 30+ S3-compatible storage products",
+        "titulo": "0security: Open-source AI security agents",
         "fonte": "Help Net Security",
-        "autor": "Industry News",
-        "data": "2026-12-15",
-        "url": "https://www.helpnetsecurity.com/2026/12/15/act-security-pickbucket-flaw/",
-        "resumo": "Think of an upload link as a drop slot: a customer can slide a single document into a company’s storage, but should never be able to reach in and pull anything out. Cybersecurity company Act Security, which maps what is actually reachable inside an organizati…",
-        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp"
+        "autor": "Mirko Zorz",
+        "data": "2026-12-16",
+        "url": "https://www.helpnetsecurity.com/2026/12/16/0security-open-source-ai-security-agents/",
+        "resumo": "0security is open-source software that runs AI agents against your code, dependencies and AI applications to find security flaws, then opens pull requests to fix them. Before you read a scan report, learn two of its labels. “Confirmed” sounds final, but it on…",
+        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/10080054/0security-1500.webp"
     },
     {
-        "titulo": "Why We’re Facing 12+ Months of Accelerating Cyber Disruptions",
-        "fonte": "Activistpost.com",
+        "titulo": "Trend Micro discloses data breach after NemesIIS attacks",
+        "fonte": "Biztoc.com",
         "autor": "",
-        "data": "2026-12-15",
-        "url": "https://activistpost.com/why-were-facing-12-months-of-accelerating-cyber-disruptions/",
-        "resumo": "12+ Months of Accelerating Cyber Disruptions I believe we are entering at least a year or two of major, accelerating cyber disruptions and systems failures. That conviction is not a prediction of a single doomsday event but of a long, grinding unraveling in w…",
-        "imagem": "https://activistpost.com/wp-content/uploads/2026/12/most-visited-websites-web-819x1024.webp"
+        "data": "2026-12-16",
+        "url": "https://biztoc.com/x/0569831e4606d975",
+        "resumo": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. The critical vulnerability, tracked a…",
+        "imagem": "https://cdn.biztoc.com/0569831e4606d975_s.webp"
     },
     {
-        "titulo": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
-        "fonte": "Help Net Security",
-        "autor": "Zeljka Zorz",
-        "data": "2026-12-15",
-        "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
-        "resumo": "Attackers are looking for publicly-accessible Vite development server instances and exploiting a new(ish) vulnerability (CVE-2026-140097) to deploy implants and steal credentials, threat intelligence firm Lupovis warns. Actively xploited weeks before CISA’s w…",
-        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/15140958/vite-1500.webp"
+        "titulo": "faraday v5.26.1",
+        "fonte": "Kitploit.com",
+        "autor": "",
+        "data": "2026-12-16",
+        "url": "https://kitploit.com/en/posts/faraday-a8b4fcb8ba5e2952",
+        "resumo": "Open-source and AI-powered cybersecurity tools for offensive security, vulnerability management, and autonomous pentesting. Built by hackers in Latin America, used worldwide.",
+        "imagem": "https://assets.kitploit.com/production/public/tools/176/8f5212a0ce04c69d9c8d820885206e6d99a947b1e522a2dcf75ae2989c622bd3.png"
     },
     {
-        "titulo": "British Anthropic co-founder warns of the &#x27;severe risk&#x27; AI could unleash biological weapon amid warnings world is &#x27;weeks away&#x27; from &#x27;dangerous incident&#x27;",
-        "fonte": "Dailymail.com",
-        "autor": "Martin Robinson",
-        "data": "2026-12-15",
-        "url": "https://www.dailymail.com/news/article-16370489/British-Anthropic-founder-warns-severe-risk-AI-unleash-biological-weapon-Burnham-fears-world-weeks-away-dangerous-incident.html",
-        "resumo": "Jack Clark has predicted that AI development will accelerate even more dramatically in 2027, creating new &#x27;highly significant and severe risks&#x27; to humanity.",
-        "imagem": "https://i.dailymail.com/1s/2026/12/15/12/113097851-0-image-m-11_1797336694079.jpg"
+        "titulo": "Risky Business #864 -- IIS had a bad week",
+        "fonte": "Risky.biz",
+        "autor": "James Wilson",
+        "data": "2026-12-16",
+        "url": "https://risky.biz/RB864/",
+        "resumo": "On our final weekly show for 2026 Patrick Gray and James Wilson are joined by Mark El-Khoury to talk through the week’s cybersecurity news, including: IIS had a rough week Using deception to trick AOFs may bear fruit The Woolwor…",
+        "imagem": "https://risky.biz/static/img/RB-OG-Social.jpg"
     },
     {
-        "titulo": "ZEVENET: How AI Is Reshaping Security and Application Delivery: Six Trends for 2027",
-        "fonte": "Skudonet.com",
-        "autor": "Isabel Perez",
-        "data": "2026-12-15",
-        "url": "https://www.skudonet.com/blog/ai-in-cybersecurity-application-delivery-trends-2027/",
-        "resumo": "Artificial intelligence is reshaping how organizations develop, deliver, protect and maintain their applications, and its impact goes well beyond new AI-powered features. The role of AI in cybersecurity is already visible in faster vulnerability discovery and…",
-        "imagem": "https://www.skudonet.com/wp-content/uploads/2026/12/AI-in-Cybersecurity.jpg"
-    },
-    {
-        "titulo": "Siemens Private Mendix Platform",
-        "fonte": "Cisa.gov",
-        "autor": "CISA",
-        "data": "2026-12-15",
-        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
-        "resumo": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as &quot;Java4Shell&quot; (tracked as CVE-2026-114938).…",
+        "titulo": "AI Attack Tools are Making Margin Calls on Tech Debt",
+        "fonte": "Krebs on Security",
+        "autor": "BrianKrebs",
+        "data": "2026-12-16",
+        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+        "resumo": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline …",
         "imagem": ""
     },
     {
-        "titulo": "Siemens SIMATIC S7 PLCs Web Server",
-        "fonte": "Cisa.gov",
-        "autor": "CISA",
+        "titulo": "Global automakers build defenses against remote carjacking",
+        "fonte": "Digitimes",
+        "autor": "Charlene Chen",
         "data": "2026-12-15",
-        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
-        "resumo": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind…",
-        "imagem": ""
+        "url": "https://www.digitimes.com/news/a20261215PD228/cybersecurity-automakers-automotive-software-component.html",
+        "resumo": "From a cybersecurity vulnerability in a roadside vehicle light to the risk of breaches of automakers&#x27; cloud backends, automotive cybersecurity challenges are escalating rapidly. As AI accelerates the threat of cyberattacks, automakers and component suppliers …",
+        "imagem": "https://www.digitimes.com/newsshow/20261215PD228_files/2_b.jpg"
     },
     {
-        "titulo": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-        "fonte": "Cisa.gov",
-        "autor": "CISA",
+        "titulo": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+        "fonte": "Theregister.com",
+        "autor": "Jessica Lyons",
         "data": "2026-12-15",
-        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-        "resumo": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided …",
-        "imagem": ""
+        "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+        "resumo": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
+        "imagem": "https://image.theregister.com/5263225.webp?width=1200"
     },
     {
-        "titulo": "Schneider Electric PowerLogic Engineering Suite",
-        "fonte": "Cisa.gov",
-        "autor": "CISA",
+        "titulo": "Trend Micro Confirms Partner Portal Leak After NemesIIS Attack",
+        "fonte": "Securityaffairs.com",
+        "autor": "Pierluigi Paganini",
         "data": "2026-12-15",
-        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-        "resumo": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a u…",
-        "imagem": ""
+        "url": "https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html",
+        "resumo": "Trend Micro confirms a NemesIIS attack leaked partner portal data, including names, emails and passwords. Passwords are reset, and no misuse is confirmed. Trend Micro has confirmed that the attacks exploiting the Microsoft IIS flaw known as NemesIIS reached i…",
+        "imagem": "https://securityaffairs.com/wp-content/uploads/2026/12/trend-micro-logo.jpg"
     },
     {
-        "titulo": "Siemens SICAM FCM Configurator",
-        "fonte": "Cisa.gov",
-        "autor": "CISA",
+        "titulo": "Government faces rash of cyberattacks fueled by &quot;dirt cheap&quot; AI",
+        "fonte": "CBS News",
+        "autor": "Megan Cerullo, Mary Cunningham",
         "data": "2026-12-15",
-        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
-        "resumo": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where f…",
-        "imagem": ""
+        "url": "https://www.cbsnews.com/news/ai-cyberattacks-government-agencies-unemployment-systems/",
+        "resumo": "Cybersecurity experts say government agencies are rich in consumer data, making them prime targets for attack.",
+        "imagem": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/15/458446db-7c3f-4d99-be6d-dae7a817ca1d/thumbnail/1200x630/ca9a28c01b3546101938dca6c490c10a/gettyimages-2277076779.jpg"
     },
     {
-        "titulo": "Schneider Electric Google Brotli Decoder",
-        "fonte": "Cisa.gov",
-        "autor": "CISA",
+        "titulo": "APPLE-SA-12-14-2026-3 macOS Golden Gate 27.3",
+        "fonte": "Seclists.org",
+        "autor": "Date",
         "data": "2026-12-15",
-        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-        "resumo": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party softw…",
-        "imagem": ""
-    },
-    {
-        "titulo": "Siemens debsbom",
-        "fonte": "Cisa.gov",
-        "autor": "CISA",
-        "data": "2026-12-15",
-        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-        "resumo": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downl…",
-        "imagem": ""
-    },
-    {
-        "titulo": "Siemens WIBU CodeMeter Runtime",
-        "fonte": "Cisa.gov",
-        "autor": "CISA",
-        "data": "2026-12-15",
-        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-        "resumo": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for sev…",
-        "imagem": ""
-    },
-    {
-        "titulo": "Siemens SENTRON 7KT PAC1261 Data Manager",
-        "fonte": "Cisa.gov",
-        "autor": "CISA",
-        "data": "2026-12-15",
-        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-        "resumo": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial…",
-        "imagem": ""
+        "url": "https://seclists.org/fulldisclosure/2026/Dec/26",
+        "resumo": "Posted by Apple Product Security via Fulldisclosure on Dec 15APPLE-SA-12-14-2026-3 macOS Golden Gate 27.3 macOS Golden Gate 27.3 addresses the following issues. Information about the security content is also available at https://support.apple.com/150143. Ap…",
+        "imagem": "https://seclists.org/images/fulldisclosure-img.png"
     }
 ]
