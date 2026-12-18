@@ -1,182 +1,182 @@
 [
     {
-        "titulo": "Exclusive: Elastio launches Pursuit to find attackers who got in before the patch",
-        "fonte": "SiliconANGLE News",
-        "autor": "Duncan Riley",
-        "data": "2026-12-16",
-        "url": "https://siliconangle.com/2026/12/16/exclusive-elastio-launches-pursuit-to-find-attackers-who-got-in-before-the-patch/",
-        "resumo": "Ransomware recovery company Elastio Software Inc. today launched Elastio Pursuit, a new offering that uses artificial intelligence agents to investigate whether attackers are already inside a company’s critical systems. With Pursuit, Elastio is looking to tel…",
-        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/elastiopursuit.png"
-    },
-    {
-        "titulo": "Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked",
-        "fonte": "Infosecurity Magazine",
-        "autor": "Kevin Poireault",
-        "data": "2026-12-16",
-        "url": "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/",
-        "resumo": "Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack",
-        "imagem": "https://assets.infosecurity-magazine.com/webpage/og/120f1549-c77b-4979-b97c-e8f5dbf669ac.jpg"
-    },
-    {
-        "titulo": "AI attacks are now inevitable. Blackouts don’t have to be",
-        "fonte": "Fortune",
-        "autor": "Qing-Chang Zhong",
-        "data": "2026-12-16",
-        "url": "https://fortune.com/2026/12/16/ai-cyberattacks-power-grid-blackouts-autonomous-power-systems/",
-        "resumo": "Keeping our lights on through autonomous power systems",
-        "imagem": "https://fortune.com/img-assets/wp-content/uploads/2026/12/dsc_3475_1280x850.jpg"
-    },
-    {
-        "titulo": "AI Agent Uncovers HDMI Copy Protection Keys Affecting 303 Monitor Models From 31 Brands, Helps Researcher Record Protected 4K Netflix Video",
-        "fonte": "Wccftech",
-        "autor": "Sebastian Castellanos",
-        "data": "2026-12-16",
-        "url": "https://wccftech.com/ai-agent-uncovers-hdmi-copy-protection-keys-affecting-303-monitor-models-from-31-brands-helps-researcher-record-protected-4k-netflix-video/",
-        "resumo": "What began as an investigation into whether computer monitors secretly spy on their owners has turned into a remarkable cybersecurity discovery. With the assistance of artificial intelligence, security researcher Xusheng Li uncovered confidential encryption k…",
-        "imagem": "https://cdn.wccftech.com/wp-content/uploads/2026/12/KTC-Netflix.avif"
-    },
-    {
-        "titulo": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers",
-        "fonte": "Help Net Security",
-        "autor": "Zeljka Zorz",
-        "data": "2026-12-16",
-        "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
-        "resumo": "Attackers exploited the NemesIIS vulnerability (CVE-2026-142748) to breach one of Trend Micro’s IIS servers and steal partner portal login data, the security company has confirmed. The compromised data includes partners’ first and last names, company names, e…",
-        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/16084810/nemesiis-1500.webp"
-    },
-    {
-        "titulo": "Microsoft outage and Indigo disruption: The responsibility for business resilience begins in the boardroom",
-        "fonte": "BusinessLine",
-        "autor": "Sandeep Mittal",
-        "data": "2026-12-16",
-        "url": "https://www.thehindubusinessline.com/opinion/microsoft-outage-and-indigo-disruption-the-responsibility-for-business-resilience-begins-in-the-boardroom/article71818771.ece",
-        "resumo": "The Microsoft-IndiGo disruption should serve as a reminder why business continuity must become a boardroom priority",
-        "imagem": "https://bl-i.thgim.com/public/incoming/9870vq/article71819119.ece/alternates/LANDSCAPE_1200/BVR_0205.JPG"
-    },
-    {
-        "titulo": "AI is lowering barriers of entry for cybercriminals—the world must do something before it&#x27;s too late",
-        "fonte": "Livemint",
-        "autor": "Catherine Thorbecke",
-        "data": "2026-12-16",
-        "url": "https://www.livemint.com/opinion/online-views/ai-is-lowering-barriers-of-entry-for-cybercriminals-the-world-must-do-something-before-its-too-late-11797326105358.html",
-        "resumo": "Bad actors are using accessible artificial intelligence tools to exploit cyber weaknesses that are easy to detect. Waiting to act until after a major crisis could have far-reaching consequences among an increasingly AI-wary public that’s still questioning how…",
-        "imagem": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/2-0-888633839-iStock-653027122-0_1679647276653_1797343552790_u7bV_4c403725-da0d-48d8-ae93-0149f38bfa2e_GSWl.jpg"
-    },
-    {
-        "titulo": "AI toys for Christmas: What the teddy bear hears",
-        "fonte": "Notebookcheck.net",
-        "autor": "Steffen Zahn",
-        "data": "2026-12-16",
-        "url": "https://www.notebookcheck.net/AI-toys-for-Christmas-What-the-teddy-bear-hears.1476056.0.html",
-        "resumo": "AI toys are one of the toy industry&#x27;s big trends, but all five models in a US safety test failed. Amazon and eBay have responded, and New York will soon ban such toys. Here is what the rules are in Germany and the EU and what to check before you buy one.",
-        "imagem": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/ki-spielzeug-teddy-teaser.jpg"
-    },
-    {
-        "titulo": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+        "titulo": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
         "fonte": "BleepingComputer",
         "autor": "Sergiu Gatlan",
-        "data": "2026-12-16",
-        "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-        "resumo": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/16/VMware.jpg"
+        "data": "2026-12-17",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+        "resumo": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/17/SAP.jpg"
     },
     {
-        "titulo": "U.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog",
-        "fonte": "Securityaffairs.com",
-        "autor": "Pierluigi Paganini",
-        "data": "2026-12-16",
-        "url": "https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-        "resumo": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws t…",
-        "imagem": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg"
-    },
-    {
-        "titulo": "0security: Open-source AI security agents",
-        "fonte": "Help Net Security",
-        "autor": "Mirko Zorz",
-        "data": "2026-12-16",
-        "url": "https://www.helpnetsecurity.com/2026/12/16/0security-open-source-ai-security-agents/",
-        "resumo": "0security is open-source software that runs AI agents against your code, dependencies and AI applications to find security flaws, then opens pull requests to fix them. Before you read a scan report, learn two of its labels. “Confirmed” sounds final, but it on…",
-        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/10080054/0security-1500.webp"
-    },
-    {
-        "titulo": "Trend Micro discloses data breach after NemesIIS attacks",
-        "fonte": "Biztoc.com",
-        "autor": "",
-        "data": "2026-12-16",
-        "url": "https://biztoc.com/x/0569831e4606d975",
-        "resumo": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. The critical vulnerability, tracked a…",
-        "imagem": "https://cdn.biztoc.com/0569831e4606d975_s.webp"
-    },
-    {
-        "titulo": "faraday v5.26.1",
-        "fonte": "Kitploit.com",
-        "autor": "",
-        "data": "2026-12-16",
-        "url": "https://kitploit.com/en/posts/faraday-a8b4fcb8ba5e2952",
-        "resumo": "Open-source and AI-powered cybersecurity tools for offensive security, vulnerability management, and autonomous pentesting. Built by hackers in Latin America, used worldwide.",
-        "imagem": "https://assets.kitploit.com/production/public/tools/176/8f5212a0ce04c69d9c8d820885206e6d99a947b1e522a2dcf75ae2989c622bd3.png"
-    },
-    {
-        "titulo": "Risky Business #864 -- IIS had a bad week",
-        "fonte": "Risky.biz",
-        "autor": "James Wilson",
-        "data": "2026-12-16",
-        "url": "https://risky.biz/RB864/",
-        "resumo": "On our final weekly show for 2026 Patrick Gray and James Wilson are joined by Mark El-Khoury to talk through the week’s cybersecurity news, including: IIS had a rough week Using deception to trick AOFs may bear fruit The Woolwor…",
-        "imagem": "https://risky.biz/static/img/RB-OG-Social.jpg"
-    },
-    {
-        "titulo": "AI Attack Tools are Making Margin Calls on Tech Debt",
-        "fonte": "Krebs on Security",
-        "autor": "BrianKrebs",
-        "data": "2026-12-16",
-        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-        "resumo": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline …",
+        "titulo": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
+        "fonte": "Next Big Future",
+        "autor": "cybernewswire",
+        "data": "2026-12-17",
+        "url": "https://www.nextbigfuture.com/2026/12/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027.html",
+        "resumo": "New York, United States, 17th December 2026, CyberNewswire",
         "imagem": ""
     },
     {
-        "titulo": "Global automakers build defenses against remote carjacking",
-        "fonte": "Digitimes",
-        "autor": "Charlene Chen",
-        "data": "2026-12-15",
-        "url": "https://www.digitimes.com/news/a20261215PD228/cybersecurity-automakers-automotive-software-component.html",
-        "resumo": "From a cybersecurity vulnerability in a roadside vehicle light to the risk of breaches of automakers&#x27; cloud backends, automotive cybersecurity challenges are escalating rapidly. As AI accelerates the threat of cyberattacks, automakers and component suppliers …",
-        "imagem": "https://www.digitimes.com/newsshow/20261215PD228_files/2_b.jpg"
+        "titulo": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
+        "fonte": "HackRead",
+        "autor": "CyberNewswire",
+        "data": "2026-12-17",
+        "url": "https://hackread.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
+        "resumo": "New York, United States, 17th December 2026, CyberNewswire",
+        "imagem": "https://hackread.com/wp-content/uploads/2026/10/OffSec_Vertical__Full_Color_1793198192FgGLnUGLoN.jpg"
     },
     {
-        "titulo": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
-        "fonte": "Theregister.com",
-        "autor": "Jessica Lyons",
-        "data": "2026-12-15",
-        "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
-        "resumo": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
-        "imagem": "https://image.theregister.com/5263225.webp?width=1200"
+        "titulo": "From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign",
+        "fonte": "Fortinet.com",
+        "autor": "Vincent Li",
+        "data": "2026-12-17",
+        "url": "https://www.fortinet.com/blog/threat-research/from-edge-device-to-backdoor-inside-multi-architecture-vshell-campaign",
+        "resumo": "FortiGuard Labs analyzes a campaign exploiting Tenda routers and DCN gateways to deploy VShell and m12-agent backdoors to gain file access, remote execution, and screen capture…",
+        "imagem": ""
     },
     {
-        "titulo": "Trend Micro Confirms Partner Portal Leak After NemesIIS Attack",
-        "fonte": "Securityaffairs.com",
-        "autor": "Pierluigi Paganini",
-        "data": "2026-12-15",
-        "url": "https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html",
-        "resumo": "Trend Micro confirms a NemesIIS attack leaked partner portal data, including names, emails and passwords. Passwords are reset, and no misuse is confirmed. Trend Micro has confirmed that the attacks exploiting the Microsoft IIS flaw known as NemesIIS reached i…",
-        "imagem": "https://securityaffairs.com/wp-content/uploads/2026/12/trend-micro-logo.jpg"
+        "titulo": "Your data, your models, your terms: Tenable’s commitment to AI sovereignty",
+        "fonte": "Tenable.com",
+        "autor": "Eric Doerr",
+        "data": "2026-12-17",
+        "url": "https://www.tenable.com/blog/tenable-commitment-to-ai-sovereignty",
+        "resumo": "Mistral AI is now an additional model for use in Tenable Hexa AI. You can choose the AI behind your exposure analysis and stay within your approved providers. The agents and workflows stay the same when you switch. Here is why Tenable treats model independenc…",
+        "imagem": "https://www.tenable.com/sites/default/files/images/articles/Tenable%20commitment%20to%20AI%20sovereignty.png"
     },
     {
-        "titulo": "Government faces rash of cyberattacks fueled by &quot;dirt cheap&quot; AI",
-        "fonte": "CBS News",
-        "autor": "Megan Cerullo, Mary Cunningham",
-        "data": "2026-12-15",
-        "url": "https://www.cbsnews.com/news/ai-cyberattacks-government-agencies-unemployment-systems/",
-        "resumo": "Cybersecurity experts say government agencies are rich in consumer data, making them prime targets for attack.",
-        "imagem": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/15/458446db-7c3f-4d99-be6d-dae7a817ca1d/thumbnail/1200x630/ca9a28c01b3546101938dca6c490c10a/gettyimages-2277076779.jpg"
+        "titulo": "OpenAI demonstrates how AI can adapt cyberattacks to exploit software flaws in real time",
+        "fonte": "The Times of India",
+        "autor": "Save Comments Share Aa + Text Size Small Medium Large Print",
+        "data": "2026-12-17",
+        "url": "https://timesofindia.indiatimes.com/technology/aiq/openai-demonstrates-how-ai-can-adapt-cyberattacks-to-exploit-software-flaws-in-real-time/articleshow/136824127.cms",
+        "resumo": "In OpenAI’s account, GPT-6 Cyber succeeded in executing code during high-traffic NGINX tests, while a pre-written exploit did not work. The model instead tailored attacks using live server information. The issue lies in NGINX’s HTTP/2 handling, where a buffer…",
+        "imagem": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136824195/136824195.jpg"
     },
     {
-        "titulo": "APPLE-SA-12-14-2026-3 macOS Golden Gate 27.3",
-        "fonte": "Seclists.org",
-        "autor": "Date",
-        "data": "2026-12-15",
-        "url": "https://seclists.org/fulldisclosure/2026/Dec/26",
-        "resumo": "Posted by Apple Product Security via Fulldisclosure on Dec 15APPLE-SA-12-14-2026-3 macOS Golden Gate 27.3 macOS Golden Gate 27.3 addresses the following issues. Information about the security content is also available at https://support.apple.com/150143. Ap…",
-        "imagem": "https://seclists.org/images/fulldisclosure-img.png"
+        "titulo": "Lawful Access vs. Cyber Security: How Bill C-22 Creates the Data Target the Government’s Own Threat Assessment Warns About",
+        "fonte": "Michaelgeist.ca",
+        "autor": "",
+        "data": "2026-12-17",
+        "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+        "resumo": "Bill C-22 received Royal Assent on Wednesday, with Public Safety Minister Gary Anandasangaree celebrating that after decades of law enforcement demands, “Canada will now have a lawful access framework.” The same day, Windscribe, the Toronto-based VPN provider…",
+        "imagem": "https://www.michaelgeist.ca/wp-content/uploads/2026/12/security-780x350-1.jpg"
+    },
+    {
+        "titulo": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+        "fonte": "Help Net Security",
+        "autor": "Sinisa Markovic",
+        "data": "2026-12-17",
+        "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
+        "resumo": "Attackers are exploiting CVE-2026-131524, a remote code execution vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) software, Cisco warned on Wednesday. “This vulnerability …",
+        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2025/11/06151815/cisco-1500-hands.webp"
+    },
+    {
+        "titulo": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations",
+        "fonte": "Infosecurity Magazine",
+        "autor": "Kevin Poireault",
+        "data": "2026-12-17",
+        "url": "https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/",
+        "resumo": "Google said the new frontier AI model has already helped find over 100 zero-day vulnerabilities in critical internet systems",
+        "imagem": "https://assets.infosecurity-magazine.com/webpage/og/9bdd3e04-c886-4675-8983-23334496de6c.jpg"
+    },
+    {
+        "titulo": "Lantronix Inc. EDS5000",
+        "fonte": "Cisa.gov",
+        "autor": "CISA",
+        "data": "2026-12-17",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+        "resumo": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000…",
+        "imagem": ""
+    },
+    {
+        "titulo": "Crebri Technologies ERP",
+        "fonte": "Cisa.gov",
+        "autor": "CISA",
+        "data": "2026-12-17",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+        "resumo": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) …",
+        "imagem": ""
+    },
+    {
+        "titulo": "LPD-MAX LPD-503",
+        "fonte": "Cisa.gov",
+        "autor": "CISA",
+        "data": "2026-12-17",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+        "resumo": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device&#x27;s network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-…",
+        "imagem": ""
+    },
+    {
+        "titulo": "Tozed Kangwei ZLT X300 5G CPE Router",
+        "fonte": "Cisa.gov",
+        "autor": "CISA",
+        "data": "2026-12-17",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+        "resumo": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A …",
+        "imagem": ""
+    },
+    {
+        "titulo": "Inductive Automation Ignition",
+        "fonte": "Cisa.gov",
+        "autor": "CISA",
+        "data": "2026-12-17",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+        "resumo": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account&#x27;s permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway &gt;=8.3.0| &lt;…",
+        "imagem": ""
+    },
+    {
+        "titulo": "Netis Systems MW5360",
+        "fonte": "Cisa.gov",
+        "autor": "CISA",
+        "data": "2026-12-17",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+        "resumo": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are a…",
+        "imagem": ""
+    },
+    {
+        "titulo": "DPS Telecom NetGuardian832-G5",
+        "fonte": "Cisa.gov",
+        "autor": "CISA",
+        "data": "2026-12-17",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+        "resumo": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 &gt;=v5.0B| &lt;tr…",
+        "imagem": ""
+    },
+    {
+        "titulo": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
+        "fonte": "Next Big Future",
+        "autor": "cybernewswire",
+        "data": "2026-12-17",
+        "url": "https://www.nextbigfuture.com/2026/12/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on.html",
+        "resumo": "Columbus, Ohio, 17th December 2026, CyberNewswire",
+        "imagem": ""
+    },
+    {
+        "titulo": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+        "fonte": "BleepingComputer",
+        "autor": "Sergiu Gatlan",
+        "data": "2026-12-17",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+        "resumo": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/10/Microsoft-IIS.jpg"
+    },
+    {
+        "titulo": "Google launches Gemini Titanium AI model for cyber defence",
+        "fonte": "Verdict",
+        "autor": "Anwesha Pattanaik",
+        "data": "2026-12-17",
+        "url": "https://www.verdict.co.uk/google-launches-gemini-titanium/",
+        "resumo": "Google has released Gemini Titanium, a cybersecurity-focused AI model available to approved partners through Fairwind Beacon.",
+        "imagem": "https://www.techmonitor.ai/wp-content/uploads/sites/29/2026/12/Google-Gemini-1ceaadc85ee3e851392f97f08a3660ce.jpg"
+    },
+    {
+        "titulo": "Google says its new Gemini Titanium AI model can uncover hidden software flaws in minutes",
+        "fonte": "The Times of India",
+        "autor": "Save Comments Share Aa + Text Size Small Medium Large Print",
+        "data": "2026-12-17",
+        "url": "https://timesofindia.indiatimes.com/technology/aiq/google-says-its-new-gemini-titanium-ai-model-can-uncover-hidden-software-flaws-in-minutes/articleshow/136815869.cms",
+        "resumo": "Google has introduced Gemini Titanium, a cybersecurity AI model that uncovered more than 100 previously unknown software vulnerabilities. Five researchers evaluated it in a 48-hour program, and Chrome testing identified 140 additional flaws. Wiz said Titanium…",
+        "imagem": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136815956/136815956.jpg"
     }
 ]
