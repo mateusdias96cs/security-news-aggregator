@@ -1,5 +1,140 @@
 [
     {
+        "titulo": "U.S. CISA adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog",
+        "fonte": "Securityaffairs.com",
+        "autor": "Pierluigi Paganini",
+        "data": "2026-12-19",
+        "url": "https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+        "resumo": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnera…",
+        "imagem": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg"
+    },
+    {
+        "titulo": "Seven security projects for defenders to start now",
+        "fonte": "Claude.com",
+        "autor": "Michael Moore",
+        "data": "2026-12-19",
+        "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+        "resumo": "Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks. In the first post (opens in new tab) in our series Giving defenders the advantage, we covered six s…",
+        "imagem": "https://assets.claude.com/f397b57f008b4cf35a7d4a64a44668f87e7b6b01.png?rect=3%2C0%2C1194%2C627&w=1200&h=630&fit=crop"
+    },
+    {
+        "titulo": "In 2023, he joined Google DeepMind after having worked at Anthropic; trained to understand AI models better and identify their dangers, only to quit 3 years later in 2026: Who is Neel Nanda, who resig",
+        "fonte": "The Times of India",
+        "autor": "TOI Lifestyle Desk",
+        "data": "2026-12-19",
+        "url": "https://timesofindia.indiatimes.com/life-style/people/we-got-lucky-with-chain-of-thought-google-deepmind-researcher-neel-nanda-resigns-over-ai-safety-concerns-is-technology-really-advancing-too-fast/articleshow/136870564.cms",
+        "resumo": "Neel Nanda’s departure from Google DeepMind underscores his concern that AI capabilities are advancing faster than safety research. After three years leading the interpretability team, he will join METR to study alignment. Nanda warns hidden model reasoning c…",
+        "imagem": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136870584/136870584.jpg"
+    },
+    {
+        "titulo": "U.S. Justice Department Alert System Targeted in AI-Driven Cyberattack Wave Exploiting Microsoft Flaw",
+        "fonte": "Naturalnews.com",
+        "autor": "Chase Codewell",
+        "data": "2026-12-19",
+        "url": "https://www.naturalnews.com/2026-12-19-justice-department-ai-driven-cyberattack-microsoft-flaw.html",
+        "resumo": "The U.S. Justice Department’s emergency alert system was targeted in a wave of AI-powered cyberattacks on government agencies over the week preceding Dec. 16, 2026, according to a Forbes report citing researchers who found hackers’ logs. A source with knowled…",
+        "imagem": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/ai-powered-cyberattack-nemesiis-vulnerability-justice-department-alert-system-8094-55c1a958-original.jpg"
+    },
+    {
+        "titulo": "yakit v1.4.9-1219",
+        "fonte": "Kitploit.com",
+        "autor": "",
+        "data": "2026-12-19",
+        "url": "https://kitploit.com/en/posts/yakit-9ba2398019986069",
+        "resumo": "All-in-one penetration testing platform with MITM proxy, web fuzzer, reverse connection handler, and plugin system for automated security testing and exploitation.",
+        "imagem": "https://assets.kitploit.com/production/public/tools/188/b287cf6290e949190264b0fa0198fc839d9b8d4120d1cb99bc827f4699f6fafd.png"
+    },
+    {
+        "titulo": "Managing vulnerabilities across the software lifecycle on AWS",
+        "fonte": "Amazon.com",
+        "autor": "Marshall Jones",
+        "data": "2026-12-19",
+        "url": "https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/",
+        "resumo": "On December 11, 2026, the White House issued National Security Presidential Memorandum 19 (NSPM-19), which directs federal civilian agencies to inventory their internet-facing systems, remove exposure they do not need, and use advanced AI and super intelligen…",
+        "imagem": "https://d2908q01vomqb2.cloudfront.net/827bfc458708f0b442009c9c9836f7e4b65557fb/2020/06/03/Blog-Post_thumbnail.png"
+    },
+    {
+        "titulo": "Omaha-Douglas County cyberattack: Attempts made on UNO systems",
+        "fonte": "WOWT",
+        "autor": "Philip Catalfamo",
+        "data": "2026-12-18",
+        "url": "https://www.wowt.com/2026/12/18/omaha-douglas-county-cyberattack-attempts-made-uno-systems/",
+        "resumo": "A cybersecurity expert at UNO said the flaw exploited in a Microsoft product that caused the cyberattack on Omaha and Douglas County systems also attempted to exploit the same vulnerability at UNO.",
+        "imagem": "https://gray-wowt-prod.gtv-cdn.com/resizer/v2/BRCN5YSAS5GONCGBAWJOUMVEUQ.JPG?auth=3f1cfeab4a11d8d3635a359833769c3d4ebbf0cb6af706a4e7061fe7af8e8202&width=1200&height=600&smart=true"
+    },
+    {
+        "titulo": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+        "fonte": "Decrypt",
+        "autor": "Jose Antonio Lanz",
+        "data": "2026-12-18",
+        "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+        "resumo": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
+        "imagem": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg"
+    },
+    {
+        "titulo": "MDASH helps teams strengthen cryptography in source code",
+        "fonte": "Microsoft.com",
+        "autor": "Dana Baril",
+        "data": "2026-12-18",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+        "resumo": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on …",
+        "imagem": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/SCI_MDASH-3b.jpg"
+    },
+    {
+        "titulo": "Booking.com says third-party data breach could have led to some customer details being breached, including ID details",
+        "fonte": "TechRadar",
+        "autor": "Sead Fadilpašić",
+        "data": "2026-12-18",
+        "url": "https://www.techradar.com/pro/security/booking-com-says-third-party-data-breach-could-have-led-to-some-customer-details-being-breached-including-id-details",
+        "resumo": "Booking.com says an identity verification service provider was breached, and criminals walked away with some KYC information.",
+        "imagem": "https://cdn.mos.cms.futurecdn.net/QsJ6tY48pVyGvunPxCoPqJ-900-80.jpg"
+    },
+    {
+        "titulo": "AI is changing the cybersecurity threats facing Canada. Is the country ready?",
+        "fonte": "The Conversation Africa",
+        "autor": "Atefeh Atty Mashatan",
+        "data": "2026-12-18",
+        "url": "https://theconversation.com/ai-is-changing-the-cybersecurity-threats-facing-canada-is-the-country-ready-299420",
+        "resumo": "AI is making cyberattacks faster and easier to launch. Ottawa’s new action plan is welcome, but protecting essential services requires more than household preparedness.",
+        "imagem": "https://images.theconversation.com/files/779538/original/file-20261217-76-n5fbpj.jpg?ixlib=rb-4.1.1&rect=0%2C326%2C7254%2C3627&q=45&auto=format&w=1356&h=668&fit=crop"
+    },
+    {
+        "titulo": "A Kill Switch for AI Chips Is a Security Nightmare",
+        "fonte": "Wired",
+        "autor": "Lauren Goode",
+        "data": "2026-12-18",
+        "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+        "resumo": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+        "imagem": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/16:9/w_2096,h_1179,c_limit/Backchannel-Chips-Lutnick-Business-2309636392.jpg"
+    },
+    {
+        "titulo": "Patching quickly is not enough: data resilience is a cornerstone of cybersecurity",
+        "fonte": "TechRadar",
+        "autor": "Liam Varndell",
+        "data": "2026-12-18",
+        "url": "https://www.techradar.com/pro/patching-quickly-is-not-enough-data-resilience-is-a-cornerstone-of-cybersecurity",
+        "resumo": "When patches can’t be applied immediately, protected data and tested recovery plans keep business moving.",
+        "imagem": "https://cdn.mos.cms.futurecdn.net/UjSNcAZ5SebctebKAMQNVF-2560-80.jpg"
+    },
+    {
+        "titulo": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
+        "fonte": "Offsec.com",
+        "autor": "OffSec Team",
+        "data": "2026-12-18",
+        "url": "https://www.offsec.com/blog/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
+        "resumo": "Free monthly labs from OffSec give defenders the practice they need to be ready on day one of the next big breach The post OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027 appeared first on OffSec.",
+        "imagem": "https://www.offsec.com/app/uploads/2026/12/weekly-centered-1.png"
+    },
+    {
+        "titulo": "PHP security fears emerge again — patch these five critical flaws or face serious consequences, experts warn",
+        "fonte": "TechRadar",
+        "autor": "Sead Fadilpašić",
+        "data": "2026-12-18",
+        "url": "https://www.techradar.com/pro/security/php-security-fears-emerge-again-patch-these-five-critical-flaws-or-face-serious-consequences-experts-warn",
+        "resumo": "Four weeks after PHP2Shell, new critical flaws have been found and fixed.",
+        "imagem": "https://cdn.mos.cms.futurecdn.net/37uyEphcLreEFNUVCQzurn-2560-80.jpg"
+    },
+    {
         "titulo": "Critical Cisco Vulnerability Under Active Exploitation",
         "fonte": "Infosecurity Magazine",
         "autor": "Kevin Poireault",
@@ -43,140 +178,5 @@
         "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
         "resumo": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
         "imagem": "https://image.theregister.com/246570.webp?width=1200"
-    },
-    {
-        "titulo": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-        "fonte": "BleepingComputer",
-        "autor": "Sergiu Gatlan",
-        "data": "2026-12-18",
-        "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-        "resumo": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/18/Barracuda.jpg"
-    },
-    {
-        "titulo": "Indian crypto exchanges remain positive even as Bitcoin falls 50% this year",
-        "fonte": "Business Standard",
-        "autor": "Shilpa Rangarajan, Kairavi Lukka",
-        "data": "2026-12-18",
-        "url": "https://www.business-standard.com/markets/cryptocurrency/indian-crypto-exchanges-remain-positive-even-as-bitcoin-falls-50-this-year-126121800670_1.html",
-        "resumo": "Bitcoin fell nearly 14 per cent on December 3, touching about $50,800, and slid to about $40,900 on December 5, its lowest since January 2024",
-        "imagem": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/14/full/1794627587-1687.jpg"
-    },
-    {
-        "titulo": "State Dept. Takes Some Systems Offline Following &#x27;Potential Security Incident,&#x27; Internal Memo Shows",
-        "fonte": "HuffPost",
-        "autor": "REUTERS",
-        "data": "2026-12-18",
-        "url": "https://www.huffpost.com/entry/state-dept-potential-security-incident_n_6b2505b0e4b01f3795686816",
-        "resumo": "The incident comes as organizations across the world grapple with breaches linked to a Microsoft software vulnerability.",
-        "imagem": "https://img.huffingtonpost.com/asset/6b25064c220000f2f8ed8c79.jpeg?cache=5Durk9Xk3s&ops=1778_1000"
-    },
-    {
-        "titulo": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-        "fonte": "BleepingComputer",
-        "autor": "Sergiu Gatlan",
-        "data": "2026-12-18",
-        "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-        "resumo": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/18/SonicWall.jpg"
-    },
-    {
-        "titulo": "Southwest’s CEO predicts 18 more months of whack-a-mole against software outage-causing AI agents",
-        "fonte": "Business Insider",
-        "autor": "Aditi Bharade",
-        "data": "2026-12-18",
-        "url": "https://www.businessinsider.com/southwest-ceo-bob-jordan-18-months-ai-agents-software-outages-2026-12",
-        "resumo": "CEO Bob Jordan said AI agents are finding software flaws quickly, and patching them often leads to outages.",
-        "imagem": "https://i.insider.com/6b24a67e018aaec4473c1f48?width=1200&format=jpeg"
-    },
-    {
-        "titulo": "U.S. State Department Shuts Down Systems Following Potential Cybersecurity Breach Amid Wave of AI-Driven Government Attacks",
-        "fonte": "Naturalnews.com",
-        "autor": "Chase Codewell",
-        "data": "2026-12-18",
-        "url": "https://www.naturalnews.com/2026-12-18-state-department-shuts-down-systems-potential-cybersecurity-breach.html",
-        "resumo": "The U.S. State Department has taken some of its systems offline following a “potential security incident,” according to an internal memo seen by Reuters on Thursday, Dec. The department’s Cyber Incident Response Team was investigating, the memo said, adding t…",
-        "imagem": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/us-state-department-cybersecurity-incident-microsoft-iis-vulnerability-8119-664dbf8e-original.jpg"
-    },
-    {
-        "titulo": "Gemini Titanium launch: Google CEO Sundar Pichai has ‘funny suggestion’ after AI video shows him as DJ",
-        "fonte": "The Times of India",
-        "autor": "TOI Tech Desk",
-        "data": "2026-12-18",
-        "url": "https://timesofindia.indiatimes.com/technology/tech-news/gemini-titanium-launch-google-ceo-sundar-pichai-has-funny-suggestion-after-ai-video-shows-him-as-dj/articleshow/136837468.cms",
-        "resumo": "After a fan video showed Sundar Pichai DJing, he joked that Google I/O could be held in Ibiza. The animation marked Gemini Titanium, a DeepMind-developed cybersecurity model designed to protect critical systems. Pichai said it works across seven areas, from v…",
-        "imagem": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136837482/136837482.jpg"
-    },
-    {
-        "titulo": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
-        "fonte": "Sans.edu",
-        "autor": "",
-        "data": "2026-12-18",
-        "url": "https://isc.sans.edu/diary/33636",
-        "resumo": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse …",
-        "imagem": "https://isc.sans.edu/images/logos/isc/large.png"
-    },
-    {
-        "titulo": "U.S. CISA adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog",
-        "fonte": "Securityaffairs.com",
-        "autor": "Pierluigi Paganini",
-        "data": "2026-12-17",
-        "url": "https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-        "resumo": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to it…",
-        "imagem": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg"
-    },
-    {
-        "titulo": "Cisco inferno: 10.0-rated firewall flaw already under attack",
-        "fonte": "Theregister.com",
-        "autor": "Simon Sharwood",
-        "data": "2026-12-17",
-        "url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
-        "resumo": "CVE-2026-131524 allows attackers to get root and run rampant",
-        "imagem": "https://image.theregister.com/5317553.webp?width=1200"
-    },
-    {
-        "titulo": "Chinese ‘Terminator’ bot ARTEX breaches 81 US government servers in ‘unprecedented’ AI crime wave",
-        "fonte": "New York Post",
-        "autor": "Jared Downing",
-        "data": "2026-12-17",
-        "url": "https://nypost.com/2026/12/17/us-news/chinas-artex-breaches-81-us-government-servers-report/",
-        "resumo": "The attackers planted malware on government computers, gained unrestricted control over at least 31 servers, and stole login credentials, Infrawatch reported.",
-        "imagem": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152486373.jpg?quality=75&strip=all&w=1200"
-    },
-    {
-        "titulo": "Washington just put a clock on security modernization. Enterprises should take the hint",
-        "fonte": "SiliconANGLE News",
-        "autor": "Zeus Kerravala",
-        "data": "2026-12-17",
-        "url": "https://siliconangle.com/2026/12/17/washington-just-put-a-clock-on-security-modernization-enterprises-should-take-the-hint/",
-        "resumo": "As long as I’ve been an analyst, I’ve heard the same refrain from information technology and security leaders about modernizing security: “We know we need to do it, but it’s too risky to move fast.” The thinking is that ripping out firewalls, virtual private …",
-        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/08/aicybersecuritythreat.png"
-    },
-    {
-        "titulo": "Mistral announces Nano and Flash, the first two Mistral 5 AI family models",
-        "fonte": "SiliconANGLE News",
-        "autor": "Kyt Dotson",
-        "data": "2026-12-17",
-        "url": "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/",
-        "resumo": "Paris-based foundation model developer Mistral AI SAS today announced the launch of the Mistral 5 family of models, starting with Nano and Flash, officially dubbed the “NanoChonks.” The company has also said they are, weight for weight, the best open models e…",
-        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/e5031410-952e-4814-ba1b-92995908c96c.png"
-    },
-    {
-        "titulo": "Google rolls out Gemini Titanium as AI-driven cyber threats raise security concerns | Business",
-        "fonte": "Devdiscourse",
-        "autor": "Ani",
-        "data": "2026-12-17",
-        "url": "https://www.devdiscourse.com/article/business/4022508-google-rolls-out-gemini-titanium-as-ai-driven-cyber-threats-raise-security-concerns",
-        "resumo": "Google has rolled out Gemini Titanium, a specialised artificial intelligence model for cybersecurity, as concerns grow over the potential use of advanced AI tools to automate cyberattacks and exploit software vulnerabilities.",
-        "imagem": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/17_12_2026_11_04_00_5018329.jpg&width=920&format=jpeg"
-    },
-    {
-        "titulo": "Cybersecurity Leaders Face Growing Pressure as AI-Driven Attacks Intensify",
-        "fonte": "pymnts.com",
-        "autor": "PYMNTS",
-        "data": "2026-12-17",
-        "url": "https://www.pymnts.com/cybersecurity/2026/cybersecurity-leaders-face-growing-pressure-as-ai-driven-attacks-intensify/",
-        "resumo": "Cybersecurity executives are struggling to keep pace with a growing volume of increasingly sophisticated cyberattacks, with artificial intelligence adding to the pressure on already stretched security teams, according to a Thursday (Dec. 17) TechCrunch report…",
-        "imagem": "https://www.pymnts.com/wp-content/uploads/2026/12/cybersecurity-hack-data-breach.jpeg"
     }
 ]
