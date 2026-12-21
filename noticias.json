@@ -1,5 +1,86 @@
 [
     {
+        "titulo": "The Top 5 Computing Stories of 2026",
+        "fonte": "Ieee.org",
+        "autor": "Dina Genkina",
+        "data": "2026-12-20",
+        "url": "https://spectrum.ieee.org/top-computing-news-stories-2026",
+        "resumo": "If 2025 was the year AI learned to code, 2026 was the year the industry had to figure out how to deal with that reality. AI data centers shifted from mostly training new models to serving existing ones to users, forcing a re-design of the chips, memory, and d…",
+        "imagem": "https://spectrum.ieee.org/media-library/3d-rendering-of-a-server-rack-with-led-lighting-and-ethernet-cables.jpg?id=68943175&width=1200&height=600&coordinates=0%2C104%2C0%2C1146"
+    },
+    {
+        "titulo": "Bank of Maharashtra cyber fraud exposes gaps in OTP, transaction approval systems",
+        "fonte": "BusinessLine",
+        "autor": "PTI",
+        "data": "2026-12-20",
+        "url": "https://www.thehindubusinessline.com/money-and-banking/bank-of-maharashtra-cyber-fraud-exposes-gaps-in-otp-transaction-approval-systems/article71837799.ece",
+        "resumo": "Bank of Maharashtra cyber fraud reveals vulnerabilities in OTP and maker-checker controls enabling large-scale transfers across multiple banks.",
+        "imagem": "https://bl-i.thgim.com/public/incoming/y7tg7u/article71837818.ece/alternates/LANDSCAPE_1200/BL03_Think_malware_phishing.jpg"
+    },
+    {
+        "titulo": "Cyberattack hits Australia’s Home Affairs Department",
+        "fonte": "Al Jazeera English",
+        "autor": "",
+        "data": "2026-12-20",
+        "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department",
+        "resumo": "Department says it is &quot;responding ​to a cyber incident affecting a limited number of non-core online services&quot;.",
+        "imagem": "https://www.aljazeera.com/wp-content/uploads/2026/06/2026-05-28T100002Z_1135925787_RC28ILAQV7NQ_RTRMADP_3_USA-MILITARY-SURVEILLANCE-1782183365.jpg?resize=1920%2C1440"
+    },
+    {
+        "titulo": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
+        "fonte": "Help Net Security",
+        "autor": "",
+        "data": "2026-12-20",
+        "url": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
+        "resumo": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Digital identity bribery is possible with EU wallet credentials, researchers show Signed credentials from digital identity systems like the EU Digital Identity W…",
+        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2023/12/01112502/cybersecurity_week_in_review1.jpg"
+    },
+    {
+        "titulo": "Australia&#x27;s Home Affairs department hit in latest cyberattack",
+        "fonte": "DW (English)",
+        "autor": "Timothy Jones",
+        "data": "2026-12-20",
+        "url": "https://www.dw.com/en/australia-cyberattacks-hacking-home-affairs/a-80267318",
+        "resumo": "Australia&#x27;s Home Affairs department has reported a &quot;cyber incident&quot; affecting &quot;non-core online services.&quot; The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data. Australia&#x27;s Home Affairs department, which…",
+        "imagem": "https://static.dw.com/image/76535381_804.jpg"
+    },
+    {
+        "titulo": "Cyber attack hits Australia’s Home Affairs department",
+        "fonte": "The Punch",
+        "autor": "Agency Report",
+        "data": "2026-12-20",
+        "url": "https://punchng.com/cyber-attack-hits-australias-home-affairs-department/",
+        "resumo": "Australia’s Home Affairs department is investigating a cyber incident affecting non-core online services, as hackers target banks, retailers and agencies. Read More: https://punchng.com/cyber-attack-hits-australias-home-affairs-department/",
+        "imagem": "https://cdn.punchng.com/wp-content/uploads/2026/12/20103656/AFP__20261220__E32R7T3__v1__Mockup__FilesAustraliaCyberCrime_1797759416-1200x630.webp"
+    },
+    {
+        "titulo": "Canada’s Intelligence Agency Issues Preparedness Checklist Citing Cyberattack Threat Within Two Years",
+        "fonte": "Naturalnews.com",
+        "autor": "Douglas Harrington",
+        "data": "2026-12-20",
+        "url": "https://www.naturalnews.com/2026-12-20-canada-intelligence-agency-issues-preparedness-checklist.html",
+        "resumo": "Canada’s Communications Security Establishment (CSE) has issued a public preparedness checklist urging citizens to stockpile cash, print out maps and retain medical information in the event of a potentially devastating cyberattack that could knock out the int…",
+        "imagem": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/cyberattack-preparedness-cse-cybersecurity-critical-infrastructure-threat-8089-2c86e7fa-original.jpg"
+    },
+    {
+        "titulo": "NAB and Bunnings job cuts: Why Australian firms are outsourcing technology roles amid a wave of cyberattacks",
+        "fonte": "The Sydney Morning Herald",
+        "autor": "David Swan",
+        "data": "2026-12-20",
+        "url": "https://www.smh.com.au/technology/big-business-cuts-local-tech-jobs-even-as-cyberattacks-surge-20261220-p61loe.html",
+        "resumo": "NAB and Bunnings are cutting or outsourcing tech work as hackers hit household names, after years of warnings that Australia is short of cyber defenders.",
+        "imagem": "https://static.ffx.io/images/$zoom_0.2231%2C$multiply_0.7025%2C$ratio_1.777778%2C$width_1059%2C$x_364%2C$y_0/t_crop_custom/q_86%2Cf_auto/e7da69f1d8334471380f60094715200aece0f3cb"
+    },
+    {
+        "titulo": "A warning from tomorrow",
+        "fonte": "Defense One",
+        "autor": "Peter W. Singer, August Cole",
+        "data": "2026-12-19",
+        "url": "https://www.defenseone.com/ideas/2026/12/hed-warning-tomorrow/417912/",
+        "resumo": "The latest Fictional Intelligence column looks back on a catastrophic cyberattack on the nation’s capital.",
+        "imagem": "https://cdn.defenseone.com/media/img/cd/2026/12/19/Defense_One_UF_Warning_From_Tomorrow_Image_11_23_26/route-fifty-lead-image.jpg?1797713723"
+    },
+    {
         "titulo": "U.S. CISA adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog",
         "fonte": "Securityaffairs.com",
         "autor": "Pierluigi Paganini",
@@ -97,86 +178,5 @@
         "url": "https://theconversation.com/ai-is-changing-the-cybersecurity-threats-facing-canada-is-the-country-ready-299420",
         "resumo": "AI is making cyberattacks faster and easier to launch. Ottawa’s new action plan is welcome, but protecting essential services requires more than household preparedness.",
         "imagem": "https://images.theconversation.com/files/779538/original/file-20261217-76-n5fbpj.jpg?ixlib=rb-4.1.1&rect=0%2C326%2C7254%2C3627&q=45&auto=format&w=1356&h=668&fit=crop"
-    },
-    {
-        "titulo": "A Kill Switch for AI Chips Is a Security Nightmare",
-        "fonte": "Wired",
-        "autor": "Lauren Goode",
-        "data": "2026-12-18",
-        "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-        "resumo": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-        "imagem": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/16:9/w_2096,h_1179,c_limit/Backchannel-Chips-Lutnick-Business-2309636392.jpg"
-    },
-    {
-        "titulo": "Patching quickly is not enough: data resilience is a cornerstone of cybersecurity",
-        "fonte": "TechRadar",
-        "autor": "Liam Varndell",
-        "data": "2026-12-18",
-        "url": "https://www.techradar.com/pro/patching-quickly-is-not-enough-data-resilience-is-a-cornerstone-of-cybersecurity",
-        "resumo": "When patches can’t be applied immediately, protected data and tested recovery plans keep business moving.",
-        "imagem": "https://cdn.mos.cms.futurecdn.net/UjSNcAZ5SebctebKAMQNVF-2560-80.jpg"
-    },
-    {
-        "titulo": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
-        "fonte": "Offsec.com",
-        "autor": "OffSec Team",
-        "data": "2026-12-18",
-        "url": "https://www.offsec.com/blog/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
-        "resumo": "Free monthly labs from OffSec give defenders the practice they need to be ready on day one of the next big breach The post OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027 appeared first on OffSec.",
-        "imagem": "https://www.offsec.com/app/uploads/2026/12/weekly-centered-1.png"
-    },
-    {
-        "titulo": "PHP security fears emerge again — patch these five critical flaws or face serious consequences, experts warn",
-        "fonte": "TechRadar",
-        "autor": "Sead Fadilpašić",
-        "data": "2026-12-18",
-        "url": "https://www.techradar.com/pro/security/php-security-fears-emerge-again-patch-these-five-critical-flaws-or-face-serious-consequences-experts-warn",
-        "resumo": "Four weeks after PHP2Shell, new critical flaws have been found and fixed.",
-        "imagem": "https://cdn.mos.cms.futurecdn.net/37uyEphcLreEFNUVCQzurn-2560-80.jpg"
-    },
-    {
-        "titulo": "Critical Cisco Vulnerability Under Active Exploitation",
-        "fonte": "Infosecurity Magazine",
-        "autor": "Kevin Poireault",
-        "data": "2026-12-18",
-        "url": "https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/",
-        "resumo": "A maximum-severity bug in Cisco products has been exploited for days before patches were made available",
-        "imagem": "https://assets.infosecurity-magazine.com/webpage/og/23efb0bf-ddc2-4470-825b-b4ae271299e2.jpg"
-    },
-    {
-        "titulo": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
-        "fonte": "Help Net Security",
-        "autor": "Sinisa Markovic",
-        "data": "2026-12-18",
-        "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
-        "resumo": "A flaw (CVE-2026-151754) that lets unauthenticated attackers run commands on Barracuda Email Security Gateway (ESG) appliances through the devices’ own log files has been exploited in the wild, Barracuda confirmed in a security advisory. The fix for the flaw,…",
-        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2023/05/30185818/barracuda-hands2.jpg"
-    },
-    {
-        "titulo": "CHAI Playbooks Tell Health Systems to Let AI Security Tools Act Alone Only on Low-Risk, Reversible Actions",
-        "fonte": "Healthsystemcio.com",
-        "autor": "Anthony Guerra",
-        "data": "2026-12-18",
-        "url": "https://healthsystemcio.com/2026/12/18/chai-ai-cybersecurity-playbooks/",
-        "resumo": "Security AI can block domains, quarantine email and revoke sessions in seconds, yet few health systems have written down what it may do without a person. New CHAI guidance draws that line, and starts somewhere unexpected. Source: CHAI Playbooks Tell Health Sy…",
-        "imagem": "https://healthsystemcio.com/wp-content/uploads/2026/04/advisory-200.png"
-    },
-    {
-        "titulo": "The fridge hack wake-up call: Why connected infrastructure needs constant protection",
-        "fonte": "TechRadar",
-        "autor": "Mike Sewart",
-        "data": "2026-12-18",
-        "url": "https://www.techradar.com/pro/the-fridge-hack-wake-up-call-why-connected-infrastructure-needs-constant-protection",
-        "resumo": "Cyberattacks are increasingly disrupting everyday life in a much more physical and obvious way.",
-        "imagem": "https://cdn.mos.cms.futurecdn.net/JpXukHGqkZ8gapEzDQNqRW-1920-80.jpg"
-    },
-    {
-        "titulo": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
-        "fonte": "Theregister.com",
-        "autor": "Connor Jones",
-        "data": "2026-12-18",
-        "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
-        "resumo": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
-        "imagem": "https://image.theregister.com/246570.webp?width=1200"
     }
 ]
