@@ -1,182 +1,182 @@
 [
     {
-        "titulo": "Cybersecurity Researchers Uncover Serious Flaw In Software Acquired By US Military",
-        "fonte": "Biztoc.com",
+        "titulo": "Anthropic puts limits on Claude Opus 5.6’s hacking skills",
+        "fonte": "Help Net Security",
+        "autor": "Anamarija Pogorelec",
+        "data": "2026-12-22",
+        "url": "https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/",
+        "resumo": "Anthropic introduced Claude Opus 5.6 and Sonnet 5.6, expanding their capabilities in software development, vulnerability discovery, and analysis. The company delayed the general release of Opus 5.6 to strengthen safeguards against misuse. Customers participat…",
+        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2026/09/30083101/claude-plugin-1500.webp"
+    },
+    {
+        "titulo": "‘An insane gamble’: Insiders at Microsoft, Anthropic, and Google warn AI is on the verge of exceeding humanity’s ability to control it",
+        "fonte": "Fortune",
+        "autor": "Jim Edwards",
+        "data": "2026-12-22",
+        "url": "https://fortune.com/2026/12/22/microsoft-anthropic-google-warn-ai-out-of-control/",
+        "resumo": "Everything you need to know before you reach the office this morning.",
+        "imagem": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2299101894.jpg"
+    },
+    {
+        "titulo": "Cybersecurity in 2026: How AI, scams and cyberattacks eroded digital trust",
+        "fonte": "Business Standard",
+        "autor": "Sweta Kumari",
+        "data": "2026-12-22",
+        "url": "https://www.business-standard.com/technology/tech-news/cybersecurity-in-2026-how-ai-scams-and-cyberattacks-eroded-digital-trust-126122200829_1.html",
+        "resumo": "Digital Trust: From fake wedding invites and digital arrests to AI-powered impersonation and corporate data breaches, cyber threats in 2026 exposed vulnerabilities in India&#x27;s digital ecosystem",
+        "imagem": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-08/13/full/1786612533-7291.png"
+    },
+    {
+        "titulo": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code",
+        "fonte": "Help Net Security",
+        "autor": "Anamarija Pogorelec",
+        "data": "2026-12-22",
+        "url": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/",
+        "resumo": "OpenAI introduced GPT-6.2 Cyber, an AI model designed to discover software vulnerabilities, develop patches, and test whether attackers can bypass them, even without access to the original source code. The model is available to select Daybreak Red customers. …",
+        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2026/08/11065310/openai-wall-1500.webp"
+    },
+    {
+        "titulo": "Hardcoded Azure Functions API Key in Built Brands (puffrelay.built.com) - 709 Employee Records, 5, 567 Vendor Records",
+        "fonte": "Seclists.org",
+        "autor": "Date",
+        "data": "2026-12-22",
+        "url": "https://seclists.org/fulldisclosure/2026/Dec/78",
+        "resumo": "Posted by Olivia via Fulldisclosure on Dec 21Hardcoded Azure Functions API Key in Built Brands (puffrelay.built.com) 709 Employee Records, 5,567 Vendor Records Vendor: Built Brands (built.com) Product: Puff Relay purchase order system (puffrelay.built.com) V…",
+        "imagem": "https://seclists.org/images/fulldisclosure-img.png"
+    },
+    {
+        "titulo": "Why Hackers Are Targeting Water Systems and What Arizona State University Is Doing About It",
+        "fonte": "Insurance Journal",
+        "autor": "",
+        "data": "2026-12-22",
+        "url": "https://www.insurancejournal.com/news/west/2026/12/22/895936.htm",
+        "resumo": "Newswise — Cyberattacks targeting water systems across the United States have exposed vulnerabilities in the technology controlling critical infrastructure. While drinking water has remained safe, recent incidents have disrupted operations, caused water press…",
+        "imagem": "https://www.insurancejournal.com/app/uploads/2026/12/Businessman-and-cyber-AI-AI.png"
+    },
+    {
+        "titulo": "Cybersecurity jobs available right now: December 22, 2026",
+        "fonte": "Help Net Security",
+        "autor": "Anamarija Pogorelec",
+        "data": "2026-12-22",
+        "url": "https://www.helpnetsecurity.com/2026/12/22/cybersecurity-jobs-available-right-now-december-22-2026/",
+        "resumo": "AI Red Teamer, Cybersecurity Handshake | USA | Remote – View job details As an AI Red Teamer, Cybersecurity, you will design adversarial prompts and evaluate AI model responses across the cyber kill chain, assessing technical accuracy, real-world exploitabili…",
+        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2024/03/11140410/cybersecurity_jobs-4-1500.webp"
+    },
+    {
+        "titulo": "What Is ZTNA? Core Principles Behind Never Trust, Always Verify",
+        "fonte": "Graphicdesignjunction.com",
+        "autor": "Muhammad Faisal",
+        "data": "2026-12-22",
+        "url": "https://graphicdesignjunction.com/2026/12/what-is-ztna-core-principles-behind-never-trust-always-verify/",
+        "resumo": "Edge devices and VPNs made up 22% of exploitation targets in Verizon&#x27;s 2025 breach report, up from 3% a year earlier. One exposed gateway can open an entire corporate network to an attacker. The post What Is ZTNA? Core Principles Behind Never Trust, Always V…",
+        "imagem": "https://i0.wp.com/graphicdesignjunction.com/wp-content/uploads/2026/12/ztna-zero-trust-network-security.jpg"
+    },
+    {
+        "titulo": "Anthony Albanese delivers panic buying ‘message to Australia’ amid cyberattacks",
+        "fonte": "7NEWS.com.au",
+        "autor": "Hayley Taylor",
+        "data": "2026-12-22",
+        "url": "https://7news.com.au/news/cyber-security/anthony-albanese-delivers-panic-buying-message-to-australia-amid-cyberattacks--c-23330161",
+        "resumo": "Anthony Albanese delivers panic buying ‘message to Australia’ amid cyberattacks 7news.com.au",
+        "imagem": "https://images.7news.com.au/publication/C-23330161/2cbb6d5be3f44c83aed79acceb32ac4ac6aafda2-16x9-x0y0w1280h720.jpg?imwidth=1200"
+    },
+    {
+        "titulo": "Agent harness developer Earendil raises $25M in seed funding",
+        "fonte": "SiliconANGLE News",
+        "autor": "Maria Deutscher",
+        "data": "2026-12-22",
+        "url": "https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/",
+        "resumo": "Earendil Inc., a provider of open-source tools for building artificial intelligence agents, today announced that it has raised $25 million in seed funding. USV, Accel and Balderton led the round. They were joined by more than a half-dozen angel investors incl…",
+        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Earendil.png"
+    },
+    {
+        "titulo": "Coinbase Says Some Customer Data Exposed in Breach at Vendor AU10TIX",
+        "fonte": "pymnts.com",
+        "autor": "PYMNTS",
+        "data": "2026-12-21",
+        "url": "https://www.pymnts.com/cybersecurity/2026/coinbase-says-some-customer-data-exposed-in-breach-at-vendor-au10tix/",
+        "resumo": "Coinbase notified a “small group” of its customers who may have been impacted by a security incident at one of its third-party identity verification providers, AU10TIX, the company said in a Friday (Dec. 18) post on X. The incident was limited to AU10TIX’s sy…",
+        "imagem": "https://www.pymnts.com/wp-content/uploads/2026/12/Coinbase.jpeg"
+    },
+    {
+        "titulo": "US Postal Service tackles cyber incident in wake of hacking group claims",
+        "fonte": "CNA",
         "autor": "",
         "data": "2026-12-21",
-        "url": "https://biztoc.com/x/74dd0eea9f2949e8",
-        "resumo": "A cybersecurity firm has discovered a serious vulnerability in Chinese-developed software that entered the US military&#x27;s IT supply chain, raising concerns about potential espionage and national security risks. According to CNN, the software contained code ori…",
-        "imagem": "https://cdn.biztoc.com/74dd0eea9f2949e8_s.webp"
+        "url": "https://www.channelnewsasia.com/business/us-postal-service-tackles-cyber-incident-in-wake-hacking-group-claims-6730846",
+        "resumo": "Dec 21 : The US Postal Service said it has taken steps to counter a cybersecurity incident, the latest in a wave of hacks into government agencies, following claims from a cyber extortion group that multiple USPS databases had been stolen.A group going by the…",
+        "imagem": "https://dam.mediacorp.sg/image/upload/s--jDbFydwo--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-21T234238Z_2_LYNXMPEMBK1V5_RTROPTP_3_USA-CYBER-POST-OFFICE.JPG?itok=T1MCh8N4"
     },
     {
-        "titulo": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
-        "fonte": "Kdnuggets.com",
-        "autor": "Abid Ali Awan",
+        "titulo": "US Postal Service tackles cyber incident in wake of hacking group claims",
+        "fonte": "CNA",
+        "autor": "",
         "data": "2026-12-21",
-        "url": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
-        "resumo": "Recent advances in AI and quantum computing are challenging modern encryption, from online banking to Bitcoin. Here&#x27;s why the threat is real and why we need cryptographically agile systems that can evolve as new threats emerge.",
-        "imagem": "https://www.kdnuggets.com/wp-content/uploads/awan_ai_quantum_computing_threatening_modern_encryption_ready_4.png"
+        "url": "https://www.channelnewsasia.com/business/us-postal-service-cyber-incident-hacking-group-claims-6730846",
+        "resumo": "The US Postal Service said it has taken steps to counter a cybersecurity incident, the latest in a wave of hacks into government agencies, following claims from a cyber extortion group that multiple USPS databases had been stolen.A group going by the name of …",
+        "imagem": "https://dam.mediacorp.sg/image/upload/s--jDbFydwo--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-21T234238Z_2_LYNXMPEMBK1V5_RTROPTP_3_USA-CYBER-POST-OFFICE.JPG?itok=T1MCh8N4"
     },
     {
-        "titulo": "US military acquired Chinese-made software with serious security flaw, researchers say | CNN Politics",
-        "fonte": "CNN",
-        "autor": "Sean Lyngaas",
-        "data": "2026-12-21",
-        "url": "https://www.cnn.com/2026/12/21/politics/us-military-chinese-made-software-security-flaw",
-        "resumo": "A vulnerability in Chinese-made software has been discovered buried in the IT supply chain of a US military service branch, according to a cybersecurity contractor who reviewed the software and spoke exclusively to CNN.",
-        "imagem": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2279637719.jpg?c=original"
-    },
-    {
-        "titulo": "Royal College of Surgeons scrubs IT systems after cyberattack",
-        "fonte": "Theregister.com",
-        "autor": "Carly Page",
-        "data": "2026-12-21",
-        "url": "https://www.theregister.com/cyber-crime/2026/12/21/royal-college-of-surgeons-scrubs-it-systems-after-cyberattack/5317923",
-        "resumo": "Trainee doctors face weeks without access to training records as assessments are postponed",
-        "imagem": "https://image.theregister.com/5317936.webp?width=1200"
-    },
-    {
-        "titulo": "Sysbox vulnerabilities gave CodeAnt AI researchers root access to Daytona’s AI agent cloud",
+        "titulo": "OpenAI launches GPT-6.2 Cyber to find exploits and patch the bugs behind them",
         "fonte": "SiliconANGLE News",
         "autor": "Duncan Riley",
         "data": "2026-12-21",
-        "url": "https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/",
-        "resumo": "A new report out today from artificial intelligence code security startup CodeAnt AI Inc. details how its researchers gained root access to production servers at AI agent cloud provider Daytona Platforms Inc. by chaining together two vulnerabilities in the op…",
-        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/SyncJackhack.png"
+        "url": "https://siliconangle.com/2026/12/21/openai-launches-gpt-6-2-cyber-to-find-exploits-and-patch-the-bugs-behind-them/",
+        "resumo": "OpenAI Group PBC today released GPT-6.2 Cyber, a new cybersecurity model that the company claims is its strongest yet for finding exploits, patching the bugs behind them and testing whether its own patches hold up. Much of the new model’s focus is on software…",
+        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/gpt62cyber.png"
     },
     {
-        "titulo": "Futures Extend AI Rebound As Google&#x27;s Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100",
-        "fonte": "Zerohedge.com",
-        "autor": "Tyler Durden",
+        "titulo": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+        "fonte": "Krebs on Security",
+        "autor": "BrianKrebs",
         "data": "2026-12-21",
-        "url": "https://www.zerohedge.com/markets/futures-extend-ai-rebound-googles-gemini-helium-wows-anthropic-stumbles-nasdaq-100",
-        "resumo": "Futures Extend AI Rebound As Google&#x27;s Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100 US futures are higher as last week&#x27;s violent AI rebound rolls into the holiday-shortened week, led by Alphabet after rave early reviews of Google&#x27;s new Gemini Heliu…",
-        "imagem": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/trader%20looking%2023_0.jpg"
+        "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+        "resumo": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-…",
+        "imagem": ""
     },
     {
-        "titulo": "2026: A year in review for the Eclipse Foundation Security Team",
-        "fonte": "Eclipse.org",
-        "autor": "Natalia Loungou",
-        "data": "2026-12-21",
-        "url": "https://newsroom.eclipse.org/eclipse-newsletter/2026/december/2026-year-review-eclipse-foundation-security-team",
-        "resumo": "2026: A year in review for the Eclipse Foundation Security Team Natalia Loungou Mon, 2026-12-21 07:59 In its 2026 review, the Eclipse Foundation Security Team shares how AI-assisted vulnerability discovery changed the volume and pace of their work, along…",
-        "imagem": "https://www.eclipse.org/eclipse.org-common/themes/solstice/public/images/logo/eclipse-foundation-400x400.png"
-    },
-    {
-        "titulo": "Games industry legal trends to watch in 2027: from unauthorised AI ports to pressure on virtual currencies | Year in Review",
-        "fonte": "GamesIndustry.biz",
-        "autor": "Dr Andreas Lober",
-        "data": "2026-12-21",
-        "url": "https://www.gamesindustry.biz/games-industry-legal-trends-to-watch-in-2027-from-unauthorised-ai-ports-to-pressure-on-virtual-currencies-year-in-review",
-        "resumo": "At the start of 2026, we made some predictions about the legal trends we would see in the games industry over the next year. Now, 12 months later, it&#x27;s time to look back at the accuracy of those predictions to see where we were right (+) and where we were wro…",
-        "imagem": "https://assetsio.gnwcdn.com/Phoenix_Wright_in_Phoenix_Wright_Ace_Attorney.png?width=1200&height=1200&fit=crop&quality=100&format=png&enable=upscale&auto=webp"
-    },
-    {
-        "titulo": "How to Take Charge of Your Open Source Security Risks",
-        "fonte": "Infosecurity Magazine",
-        "autor": "Infosecurity Magazine News Team",
-        "data": "2026-12-21",
-        "url": "https://www.infosecurity-magazine.com/blogs/charge-open-source-security/",
-        "resumo": "Amid AI-driven vulnerability exploitation, organizations need to take more responsibility for open source security, an approach that can be hindered by deploying proprietary models",
-        "imagem": "https://assets.infosecurity-magazine.com/webpage/og/714c273e-9abb-4a94-9e9b-4248bb10b71c.jpg"
-    },
-    {
-        "titulo": "Switzerland Warns AI Agents Are Hunting &quot;Virtually Every Vulnerability&quot; As Infrastructure Attack Reports Explode",
-        "fonte": "Zerohedge.com",
-        "autor": "Tyler Durden",
-        "data": "2026-12-21",
-        "url": "https://www.zerohedge.com/technology/switzerland-warns-ai-agents-are-hunting-virtually-every-vulnerability-infrastructure",
-        "resumo": "Switzerland Warns AI Agents Are Hunting &quot;Virtually Every Vulnerability&quot; As Infrastructure Attack Reports Explode Authored by Owen Evans via The Epoch Times, Switzerland&#x27;s National Cyber Security Centre (NCSC) has warned that artificial intelligence agents …",
-        "imagem": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/id6047643-bundeshaus-swiss-e1635.jpg"
-    },
-    {
-        "titulo": "IoT and OT Systems: Europe’s Critical Infrastructure Faces Growing Cyber Threats",
-        "fonte": "Securityaffairs.com",
-        "autor": "Pierluigi Paganini",
-        "data": "2026-12-21",
-        "url": "https://securityaffairs.com/206106/ics-scada/iot-and-ot-systems-europes-critical-infrastructure-faces-growing-cyber-threats.html",
-        "resumo": "A new study by the University of Pegaso’s Cybersecurity Observatory examines exposed industrial devices, known vulnerabilities, threat actors and the growing role of AI in attacks against cyber-physical systems. The University of Pegaso’s Cybersecurity Observ…",
-        "imagem": "https://securityaffairs.com/wp-content/uploads/2015/02/BadUSB-Industrial-Process-Control.jpg"
-    },
-    {
-        "titulo": "It&#x27;s not the end of the world as we know it, and we don&#x27;t feel fine",
-        "fonte": "Theregister.com",
-        "autor": "Brandon Vigliarolo",
-        "data": "2026-12-21",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/21/its-not-the-end-of-the-world-as-we-know-it-and-we-dont-feel-fine/5317810",
-        "resumo": "The Kettle crew looks back at all the apocalypses that didn&#x27;t happen in 2026",
-        "imagem": "https://image.theregister.com/234715.webp?width=1200"
-    },
-    {
-        "titulo": "What dealmakers are already predicting for 2027",
+        "titulo": "Microsoft CEO Satya Nadella warns AI-powered cyberattacks risk imposing a ‘permanent tax on the world’ as defense costs mount",
         "fonte": "Fortune",
-        "autor": "Allie Garfinkle",
+        "autor": "Marco Quiroz-Gutierrez",
         "data": "2026-12-21",
-        "url": "https://fortune.com/2026/12/21/what-dealmakers-are-already-predicting-for-2027/",
-        "resumo": "Our Crystal Ball predictions are pouring in. Here&#x27;s a sneak peek before the full series runs in January.",
-        "imagem": "https://fortune.com/img-assets/wp-content/uploads/2023/11/GettyImages-1188971344-e1797624641818.jpg"
+        "url": "https://fortune.com/2026/12/21/microsoft-ceo-satya-nadella-ai-cybersecurity-risks-hackers-anthropic-openai-tech/",
+        "resumo": "Nadella said AI companies should give cybersecurity experts first access to their most advanced models.",
+        "imagem": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2298479544-e1797891947365.jpg"
     },
     {
-        "titulo": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
-        "fonte": "Securelist.com",
-        "autor": "Andrey Tamoykin, Kaspersky Security Services",
+        "titulo": "Tenable Demonstrates the Power of Anthropic’s Claude Opus 5.6 to Prioritize Critical Cyber Attack Paths",
+        "fonte": "Tenable.com",
+        "autor": "Dulcie McLerie",
         "data": "2026-12-21",
-        "url": "https://securelist.com/structured-approach-to-siem-operations/122372/",
-        "resumo": "Kaspersky&#x27;s hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you&#x27;ll find an operations checklist.",
-        "imagem": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/18135556/siem_2_securelist-featured_1200x600_x2.jpg"
+        "url": "https://www.tenable.com/press-releases/tenable-demonstrates-the-power-of-anthropics-claude-opus-5-6",
+        "resumo": "Tenable® Holdings, Inc. (NASDAQ: TENB), the exposure management company, today announced findings from its evaluation of Anthropic’s newly released Claude Opus 5.6, demonstrating how advances in frontier AI can help defenders prioritize and ultimately disrupt…",
+        "imagem": "https://www.tenable.com/sites/default/files/images/press-releases/Press_release_tile_960x540.png"
     },
     {
-        "titulo": "ICO Warns of Record Year for Cyber-Related Data Breaches",
-        "fonte": "Infosecurity Magazine",
-        "autor": "Phil Muncaster",
+        "titulo": "Cybersecurity in 2027: Five emerging threats that could redefine digital security",
+        "fonte": "Digital Journal",
+        "autor": "Dr Tim Sandle",
         "data": "2026-12-21",
-        "url": "https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/",
-        "resumo": "UK’s data protection regulator the ICO records 3270 cyber incidents resulting in a personal data breaches",
-        "imagem": "https://assets.infosecurity-magazine.com/webpage/og/efdd58fa-f62f-416b-a852-aa566a89cac2.jpg"
+        "url": "https://www.digitaljournal.com/article/cybersecurity-in-2027-five-emerging-threats-that-could-redefine-digital-security/",
+        "resumo": "From AI-powered cyberattacks and autonomous software agents to deepfake fraud and quantum computing, businesses face a rapidly changing security landscape. Experts warn that organisations must rethink how they protect their systems, information and digital id…",
+        "imagem": "https://www.digitaljournal.com/wp-content/uploads/2023/09/croppedGettyImages12450647130424jpg-scaled.jpeg"
     },
     {
-        "titulo": "VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures",
-        "fonte": "Infosecurity Magazine",
-        "autor": "Kevin Poireault",
-        "data": "2026-12-21",
-        "url": "https://www.infosecurity-magazine.com/news/vulncheck-rise-kev-cve-2026-cisa/",
-        "resumo": "VulnCheck reports a near-doubling of exploited vulnerabilities in 2026, outpacing figures from the US federal cybersecurity agency",
-        "imagem": "https://assets.infosecurity-magazine.com/webpage/og/9c749465-e272-4d07-9b6d-ff00d56490c2.jpg"
-    },
-    {
-        "titulo": "Microsoft CEO Satya Nadella takes aim at AI labs&#x27; pricing for cyber defense",
-        "fonte": "Abcnews.com",
-        "autor": "KAITLYN HUAMANI",
-        "data": "2026-12-21",
-        "url": "https://abcnews.com/Technology/wireStory/microsoft-ceo-satya-nadella-takes-aim-ai-labs-139080074",
-        "resumo": "Microsoft&#x27;s CEO is raising concern about AI&#x27;s role in cybersecurity",
-        "imagem": "https://i.abcnewsfe.com/a/113154cb-05f1-4716-a632-b620d3324a92/wirestory_44c3bf347f455001c8d15725333e6984_16x9.jpg?w=1600"
-    },
-    {
-        "titulo": "Microsoft CEO Satya Nadella takes aim at AI labs&#x27; pricing for cyber defence",
-        "fonte": "BusinessLine",
-        "autor": "AP- PTI",
-        "data": "2026-12-21",
-        "url": "https://www.thehindubusinessline.com/info-tech/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defence/article71839934.ece",
-        "resumo": "The Microsoft chief warned that businesses should not have to pay more for cybersecurity every time frontier AI models become more powerful.",
-        "imagem": "https://bl-i.thgim.com/public/incoming/309ele/article71839990.ece/alternates/LANDSCAPE_1200/2026-11-13T093019Z_631832419_RC2SG7ADKTCZ_RTRMADP_3_MICROSOFT-OUTAGES.JPG"
-    },
-    {
-        "titulo": "Microsoft CEO Satya Nadella takes aim at AI labs&#x27; pricing for cyber defence",
-        "fonte": "Business Standard",
-        "autor": "AP",
-        "data": "2026-12-21",
-        "url": "https://www.business-standard.com/technology/artificial-intelligence/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defence-126122100045_1.html",
-        "resumo": "Heightened concern about cybersecurity and how artificial intelligence is being used to exploit technological vulnerabilities has Microsoft CEO Satya Nadella questioning the cybersecurity research priorities of leading AI labs and how they price cyber defence…",
-        "imagem": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-10/11/full/1791687975-226.jpg"
-    },
-    {
-        "titulo": "rockcode added to PyPI",
-        "fonte": "Pypi.org",
+        "titulo": "Opus 5.6 and Sonnet 5.6",
+        "fonte": "Anthropic.com",
         "autor": "",
         "data": "2026-12-21",
-        "url": "https://pypi.org/project/rockcode/",
-        "resumo": "RockCode by Tremair: local-first AI software engineering and cybersecurity agent",
-        "imagem": ""
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "resumo": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
+        "imagem": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
+    },
+    {
+        "titulo": "Locked Out on a Monday Morning: A Founder’s Road Back From Ransomware",
+        "fonte": "Addicted2success.com",
+        "autor": "Addicted2Success Publishing",
+        "data": "2026-12-21",
+        "url": "https://addicted2success.com/tech/founders-road-back-from-ransomware/",
+        "resumo": "A ransomware attack can lock out your business overnight. Learn how founders prevent breaches, execute incident response, rebuild trust, and recover stronger. The post Locked Out on a Monday Morning: A Founder’s Road Back From Ransomware appeared first on Add…",
+        "imagem": "https://addicted2success.com/wp-content/uploads/2026/12/founders-road-back-from-ransomware-1000x600.jpg"
     }
 ]
