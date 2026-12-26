@@ -1,5 +1,86 @@
 [
     {
+        "titulo": "68 Facts That Blew Our Minds in 2026",
+        "fonte": "The Atlantic",
+        "autor": "The Atlantic Science Desk",
+        "data": "2026-12-25",
+        "url": "https://www.theatlantic.com/science/2026/12/68-science-health-tech-facts/689904/?utm_source=feed",
+        "resumo": "Corned porpoise, anyone?",
+        "imagem": ""
+    },
+    {
+        "titulo": "Vijay Kedia gives AI warning to cybersecurity stock investors after 72% rally in a month",
+        "fonte": "Economictimes.com",
+        "autor": "Veer Sharma",
+        "data": "2026-12-25",
+        "url": "https://m.economictimes.com/markets/stocks/news/vijay-kedia-gives-ai-warning-to-cybersecurity-stock-investors-after-72-rally-in-a-month/articleshow/137036787.cms",
+        "resumo": "Cybersecurity stocks are attracting investor interest amid rising AI-powered cyberattacks, but veteran investor Vijay Kedia has flagged a key risk: AI disruption. While the sector&#x27;s growth prospects remain strong, he cautions that cybersecurity companies must…",
+        "imagem": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-57276,resizemode-75,msid-137036787/markets/stocks/news/vijay-kedia-gives-ai-warning-to-cybersecurity-stock-investors-after-72-rally-in-a-month.jpg"
+    },
+    {
+        "titulo": "Australia&#x27;s biggest banks have cancelled Christmas holidays for some of their employees as they continue to fear big ...",
+        "fonte": "The Times of India",
+        "autor": "TOI Tech Desk",
+        "data": "2026-12-25",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/australias-biggest-banks-have-cancelled-christmas-holidays-for-some-of-their-employees-as-they-continue-to-fear-big-/articleshow/137036520.cms",
+        "resumo": "Australian banks recalled cybersecurity staff from leave and increased holiday coverage as cyberattacks rose nationwide. CBA chief Matt Comyn said its cybersecurity team is addressing vulnerabilities and repairing software weaknesses. NAB increased holiday st…",
+        "imagem": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137036568/137036568.jpg"
+    },
+    {
+        "titulo": "ARTEX agents posed as an Air Force colonel in attacks on US government organizations",
+        "fonte": "SiliconANGLE News",
+        "autor": "Duncan Riley",
+        "data": "2026-12-24",
+        "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/",
+        "resumo": "A new report released Wednesday by extended threat intelligence company SOCRadar Cyber Intelligence Inc. has found that since mid-November, autonomous artificial intelligence agents running the open-source ARTEX framework have attacked or probed 51 U.S. gover…",
+        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/artexairforcecolonel.png"
+    },
+    {
+        "titulo": "Anthropic mandates 30-day data retention on Claude Opus 5.6, even for ZDR customers",
+        "fonte": "Notebookcheck.net",
+        "autor": "Yuval Goel",
+        "data": "2026-12-24",
+        "url": "https://www.notebookcheck.net/Anthropic-mandates-30-day-data-retention-on-Claude-Opus-5-6-even-for-ZDR-customers.1486906.0.html",
+        "resumo": "Businesses cannot drop Opus 5.6 into existing zero data retention workflows without enabling 30-day storage or getting an exemption. Turning retention on in a Claude Console workspace also logs every model inside it, and flagged violations can stay stored for…",
+        "imagem": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Anthropics-Opus-5.6-breaking-changes-documentation-warns-that-API-calls-return-400-errors-and-Google-Cloud-requests-return-403-errors-unless-data-retention-is-enabled-or-ZDR-eligibility-is-confirmed.png"
+    },
+    {
+        "titulo": "Quantum computing is not the only threat: Research exposes security weaknesses in enterprise logins",
+        "fonte": "Digital Journal",
+        "autor": "Dr Tim Sandle",
+        "data": "2026-12-24",
+        "url": "https://www.digitaljournal.com/article/quantum-computing-is-not-the-only-threat-research-exposes-security-weaknesses-in-enterprise-logins/",
+        "resumo": "New research examining 35 million authentication events suggests that weaknesses in the cryptography protecting enterprise applications are already creating security concerns, long before quantum computers become powerful enough to break conventional encrypti…",
+        "imagem": "https://www.digitaljournal.com/wp-content/uploads/2026/12/20190726_131635-EDIT.jpg"
+    },
+    {
+        "titulo": "AI could transform Canadian startups in 2027, but six financial warning signs threaten their survival",
+        "fonte": "Digital Journal",
+        "autor": "Dr Tim Sandle",
+        "data": "2026-12-24",
+        "url": "https://www.digitaljournal.com/article/ai-could-transform-canadian-startups-in-2027-but-six-financial-warning-signs-threaten-their-survival/",
+        "resumo": "As artificial intelligence opens new opportunities for Canadian entrepreneurs, experts warn that excessive investment, rapid expansion and poor financial management could turn technological ambition into a business liability. The post AI could transform Canad…",
+        "imagem": "https://www.digitaljournal.com/wp-content/uploads/2026/06/35349201cf0f28258e202844353f43e86a2d2016.jpg"
+    },
+    {
+        "titulo": "Singapore healthcare data breach impacts 1.1 million people",
+        "fonte": "BleepingComputer",
+        "autor": "Lawrence Abrams",
+        "data": "2026-12-24",
+        "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "resumo": "Singapore&#x27;s NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country&#x27;s health minister indicating that threat actors may have used AI tools in the attack. [...]",
+        "imagem": "https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg"
+    },
+    {
+        "titulo": "Palo Alto Stock: Dan Ives Sees AI Security Boom",
+        "fonte": "Biztoc.com",
+        "autor": "",
+        "data": "2026-12-24",
+        "url": "https://biztoc.com/x/f436f4467819fa00",
+        "resumo": "Dan Ives sees Palo Alto Networks benefiting as AI accelerates vulnerability discoveries and drives demand for cybersecurity platforms.",
+        "imagem": "https://cdn.biztoc.com/f436f4467819fa00_s.webp"
+    },
+    {
         "titulo": "Microsoft CEO Satya Nadella Warns AI Tilts Cybersecurity Battle in Criminals&#x27; Favor",
         "fonte": "Breitbart News",
         "autor": "Lucas Nolan",
@@ -88,95 +169,5 @@
         "url": "https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html",
         "resumo": "Trellix confirms attacks exploiting three critical HX vulnerabilities, allowing remote access to exposed appliances. Immediate patching advised. Trellix has disclosed three critical vulnerabilities in its HX endpoint security appliances. Attackers exploited t…",
         "imagem": "https://securityaffairs.com/wp-content/uploads/2026/05/image-5.png"
-    },
-    {
-        "titulo": "Nacha Issues Quantum Payments Guidance for Financial Institutions",
-        "fonte": "Finovate.com",
-        "autor": "David Penn",
-        "data": "2026-12-23",
-        "url": "https://finovate.com/nacha-issues-quantum-payments-guidance-for-financial-institutions/",
-        "resumo": "In response to a call from the National Security Agency (NSA) for owners, operators, and vendors of National Security Systems to put more effort into transitioning to post-quantum cryptography, Nacha’s Payments Innovation Alliance has produced guidance for pa…",
-        "imagem": "https://finovate.com/wp-content/uploads/2026/12/image_bd76b717.jpg"
-    },
-    {
-        "titulo": "Tata to build cybersecurity platform as AI threats increase",
-        "fonte": "Livemint",
-        "autor": "Bloomberg",
-        "data": "2026-12-23",
-        "url": "https://www.livemint.com/companies/news/tata-cybersecurity-platform-ai-jlr-cyberattack-11798042759570.html",
-        "resumo": "The plan for a Tata cybersecurity platform comes a little over a year after a cyberattack crippled production at Tata Motors PV&#x27;s British unit Jaguar Land Rover.",
-        "imagem": "https://www.livemint.com/lm-img/img/2026/12/23/1600x900/logo/Chandra_1798043488840_06Wb_1798043489015_izM2_2775c59c-b8ab-4dfc-9ee5-c973f8b8c8a0_tHY1.jpg"
-    },
-    {
-        "titulo": "Guitar Center Black Friday data breach sees more than 4.3 million customers have info stolen",
-        "fonte": "TechRadar",
-        "autor": "Sead Fadilpašić",
-        "data": "2026-12-23",
-        "url": "https://www.techradar.com/pro/security/guitar-center-black-friday-data-breach-sees-more-than-4-3-million-customers-have-info-stolen",
-        "resumo": "The crooks also stole payment card information, as well as the decryption key.",
-        "imagem": "https://cdn.mos.cms.futurecdn.net/WmtFhTVVhViSSBcQVGopM7-2560-80.jpg"
-    },
-    {
-        "titulo": "Customer data stolen in hack of popular Cash Machine radio game",
-        "fonte": "The Irish Times",
-        "autor": "James Cox",
-        "data": "2026-12-23",
-        "url": "https://www.irishtimes.com/ireland/2026/12/23/customer-data-stolen-in-hack-of-popular-cash-machine-radio-game/",
-        "resumo": "Breach follows recent cyberattacks on prominent Irish businesses including Ryanair and Brown Thomas",
-        "imagem": "https://www.irishtimes.com/resizer/v2/YKKPHON2KFAEPE52FFRLPK5UBU.JPG?auth=5d3048f8b481ebe3ff8f4f3b9fc6776c9b8a8aab94f7652bb7a592b070a6d9ff&smart=true&width=1600&height=900"
-    },
-    {
-        "titulo": "U.S. CISA issues Christmas Day remediation mandate for federal agencies to secure Apple devices",
-        "fonte": "Macdailynews.com",
-        "autor": "MacDailyNews Webmaster",
-        "data": "2026-12-23",
-        "url": "https://macdailynews.com/2026/12/23/u-s-cisa-issues-christmas-day-remediation-mandate-for-federal-agencies-to-secure-apple-devices/",
-        "resumo": "On December 22, 2026, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) officially added a high-severity Apple vulnerability… The post U.S. CISA issues Christmas Day remediation mandate for federal agencies to secure Apple devices appeared firs…",
-        "imagem": "https://macdailynews.com/wp-content/uploads/2025/01/250109_logo_lock.png"
-    },
-    {
-        "titulo": "&quot;No Indication Of A Widespread Attack&quot;: Postal Service Plays Down Extortion Gang&#x27;s Database Heist Claim",
-        "fonte": "Zerohedge.com",
-        "autor": "Tyler Durden",
-        "data": "2026-12-23",
-        "url": "https://www.zerohedge.com/technology/no-indication-widespread-attack-postal-service-plays-down-extortion-gangs-database-heist",
-        "resumo": "&quot;No Indication Of A Widespread Attack&quot;: Postal Service Plays Down Extortion Gang&#x27;s Database Heist Claim Authored by Kimberly Hayek via The Epoch Times, The U.S. Postal Service said on Dec. 21 that it had acted to counter a cybersecurity incident after an e…",
-        "imagem": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/id6090839-USPS-GettyImages-22959.jpg"
-    },
-    {
-        "titulo": "Spate of cyber incidents puts spotlight on PSU banks&#x27; digital readiness",
-        "fonte": "Business Standard",
-        "autor": "Aathira Varier",
-        "data": "2026-12-23",
-        "url": "https://www.business-standard.com/industry/banking/spate-of-cyber-incidents-puts-spotlight-on-psu-banks-digital-readiness-126122301160_1.html",
-        "resumo": "Legacy technology infrastructure, rigid recruitment practices, talent shortages and lengthy procurement processes compound cybersecurity challenges for public sector banks",
-        "imagem": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/23/full/1798018556-9186.jpg"
-    },
-    {
-        "titulo": "USPS confirms cyberattack after criminals steal data — but don&#x27;t worry, it&#x27;ll keep working during Christmas",
-        "fonte": "TechRadar",
-        "autor": "Sead Fadilpašić",
-        "data": "2026-12-23",
-        "url": "https://www.techradar.com/pro/security/usps-confirms-cyberattack-after-criminals-steal-data-but-dont-worry-itll-keep-working-during-christmas",
-        "resumo": "The incident has been addressed, but the crooks are claiming to have stolen sensitive data.",
-        "imagem": "https://cdn.mos.cms.futurecdn.net/dxy25Y7UgspkQ6wT86AQJL-2560-80.jpg"
-    },
-    {
-        "titulo": "Tata Group to set up assurance platform to counter cyber threats",
-        "fonte": "BusinessLine",
-        "autor": "BL Mumbai Bureau",
-        "data": "2026-12-23",
-        "url": "https://www.thehindubusinessline.com/companies/tata-group-to-set-up-assurance-platform-to-counter-cyber-threats/article71848981.ece",
-        "resumo": "“We must shift from periodic responses to continuous vigilance, strengthening detection, containment and recovery,” Chandrasekaran said in his year-end message",
-        "imagem": "https://bl-i.thgim.com/public/incoming/lyagt0/article71849061.ece/alternates/LANDSCAPE_1200/PTI11_30_2026_000310A.jpg"
-    },
-    {
-        "titulo": "Instability is new normal, N Chandrasekaran says in letter to Tata employees for NY 2027; flags AI-driven cyber threat",
-        "fonte": "Livemint",
-        "autor": "Sayantani Biswas",
-        "data": "2026-12-23",
-        "url": "https://www.livemint.com/companies/news/instability-is-new-normal-n-chandrasekaran-says-in-letter-to-tata-employees-for-ny-2027-flags-ai-driven-cyber-threat-11798023164852.html",
-        "resumo": "Tata chairman N Chandrasekaran warns of rising AI-driven cyber threats and says global instability is the new normal in his New Year 2027 letter.",
-        "imagem": "https://www.livemint.com/lm-img/img/2026/12/23/1600x900/logo/Chandrasekaran_1798023989295_xPCQ_1798023989492_3U96_2ef1e29c-80ea-465c-a8e1-3b000eea6ad0_DHJD.jpg"
     }
 ]
