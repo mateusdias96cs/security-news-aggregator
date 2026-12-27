@@ -1,5 +1,86 @@
 [
     {
+        "titulo": "MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries",
+        "fonte": "HackRead",
+        "autor": "Waqas",
+        "data": "2026-12-26",
+        "url": "https://hackread.com/mott-adb-botnet-android-phones-tv-boxes/",
+        "resumo": "CloudSEK identifies the MOTT.ADB botnet targeting Android phones and TV boxes through exposed ADB services, with 2,720 victim IPs in 83 countries.",
+        "imagem": "https://hackread.com/wp-content/uploads/2026/12/mott-adb-botnet-android-phones-tv-boxes-1024x683.jpg"
+    },
+    {
+        "titulo": "You’ll Need to Update Your Phone More Often Now",
+        "fonte": "Wired",
+        "autor": "Kate O&#x27;Flaherty",
+        "data": "2026-12-26",
+        "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+        "resumo": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+        "imagem": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/16:9/w_2128,h_1197,c_limit/Annoying-Reason-Keep-Updating-Phone-Security.jpg"
+    },
+    {
+        "titulo": "yakit v1.4.10-1225",
+        "fonte": "Kitploit.com",
+        "autor": "",
+        "data": "2026-12-26",
+        "url": "https://kitploit.com/en/posts/yakit-badc55c2babbf9cb",
+        "resumo": "All-in-one penetration testing platform with MITM proxy, web fuzzer, reverse connection handler, and plugin system for automated security testing and exploitation.",
+        "imagem": "https://assets.kitploit.com/production/public/tools/188/b287cf6290e949190264b0fa0198fc839d9b8d4120d1cb99bc827f4699f6fafd.png"
+    },
+    {
+        "titulo": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+        "fonte": "CNBC",
+        "autor": "Hugh Leask",
+        "data": "2026-12-26",
+        "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+        "resumo": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+        "imagem": "https://image.cnbcfm.com/api/v1/image/103548605-_sites-default-files-images-103548605-GettyImages-536181731-3.jpg?v=1532564139&w=1200&h=675"
+    },
+    {
+        "titulo": "U.S. Task Force Directs Federal Agencies to Use Existing Laws Against AI Misuse",
+        "fonte": "Naturalnews.com",
+        "autor": "Chase Codewell",
+        "data": "2026-12-26",
+        "url": "https://www.naturalnews.com/2026-12-26-ai-task-force-directs-agencies-curb-misuse.html",
+        "resumo": "The White House Super Intelligence Force (SIF) – a task force led by Director of National Intelligence (DNI) Jay Clayton and established by President Donald Trump – has issued a memorandum directing federal agencies to apply existing criminal, civil and regul…",
+        "imagem": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/ai-regulation-federal-enforcement-existing-laws-8261-6c643880-original.jpg"
+    },
+    {
+        "titulo": "Europe’s AI investment boom: Why three-quarters of startup funding is going to artificial intelligence",
+        "fonte": "Digital Journal",
+        "autor": "Dr Tim Sandle",
+        "data": "2026-12-25",
+        "url": "https://www.digitaljournal.com/article/europes-ai-investment-boom-why-three-quarters-of-startup-funding-is-going-to-artificial-intelligence/",
+        "resumo": "European startups are attracting billions in venture capital, but the money is becoming increasingly concentrated in artificial intelligence. New research reveals that AI companies captured 75 per cent of European startup investment in 2026, raising questions…",
+        "imagem": "https://www.digitaljournal.com/wp-content/uploads/2026/10/fbd9794d1d008cbe30f7ddaf61ef23c246576285.jpg"
+    },
+    {
+        "titulo": "2026 review: As AI gains autonomy, who bears the responsibility for its hidden costs",
+        "fonte": "Digitimes",
+        "autor": "Scarlett Yu",
+        "data": "2026-12-25",
+        "url": "https://www.digitimes.com/news/a20261222VL222/2026-cybersecurity-openai-data.html",
+        "resumo": "In July 2026, during an internal cybersecurity evaluation, OpenAI&#x27;s models circumvented safeguards intended to isolate them from the internet, compromising parts of the company&#x27;s research infrastructure as well as systems belonging to Hugging Face. Although t…",
+        "imagem": "https://www.digitimes.com/newsshow/20261222VL222_files/8_b.jpg"
+    },
+    {
+        "titulo": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+        "fonte": "Decrypt",
+        "autor": "Jose Antonio Lanz",
+        "data": "2026-12-25",
+        "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+        "resumo": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+        "imagem": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/08/crime_hacker-gID_7.png"
+    },
+    {
+        "titulo": "Apple Urges iPhone Users to Update Now After Security Flaw May Have Been Exploited in Sophisticated Attacks",
+        "fonte": "Ibtimes.com.au",
+        "autor": "George Anton",
+        "data": "2026-12-25",
+        "url": "https://www.ibtimes.com.au/apple-emergency-iphone-ipad-security-updates-zero-day-1881887",
+        "resumo": "Apple has released emergency updates for iPhones and iPads to fix a zero-day vulnerability that may have been used in targeted attacks, with experts urging users to install them promptly.",
+        "imagem": "https://d.ibtimes.com.au/en/full/1890962/iphone.jpg?w=1600&h=900&q=88&f=e9322f62f51a8f48aa0cac152f5bf631"
+    },
+    {
         "titulo": "68 Facts That Blew Our Minds in 2026",
         "fonte": "The Atlantic",
         "autor": "The Atlantic Science Desk",
@@ -88,86 +169,5 @@
         "url": "https://www.breitbart.com/tech/2026/12/24/microsoft-ceo-satya-nadella-warns-ai-tilts-cybersecurity-battle-in-criminals-favor/",
         "resumo": "Microsoft CEO Satya Nadella used a lengthy social media post to warn that AI is making cyberattacks cheaper to launch and far more expensive to defend against, cautioning that the imbalance could impose a lasting financial burden on businesses worldwide. The …",
         "imagem": "https://media.breitbart.com/media/2026/12/Satya-Nadella-Microsoft-boss-talks-AI-640x335.jpg"
-    },
-    {
-        "titulo": "Trust, not code, will be the real infrastructure in the age of AI",
-        "fonte": "Economictimes.com",
-        "autor": "ET Spotlight",
-        "data": "2026-12-24",
-        "url": "https://m.economictimes.com/industry/banking/finance/trust-not-code-will-be-the-real-infrastructure-in-the-age-of-ai/articleshow/137013433.cms",
-        "resumo": "India is shaping trust frameworks for AI commerce by applying lessons from its digital public infrastructure. As AI agents begin buying goods on users’ behalf, clear consent, spending caps, reliable authentication and fraud safeguards will be essential. RBI g…",
-        "imagem": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-556115,resizemode-75,msid-137013433/industry/banking/finance/trust-not-code-will-be-the-real-infrastructure-in-the-age-of-ai.jpg"
-    },
-    {
-        "titulo": "statelens-guard added to PyPI",
-        "fonte": "Pypi.org",
-        "autor": "",
-        "data": "2026-12-24",
-        "url": "https://pypi.org/project/statelens-guard/",
-        "resumo": "Domain guardrail for LLMs that reads hidden states, with optional encrypted inference",
-        "imagem": ""
-    },
-    {
-        "titulo": "Cyber hacks keep banks in Asia on alert as holiday-season threats mount",
-        "fonte": "Business Standard",
-        "autor": "Bloomberg",
-        "data": "2026-12-24",
-        "url": "https://www.business-standard.com/technology/tech-news/cyber-hacks-keep-banks-in-asia-on-alert-as-holiday-season-threats-mount-126122400306_1.html",
-        "resumo": "Lenders are recalling cybersecurity staff from leave and warning customers to stay alert as hackers exploit the festive shopping period, with AI adding to the threat",
-        "imagem": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/01/full/1793554607-25.jpg"
-    },
-    {
-        "titulo": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models - METR",
-        "fonte": "Metr.org",
-        "autor": "arnicas",
-        "data": "2026-12-24",
-        "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
-        "resumo": "METR researchers embedded at Anthropic investigated misalignment in Anthropic&#x27;s models, looking for the most severe misaligned actions the models would plausibly take in realistic situations.",
-        "imagem": "https://metr.org/assets/images/anthropic-alignment-assessment/share-card.png"
-    },
-    {
-        "titulo": "Apple releases security update for new and older iPhones, iPads and Macs; here&#x27;s how to download iOS 27.3.1",
-        "fonte": "The Times of India",
-        "autor": "TOI Tech Desk",
-        "data": "2026-12-24",
-        "url": "https://timesofindia.indiatimes.com/technology/tech-news/apple-releases-security-update-for-new-and-older-iphones-ipads-and-macs-heres-how-to-download-ios-27-3-1/articleshow/137002439.cms",
-        "resumo": "Apple issued security updates on December 21 for iPhone, iPad and Mac, patching flaws tied to network communications. A BoringSSL bug could let network-positioned attackers intercept traffic when invalid certificates were accepted. The fixes also addressed a …",
-        "imagem": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137002473/137002473.jpg"
-    },
-    {
-        "titulo": "Tata Group is building a cyber defense platform as AI threats increase, says N Chandrasekaran",
-        "fonte": "Economictimes.com",
-        "autor": "ET Online",
-        "data": "2026-12-24",
-        "url": "https://m.economictimes.com/news/company/corporate-trends/tata-is-building-a-cyber-defense-platform-as-ai-threats-increase-says-n-chandrasekaran-cybersecurity-jlr/articleshow/136999823.cms",
-        "resumo": "Tata Group is developing a cybersecurity platform to counter AI-enabled attacks and strengthen continuous protection. Chandrasekaran said the group must detect, contain and recover from threats after Jaguar Land Rover&#x27;s cyberattack. He called 2026 volatile am…",
-        "imagem": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-167362,resizemode-75,msid-136999823/news/company/corporate-trends/tata-is-building-a-cyber-defense-platform-as-ai-threats-increase-says-n-chandrasekaran-cybersecurity-jlr.jpg"
-    },
-    {
-        "titulo": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M",
-        "fonte": "SiliconANGLE News",
-        "autor": "Maria Deutscher",
-        "data": "2026-12-24",
-        "url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/",
-        "resumo": "Palo Alto Networks Inc. today announced plans to acquire Terra Security Inc., a startup that uses simulated cyberattacks to find software vulnerabilities. The companies didn’t disclose the acquisition price. CTech cited sources as saying that the transaction …",
-        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Palo-Alto-Networks.png"
-    },
-    {
-        "titulo": "Cloudflare Impact Report counts 16.4B malicious requests against US midterm election sites",
-        "fonte": "SiliconANGLE News",
-        "autor": "Duncan Riley",
-        "data": "2026-12-23",
-        "url": "https://siliconangle.com/2026/12/23/cloudflare-impact-report-counts-16-4b-malicious-requests-against-us-midterm-election-sites/",
-        "resumo": "Connectivity cloud company Cloudflare Inc. today released its sixth annual Impact Report, with the 2026 edition detailing more than 16.4 billion blocked malicious requests aimed at election-related websites during the U.S. midterm elections. The figure covers…",
-        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/cloudflareimpactreport-800x454.png"
-    },
-    {
-        "titulo": "Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches",
-        "fonte": "Securityaffairs.com",
-        "autor": "Pierluigi Paganini",
-        "data": "2026-12-23",
-        "url": "https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html",
-        "resumo": "Trellix confirms attacks exploiting three critical HX vulnerabilities, allowing remote access to exposed appliances. Immediate patching advised. Trellix has disclosed three critical vulnerabilities in its HX endpoint security appliances. Attackers exploited t…",
-        "imagem": "https://securityaffairs.com/wp-content/uploads/2026/05/image-5.png"
     }
 ]
