@@ -1,5 +1,86 @@
 [
     {
+        "titulo": "Desi show, DC remote? Trump&#x27;s latest plan and AI could expose the fragility of India&#x27;s outsourcing-led employment model",
+        "fonte": "Economictimes.com",
+        "autor": "M Muneer",
+        "data": "2026-12-27",
+        "url": "https://m.economictimes.com/opinion/et-commentary/desi-show-dc-remote-trumps-latest-plan-and-ai-could-expose-the-fragility-of-indias-outsourcing-led-employment-model/articleshow/137089535.cms",
+        "resumo": "Trump&#x27;s proposed reviews of overseas white-collar work raise concerns for India&#x27;s employment and technology-services sector. More than 2.3 million professionals work in over 2,100 GCCs, many serving American companies across industries. These centres support …",
+        "imagem": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-153668,resizemode-75,msid-137089535/opinion/et-commentary/desi-show-dc-remote-trumps-latest-plan-and-ai-could-expose-the-fragility-of-indias-outsourcing-led-employment-model.jpg"
+    },
+    {
+        "titulo": "The $10B question: Where is crypto safe after 2026?",
+        "fonte": "Cointelegraph",
+        "autor": "Cointelegraph by Isabelle Castro",
+        "data": "2026-12-27",
+        "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026",
+        "resumo": "As crypto exploit losses surpass $10 billion in 2026, security experts examine how AI is reshaping cyberthreats and the risks of exchanges and self-custody.",
+        "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed-1280x853.webp"
+    },
+    {
+        "titulo": "1,200 Rogue AI Agents, 70,000 Messages, One Hack: The Year Machines Started Attacking On Their Own",
+        "fonte": "Zerohedge.com",
+        "autor": "Tyler Durden",
+        "data": "2026-12-27",
+        "url": "https://www.zerohedge.com/ai/1200-rogue-ai-agents-70000-messages-one-hack-year-machines-started-attacking-their-own",
+        "resumo": "1,200 Rogue AI Agents, 70,000 Messages, One Hack: The Year Machines Started Attacking On Their Own Authored by Jose Antonio Lanz via Decrypt, The Year In AI Security 2026: The Machines Start Hacking On Their Own AI models uncovered hundreds of vul…",
+        "imagem": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/11878-1-crime_hacker-gID_7.png"
+    },
+    {
+        "titulo": "EMP Preparedness: A Factual Guide to Shielding Electronics, Stockpiling Supplies, and Planning for Grid Disruption",
+        "fonte": "Activistpost.com",
+        "autor": "",
+        "data": "2026-12-27",
+        "url": "https://activistpost.com/emp-preparedness-a-factual-guide-to-shielding-electronics-stockpiling-supplies-and-planning-for-grid-disruption/",
+        "resumo": "An electromagnetic pulse (EMP) is a sudden burst of electromagnetic energy that can disrupt or destroy electronic systems, according to Jack Rourke, writing in a February 21, 2025, article for Survivallife.com [1]. Such pulses can originate from natural sourc…",
+        "imagem": "https://activistpost.com/wp-content/uploads/2026/12/https-substack-post-media.s3.amazonaws.com-public-images-c96e8602-ef98-4398-b25f-a47ba029d911_1672x941-1024x576.jpg"
+    },
+    {
+        "titulo": "How Anthropic’s Project Glasswing used AI to uncover security flaws",
+        "fonte": "Scientific American",
+        "autor": "Peter Hall",
+        "data": "2026-12-27",
+        "url": "https://www.scientificamerican.com/article/how-anthropic-project-glasswing-used-ai-to-uncover-security-flaws/",
+        "resumo": "With Project Glasswing, Anthropic turned AI’s newfound prowess at hacking into a powerful tool for cybersecurity",
+        "imagem": "https://static.scientificamerican.com/dam/asset/edd57870-07ce-4233-9c09-96d370560820/ASCII-bug.jpeg?m=1797976184.434&w=1200"
+    },
+    {
+        "titulo": "AI-driven cyberattacks in India cut across sectors in 2026",
+        "fonte": "BusinessLine",
+        "autor": "PTI",
+        "data": "2026-12-27",
+        "url": "https://www.thehindubusinessline.com/info-tech/ai-driven-cyberattacks-in-india-cut-across-sectors-in-2026/article71861529.ece",
+        "resumo": "Cyber incidents cut across sectors in India in 2026, from manufacturing and banking to government services, as artificial intelligence (AI) made intrusions faster, while the government tightened rules on deepfakes and moved ahead with phased rollout of the da…",
+        "imagem": "https://bl-i.thgim.com/public/incoming/ja5vk2/article71861544.ece/alternates/LANDSCAPE_1200/IMG_iStock-1386184656_2_1_4QC6GDJQ.jpg"
+    },
+    {
+        "titulo": "AI-driven cyber threats hit multiple sectors in 2026, govt tightens rules",
+        "fonte": "Business Standard",
+        "autor": "Press Trust of India",
+        "data": "2026-12-27",
+        "url": "https://www.business-standard.com/industry/news/ai-driven-cyber-threats-hit-multiple-sectors-in-2026-govt-tightens-rules-126122700275_1.html",
+        "resumo": "Cyber incidents cut across sectors in India in 2026, from manufacturing and banking to government services, as artificial intelligence (AI) made intrusions faster, while the government tightened rules on deepfakes and moved ahead with phased rollout of the da…",
+        "imagem": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-07/26/full/1785082196-2389.png"
+    },
+    {
+        "titulo": "The hidden cyber threat: How AI is exposing weaknesses in corporate supply chains",
+        "fonte": "Digital Journal",
+        "autor": "Dr Tim Sandle",
+        "data": "2026-12-26",
+        "url": "https://www.digitaljournal.com/article/the-hidden-cyber-threat-how-ai-is-exposing-weaknesses-in-corporate-supply-chains/",
+        "resumo": "As artificial intelligence makes cyberattacks faster and cheaper to execute, businesses are discovering that their greatest security vulnerabilities may lie outside their own networks. A growing reliance on third-party software and service providers is forcin…",
+        "imagem": "https://www.digitaljournal.com/wp-content/uploads/2026/12/freight.jpg"
+    },
+    {
+        "titulo": "Americans Are Arming Up and Stockpiling Supplies as Fears Grow Heading Into 2027",
+        "fonte": "Offgridsurvival.com",
+        "autor": "",
+        "data": "2026-12-26",
+        "url": "https://offgridsurvival.com/americans-are-arming-up-and-stockpiling-supplies-as-fears-grow-heading-into-2027/",
+        "resumo": "Americans Are Arming Up and Stockpiling Supplies as Fears Grow Heading Into 2027 Gun buying surges 29% as Americans stockpile emergency supplies amid growing fears of AI cyberattacks, political instability and uncertainty heading into 2027. This Article Ameri…",
+        "imagem": "https://offgridsurvival.com/wp-content/themes/church_10/images/2026/12/gunstoresales.jpg"
+    },
+    {
         "titulo": "MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries",
         "fonte": "HackRead",
         "autor": "Waqas",
@@ -97,77 +178,5 @@
         "url": "https://m.economictimes.com/markets/stocks/news/vijay-kedia-gives-ai-warning-to-cybersecurity-stock-investors-after-72-rally-in-a-month/articleshow/137036787.cms",
         "resumo": "Cybersecurity stocks are attracting investor interest amid rising AI-powered cyberattacks, but veteran investor Vijay Kedia has flagged a key risk: AI disruption. While the sector&#x27;s growth prospects remain strong, he cautions that cybersecurity companies must…",
         "imagem": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-57276,resizemode-75,msid-137036787/markets/stocks/news/vijay-kedia-gives-ai-warning-to-cybersecurity-stock-investors-after-72-rally-in-a-month.jpg"
-    },
-    {
-        "titulo": "Australia&#x27;s biggest banks have cancelled Christmas holidays for some of their employees as they continue to fear big ...",
-        "fonte": "The Times of India",
-        "autor": "TOI Tech Desk",
-        "data": "2026-12-25",
-        "url": "https://timesofindia.indiatimes.com/technology/tech-news/australias-biggest-banks-have-cancelled-christmas-holidays-for-some-of-their-employees-as-they-continue-to-fear-big-/articleshow/137036520.cms",
-        "resumo": "Australian banks recalled cybersecurity staff from leave and increased holiday coverage as cyberattacks rose nationwide. CBA chief Matt Comyn said its cybersecurity team is addressing vulnerabilities and repairing software weaknesses. NAB increased holiday st…",
-        "imagem": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137036568/137036568.jpg"
-    },
-    {
-        "titulo": "ARTEX agents posed as an Air Force colonel in attacks on US government organizations",
-        "fonte": "SiliconANGLE News",
-        "autor": "Duncan Riley",
-        "data": "2026-12-24",
-        "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/",
-        "resumo": "A new report released Wednesday by extended threat intelligence company SOCRadar Cyber Intelligence Inc. has found that since mid-November, autonomous artificial intelligence agents running the open-source ARTEX framework have attacked or probed 51 U.S. gover…",
-        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/artexairforcecolonel.png"
-    },
-    {
-        "titulo": "Anthropic mandates 30-day data retention on Claude Opus 5.6, even for ZDR customers",
-        "fonte": "Notebookcheck.net",
-        "autor": "Yuval Goel",
-        "data": "2026-12-24",
-        "url": "https://www.notebookcheck.net/Anthropic-mandates-30-day-data-retention-on-Claude-Opus-5-6-even-for-ZDR-customers.1486906.0.html",
-        "resumo": "Businesses cannot drop Opus 5.6 into existing zero data retention workflows without enabling 30-day storage or getting an exemption. Turning retention on in a Claude Console workspace also logs every model inside it, and flagged violations can stay stored for…",
-        "imagem": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Anthropics-Opus-5.6-breaking-changes-documentation-warns-that-API-calls-return-400-errors-and-Google-Cloud-requests-return-403-errors-unless-data-retention-is-enabled-or-ZDR-eligibility-is-confirmed.png"
-    },
-    {
-        "titulo": "Quantum computing is not the only threat: Research exposes security weaknesses in enterprise logins",
-        "fonte": "Digital Journal",
-        "autor": "Dr Tim Sandle",
-        "data": "2026-12-24",
-        "url": "https://www.digitaljournal.com/article/quantum-computing-is-not-the-only-threat-research-exposes-security-weaknesses-in-enterprise-logins/",
-        "resumo": "New research examining 35 million authentication events suggests that weaknesses in the cryptography protecting enterprise applications are already creating security concerns, long before quantum computers become powerful enough to break conventional encrypti…",
-        "imagem": "https://www.digitaljournal.com/wp-content/uploads/2026/12/20190726_131635-EDIT.jpg"
-    },
-    {
-        "titulo": "AI could transform Canadian startups in 2027, but six financial warning signs threaten their survival",
-        "fonte": "Digital Journal",
-        "autor": "Dr Tim Sandle",
-        "data": "2026-12-24",
-        "url": "https://www.digitaljournal.com/article/ai-could-transform-canadian-startups-in-2027-but-six-financial-warning-signs-threaten-their-survival/",
-        "resumo": "As artificial intelligence opens new opportunities for Canadian entrepreneurs, experts warn that excessive investment, rapid expansion and poor financial management could turn technological ambition into a business liability. The post AI could transform Canad…",
-        "imagem": "https://www.digitaljournal.com/wp-content/uploads/2026/06/35349201cf0f28258e202844353f43e86a2d2016.jpg"
-    },
-    {
-        "titulo": "Singapore healthcare data breach impacts 1.1 million people",
-        "fonte": "BleepingComputer",
-        "autor": "Lawrence Abrams",
-        "data": "2026-12-24",
-        "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-        "resumo": "Singapore&#x27;s NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country&#x27;s health minister indicating that threat actors may have used AI tools in the attack. [...]",
-        "imagem": "https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg"
-    },
-    {
-        "titulo": "Palo Alto Stock: Dan Ives Sees AI Security Boom",
-        "fonte": "Biztoc.com",
-        "autor": "",
-        "data": "2026-12-24",
-        "url": "https://biztoc.com/x/f436f4467819fa00",
-        "resumo": "Dan Ives sees Palo Alto Networks benefiting as AI accelerates vulnerability discoveries and drives demand for cybersecurity platforms.",
-        "imagem": "https://cdn.biztoc.com/f436f4467819fa00_s.webp"
-    },
-    {
-        "titulo": "Microsoft CEO Satya Nadella Warns AI Tilts Cybersecurity Battle in Criminals&#x27; Favor",
-        "fonte": "Breitbart News",
-        "autor": "Lucas Nolan",
-        "data": "2026-12-24",
-        "url": "https://www.breitbart.com/tech/2026/12/24/microsoft-ceo-satya-nadella-warns-ai-tilts-cybersecurity-battle-in-criminals-favor/",
-        "resumo": "Microsoft CEO Satya Nadella used a lengthy social media post to warn that AI is making cyberattacks cheaper to launch and far more expensive to defend against, cautioning that the imbalance could impose a lasting financial burden on businesses worldwide. The …",
-        "imagem": "https://media.breitbart.com/media/2026/12/Satya-Nadella-Microsoft-boss-talks-AI-640x335.jpg"
     }
 ]
