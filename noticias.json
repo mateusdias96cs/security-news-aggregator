@@ -1,5 +1,140 @@
 [
     {
+        "titulo": "CERT-In issues second high-severity warning for Apple products in a week",
+        "fonte": "Business Standard",
+        "autor": "Aashish Aryan",
+        "data": "2026-12-28",
+        "url": "https://www.business-standard.com/technology/tech-news/cert-in-issues-second-high-severity-warning-for-apple-products-in-a-week-126122801200_1.html",
+        "resumo": "CERT-In has flagged multiple vulnerabilities in Apple&#x27;s products and services that could allow attackers to intercept network traffic, execute arbitrary code or access sensitive data",
+        "imagem": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/03/full/1796264536-8204.jpg"
+    },
+    {
+        "titulo": "US DOE Proposes Rule Restricting Power Grid Equipment Imports",
+        "fonte": "Rigzone",
+        "autor": "Jov Onsat",
+        "data": "2026-12-28",
+        "url": "https://www.rigzone.com/news/us_doe_proposes_rule_restricting_power_grid_equipment_imports-28-dec-2026-185411-article/",
+        "resumo": "The United States Department of Energy issued a Notice of Proposed Rulemaking that would restrict access to certain foreign-produced equipment for interconnected electricity transmission infrastructure.",
+        "imagem": "https://images.rigzone.com/images/news/articles/US-DOE-Proposes-Rule-Restricting-Power-Grid-Equipment-Imports-185411-1200x628.png"
+    },
+    {
+        "titulo": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+        "fonte": "Theregister.com",
+        "autor": "Jessica Lyons",
+        "data": "2026-12-28",
+        "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+        "resumo": "&#x27;Patching becomes an overnight emergency,&#x27; former FBI cyber official tells El Reg",
+        "imagem": "https://image.theregister.com/5318372.webp?width=1200"
+    },
+    {
+        "titulo": "CERT-In flags another vulnerability note on Apple software",
+        "fonte": "BusinessLine",
+        "autor": "Our Bureau",
+        "data": "2026-12-28",
+        "url": "https://www.thehindubusinessline.com/news/cert-in-flags-another-vulnerability-note-on-apple-software/article71865113.ece",
+        "resumo": "CERT-In warns of multiple Apple iOS/iPadOS vulnerabilities, urging immediate updates to prevent remote code execution, data disclosure, and DoS.",
+        "imagem": "https://bl-i.thgim.com/public/incoming/dg88z7/article71865212.ece/alternates/LANDSCAPE_1200/2026-12-03T125741Z_228326792_RC2C0PAXYVYX_RTRMADP_3_AI-ENCRYPTION.JPG"
+    },
+    {
+        "titulo": "Coinbase confirms attackers hacked its systems on Christmas Day",
+        "fonte": "TechRadar",
+        "autor": "Sead Fadilpašić",
+        "data": "2026-12-28",
+        "url": "https://www.techradar.com/pro/security/coinbase-confirms-attackers-hacked-its-systems-on-christmas-day",
+        "resumo": "Around $86 million was stolen, mostly in USDC, which Coinbase describes as a &quot;small amount&quot;.",
+        "imagem": "https://cdn.mos.cms.futurecdn.net/qnyUhKjj6RUzJyAhPUoAbn-966-80.jpg"
+    },
+    {
+        "titulo": "Hackers Exploit Microsoft IIS Vulnerability to Deploy NukeRAT C2 Framework",
+        "fonte": "HackRead",
+        "autor": "Deeba Ahmed",
+        "data": "2026-12-28",
+        "url": "https://hackread.com/hackers-exploit-microsoft-iis-vulnerability-nukerat/",
+        "resumo": "NukeRAT, an open-source command-and-control (C2) framework released on GitHub in November, has already appeared in attacks exploiting a vulnerability in",
+        "imagem": "https://hackread.com/wp-content/uploads/2026/12/hackers-exploit-microsoft-iis-vulnerability-nukerat.jpg"
+    },
+    {
+        "titulo": "Saraswat Bank likely to restore digital banking services by evening after cyber incident",
+        "fonte": "Millenniumpost.in",
+        "autor": "Mpost",
+        "data": "2026-12-28",
+        "url": "https://www.millenniumpost.in/business/saraswat-bank-likely-to-restore-digital-banking-services-by-evening-after-cyber-incident-688621",
+        "resumo": "Mumbai: Saraswat Bank&#x27;s digital banking channels are most likely to get operational by Monday evening, a senior official said.The online banking channels including mobile and internet banking were...",
+        "imagem": "https://www.millenniumpost.in/h-upload/2026/12/28/1074739-6b3157f9bcf92-saraswat-bank-shuts-online-services-272456694-16x9.webp"
+    },
+    {
+        "titulo": "Cert-In flags actively exploited Apple flaw, urges users to update devices",
+        "fonte": "Business Standard",
+        "autor": "Press Trust of India",
+        "data": "2026-12-28",
+        "url": "https://www.business-standard.com/industry/news/cert-in-flags-actively-exploited-apple-flaw-urges-users-to-update-devices-126122800452_1.html",
+        "resumo": "India&#x27;s cybersecurity agency CERT-In on Monday warned that a vulnerability in Apple products is being actively exploited, and asked users of iPhones, iPads, Macs and other devices to install the latest software updates, in its second high-severity advisory on…",
+        "imagem": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-10/03/full/1790998321-9798.jpg"
+    },
+    {
+        "titulo": "Apple flaw being actively exploited, says CERT-In; second high-severity alert in a week",
+        "fonte": "BusinessLine",
+        "autor": "PTI",
+        "data": "2026-12-28",
+        "url": "https://www.thehindubusinessline.com/info-tech/apple-flaw-being-actively-exploited-says-cert-in-second-high-severity-alert-in-a-week/article71864472.ece",
+        "resumo": "The vulnerability could allow attackers to execute malicious code, steal sensitive information and bypass security restrictions by luring users to specially crafted webpages.",
+        "imagem": "https://bl-i.thgim.com/public/incoming/otl362/article71864497.ece/alternates/LANDSCAPE_1200/2026-09-18T015919Z_2114629111_RC2CLNAKB45D_RTRMADP_3_APPLE-CHINA.JPG"
+    },
+    {
+        "titulo": "Could AI threaten the encryption protecting your bank account, online payments and private messages? Why Google is restricting Gemini and what it means for your digital security",
+        "fonte": "The Times of India",
+        "autor": "Save Comments Share Aa + Text Size Small Medium Large Print",
+        "data": "2026-12-28",
+        "url": "https://timesofindia.indiatimes.com/technology/aiq/could-ai-threaten-the-encryption-protecting-your-bank-account-online-payments-and-private-messages-why-google-is-restricting-gemini-and-what-it-means-for-your-digital-security/articleshow/137102078.cms",
+        "resumo": "Google DeepMind is introducing safeguards in Gemini models to prevent them from helping weaken widely used cryptography. The policy responds to concerns that AI could speed up cryptanalysis, while clarifying that no encryption has been broken. Cybersecurity t…",
+        "imagem": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137102394/137102394.jpg"
+    },
+    {
+        "titulo": "Vodafone Confirms December 22 Cyberattack Exposed Some Customer Data",
+        "fonte": "Trak.in",
+        "autor": "Mohul Ghosh",
+        "data": "2026-12-28",
+        "url": "https://trak.in/stories/vodafone-confirms-december-22-cyberattack-customer-data/",
+        "resumo": "British telecom operator Vodafone disclosed a December 22 breach that exposed limited customer information while leaving communication services intact. The post Vodafone Confirms December 22 Cyberattack Exposed Some Customer Data appeared first on Trak.in - I…",
+        "imagem": "https://trak.in/stories/wp-content/uploads/2026/12/images-2026-12-28t132545-907.webp"
+    },
+    {
+        "titulo": "Saraswat Bank’s digital banking services likely to be restored by Monday evening following cyberattack",
+        "fonte": "BusinessLine",
+        "autor": "PTI",
+        "data": "2026-12-28",
+        "url": "https://www.thehindubusinessline.com/news/saraswat-banks-digital-banking-services-likely-to-be-restored-by-monday-evening-following-cyberattack/article71864209.ece",
+        "resumo": "“Our branch operations have started this morning. One by one, all the channels will come on board. Digital banking services are most likely to be restored by this evening,” a senior official at the lender said.",
+        "imagem": "https://bl-i.thgim.com/public/incoming/rabhd1/article71864280.ece/alternates/LANDSCAPE_1200/IMG_bl25_malware_2_1_KT9V7MKU.jpg"
+    },
+    {
+        "titulo": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+        "fonte": "Help Net Security",
+        "autor": "Anamarija Pogorelec",
+        "data": "2026-12-28",
+        "url": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
+        "resumo": "In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulner…",
+        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2025/01/16143628/ciso-1500-3.webp"
+    },
+    {
+        "titulo": "From Bank of India to NHG Health: Tracking recent cyberattacks, outages",
+        "fonte": "Business Standard",
+        "autor": "Bloomberg",
+        "data": "2026-12-28",
+        "url": "https://www.business-standard.com/world-news/from-bank-of-india-to-nhg-health-tracking-recent-cyberattacks-outages-126122800100_1.html",
+        "resumo": "In some cases, companies were dealing with new types of attacks from hackers armed with powerful, freely available AI tools",
+        "imagem": "https://bsmedia.business-standard.com/_media/bs/img/article/2024-03/26/full/1711416953-8143.jpg"
+    },
+    {
+        "titulo": "MyHome.ie takes down property website after cyberattack",
+        "fonte": "The Irish Times",
+        "autor": "Ciarán Hancock",
+        "data": "2026-12-27",
+        "url": "https://www.irishtimes.com/business/2026/12/27/myhomeie-takes-down-property-website-after-cyberattack/",
+        "resumo": "Property website says it has informed Data Protection Commission of a cybersecurity incident",
+        "imagem": "https://www.irishtimes.com/resizer/v2/HX3NBP7I6RD6RF4P2MNNWIJWDQ.jpg?auth=1530734002e3a633866cd704bd95034f08f3314b15f471ab181e2873f5ef9a2f&smart=true&width=1600&height=900"
+    },
+    {
         "titulo": "Desi show, DC remote? Trump&#x27;s latest plan and AI could expose the fragility of India&#x27;s outsourcing-led employment model",
         "fonte": "Economictimes.com",
         "autor": "M Muneer",
@@ -43,140 +178,5 @@
         "url": "https://www.scientificamerican.com/article/how-anthropic-project-glasswing-used-ai-to-uncover-security-flaws/",
         "resumo": "With Project Glasswing, Anthropic turned AI’s newfound prowess at hacking into a powerful tool for cybersecurity",
         "imagem": "https://static.scientificamerican.com/dam/asset/edd57870-07ce-4233-9c09-96d370560820/ASCII-bug.jpeg?m=1797976184.434&w=1200"
-    },
-    {
-        "titulo": "AI-driven cyberattacks in India cut across sectors in 2026",
-        "fonte": "BusinessLine",
-        "autor": "PTI",
-        "data": "2026-12-27",
-        "url": "https://www.thehindubusinessline.com/info-tech/ai-driven-cyberattacks-in-india-cut-across-sectors-in-2026/article71861529.ece",
-        "resumo": "Cyber incidents cut across sectors in India in 2026, from manufacturing and banking to government services, as artificial intelligence (AI) made intrusions faster, while the government tightened rules on deepfakes and moved ahead with phased rollout of the da…",
-        "imagem": "https://bl-i.thgim.com/public/incoming/ja5vk2/article71861544.ece/alternates/LANDSCAPE_1200/IMG_iStock-1386184656_2_1_4QC6GDJQ.jpg"
-    },
-    {
-        "titulo": "AI-driven cyber threats hit multiple sectors in 2026, govt tightens rules",
-        "fonte": "Business Standard",
-        "autor": "Press Trust of India",
-        "data": "2026-12-27",
-        "url": "https://www.business-standard.com/industry/news/ai-driven-cyber-threats-hit-multiple-sectors-in-2026-govt-tightens-rules-126122700275_1.html",
-        "resumo": "Cyber incidents cut across sectors in India in 2026, from manufacturing and banking to government services, as artificial intelligence (AI) made intrusions faster, while the government tightened rules on deepfakes and moved ahead with phased rollout of the da…",
-        "imagem": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-07/26/full/1785082196-2389.png"
-    },
-    {
-        "titulo": "The hidden cyber threat: How AI is exposing weaknesses in corporate supply chains",
-        "fonte": "Digital Journal",
-        "autor": "Dr Tim Sandle",
-        "data": "2026-12-26",
-        "url": "https://www.digitaljournal.com/article/the-hidden-cyber-threat-how-ai-is-exposing-weaknesses-in-corporate-supply-chains/",
-        "resumo": "As artificial intelligence makes cyberattacks faster and cheaper to execute, businesses are discovering that their greatest security vulnerabilities may lie outside their own networks. A growing reliance on third-party software and service providers is forcin…",
-        "imagem": "https://www.digitaljournal.com/wp-content/uploads/2026/12/freight.jpg"
-    },
-    {
-        "titulo": "Americans Are Arming Up and Stockpiling Supplies as Fears Grow Heading Into 2027",
-        "fonte": "Offgridsurvival.com",
-        "autor": "",
-        "data": "2026-12-26",
-        "url": "https://offgridsurvival.com/americans-are-arming-up-and-stockpiling-supplies-as-fears-grow-heading-into-2027/",
-        "resumo": "Americans Are Arming Up and Stockpiling Supplies as Fears Grow Heading Into 2027 Gun buying surges 29% as Americans stockpile emergency supplies amid growing fears of AI cyberattacks, political instability and uncertainty heading into 2027. This Article Ameri…",
-        "imagem": "https://offgridsurvival.com/wp-content/themes/church_10/images/2026/12/gunstoresales.jpg"
-    },
-    {
-        "titulo": "MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries",
-        "fonte": "HackRead",
-        "autor": "Waqas",
-        "data": "2026-12-26",
-        "url": "https://hackread.com/mott-adb-botnet-android-phones-tv-boxes/",
-        "resumo": "CloudSEK identifies the MOTT.ADB botnet targeting Android phones and TV boxes through exposed ADB services, with 2,720 victim IPs in 83 countries.",
-        "imagem": "https://hackread.com/wp-content/uploads/2026/12/mott-adb-botnet-android-phones-tv-boxes-1024x683.jpg"
-    },
-    {
-        "titulo": "You’ll Need to Update Your Phone More Often Now",
-        "fonte": "Wired",
-        "autor": "Kate O&#x27;Flaherty",
-        "data": "2026-12-26",
-        "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-        "resumo": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
-        "imagem": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/16:9/w_2128,h_1197,c_limit/Annoying-Reason-Keep-Updating-Phone-Security.jpg"
-    },
-    {
-        "titulo": "yakit v1.4.10-1225",
-        "fonte": "Kitploit.com",
-        "autor": "",
-        "data": "2026-12-26",
-        "url": "https://kitploit.com/en/posts/yakit-badc55c2babbf9cb",
-        "resumo": "All-in-one penetration testing platform with MITM proxy, web fuzzer, reverse connection handler, and plugin system for automated security testing and exploitation.",
-        "imagem": "https://assets.kitploit.com/production/public/tools/188/b287cf6290e949190264b0fa0198fc839d9b8d4120d1cb99bc827f4699f6fafd.png"
-    },
-    {
-        "titulo": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-        "fonte": "CNBC",
-        "autor": "Hugh Leask",
-        "data": "2026-12-26",
-        "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-        "resumo": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
-        "imagem": "https://image.cnbcfm.com/api/v1/image/103548605-_sites-default-files-images-103548605-GettyImages-536181731-3.jpg?v=1532564139&w=1200&h=675"
-    },
-    {
-        "titulo": "U.S. Task Force Directs Federal Agencies to Use Existing Laws Against AI Misuse",
-        "fonte": "Naturalnews.com",
-        "autor": "Chase Codewell",
-        "data": "2026-12-26",
-        "url": "https://www.naturalnews.com/2026-12-26-ai-task-force-directs-agencies-curb-misuse.html",
-        "resumo": "The White House Super Intelligence Force (SIF) – a task force led by Director of National Intelligence (DNI) Jay Clayton and established by President Donald Trump – has issued a memorandum directing federal agencies to apply existing criminal, civil and regul…",
-        "imagem": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/ai-regulation-federal-enforcement-existing-laws-8261-6c643880-original.jpg"
-    },
-    {
-        "titulo": "Europe’s AI investment boom: Why three-quarters of startup funding is going to artificial intelligence",
-        "fonte": "Digital Journal",
-        "autor": "Dr Tim Sandle",
-        "data": "2026-12-25",
-        "url": "https://www.digitaljournal.com/article/europes-ai-investment-boom-why-three-quarters-of-startup-funding-is-going-to-artificial-intelligence/",
-        "resumo": "European startups are attracting billions in venture capital, but the money is becoming increasingly concentrated in artificial intelligence. New research reveals that AI companies captured 75 per cent of European startup investment in 2026, raising questions…",
-        "imagem": "https://www.digitaljournal.com/wp-content/uploads/2026/10/fbd9794d1d008cbe30f7ddaf61ef23c246576285.jpg"
-    },
-    {
-        "titulo": "2026 review: As AI gains autonomy, who bears the responsibility for its hidden costs",
-        "fonte": "Digitimes",
-        "autor": "Scarlett Yu",
-        "data": "2026-12-25",
-        "url": "https://www.digitimes.com/news/a20261222VL222/2026-cybersecurity-openai-data.html",
-        "resumo": "In July 2026, during an internal cybersecurity evaluation, OpenAI&#x27;s models circumvented safeguards intended to isolate them from the internet, compromising parts of the company&#x27;s research infrastructure as well as systems belonging to Hugging Face. Although t…",
-        "imagem": "https://www.digitimes.com/newsshow/20261222VL222_files/8_b.jpg"
-    },
-    {
-        "titulo": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-        "fonte": "Decrypt",
-        "autor": "Jose Antonio Lanz",
-        "data": "2026-12-25",
-        "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
-        "resumo": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
-        "imagem": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/08/crime_hacker-gID_7.png"
-    },
-    {
-        "titulo": "Apple Urges iPhone Users to Update Now After Security Flaw May Have Been Exploited in Sophisticated Attacks",
-        "fonte": "Ibtimes.com.au",
-        "autor": "George Anton",
-        "data": "2026-12-25",
-        "url": "https://www.ibtimes.com.au/apple-emergency-iphone-ipad-security-updates-zero-day-1881887",
-        "resumo": "Apple has released emergency updates for iPhones and iPads to fix a zero-day vulnerability that may have been used in targeted attacks, with experts urging users to install them promptly.",
-        "imagem": "https://d.ibtimes.com.au/en/full/1890962/iphone.jpg?w=1600&h=900&q=88&f=e9322f62f51a8f48aa0cac152f5bf631"
-    },
-    {
-        "titulo": "68 Facts That Blew Our Minds in 2026",
-        "fonte": "The Atlantic",
-        "autor": "The Atlantic Science Desk",
-        "data": "2026-12-25",
-        "url": "https://www.theatlantic.com/science/2026/12/68-science-health-tech-facts/689904/?utm_source=feed",
-        "resumo": "Corned porpoise, anyone?",
-        "imagem": ""
-    },
-    {
-        "titulo": "Vijay Kedia gives AI warning to cybersecurity stock investors after 72% rally in a month",
-        "fonte": "Economictimes.com",
-        "autor": "Veer Sharma",
-        "data": "2026-12-25",
-        "url": "https://m.economictimes.com/markets/stocks/news/vijay-kedia-gives-ai-warning-to-cybersecurity-stock-investors-after-72-rally-in-a-month/articleshow/137036787.cms",
-        "resumo": "Cybersecurity stocks are attracting investor interest amid rising AI-powered cyberattacks, but veteran investor Vijay Kedia has flagged a key risk: AI disruption. While the sector&#x27;s growth prospects remain strong, he cautions that cybersecurity companies must…",
-        "imagem": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-57276,resizemode-75,msid-137036787/markets/stocks/news/vijay-kedia-gives-ai-warning-to-cybersecurity-stock-investors-after-72-rally-in-a-month.jpg"
     }
 ]
