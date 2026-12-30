@@ -1,182 +1,182 @@
 [
     {
-        "titulo": "CERT-In issues second high-severity warning for Apple products in a week",
-        "fonte": "Business Standard",
-        "autor": "Aashish Aryan",
-        "data": "2026-12-28",
-        "url": "https://www.business-standard.com/technology/tech-news/cert-in-issues-second-high-severity-warning-for-apple-products-in-a-week-126122801200_1.html",
-        "resumo": "CERT-In has flagged multiple vulnerabilities in Apple&#x27;s products and services that could allow attackers to intercept network traffic, execute arbitrary code or access sensitive data",
-        "imagem": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/03/full/1796264536-8204.jpg"
-    },
-    {
-        "titulo": "US DOE Proposes Rule Restricting Power Grid Equipment Imports",
-        "fonte": "Rigzone",
-        "autor": "Jov Onsat",
-        "data": "2026-12-28",
-        "url": "https://www.rigzone.com/news/us_doe_proposes_rule_restricting_power_grid_equipment_imports-28-dec-2026-185411-article/",
-        "resumo": "The United States Department of Energy issued a Notice of Proposed Rulemaking that would restrict access to certain foreign-produced equipment for interconnected electricity transmission infrastructure.",
-        "imagem": "https://images.rigzone.com/images/news/articles/US-DOE-Proposes-Rule-Restricting-Power-Grid-Equipment-Imports-185411-1200x628.png"
-    },
-    {
-        "titulo": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
-        "fonte": "Theregister.com",
-        "autor": "Jessica Lyons",
-        "data": "2026-12-28",
-        "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
-        "resumo": "&#x27;Patching becomes an overnight emergency,&#x27; former FBI cyber official tells El Reg",
-        "imagem": "https://image.theregister.com/5318372.webp?width=1200"
-    },
-    {
-        "titulo": "CERT-In flags another vulnerability note on Apple software",
-        "fonte": "BusinessLine",
-        "autor": "Our Bureau",
-        "data": "2026-12-28",
-        "url": "https://www.thehindubusinessline.com/news/cert-in-flags-another-vulnerability-note-on-apple-software/article71865113.ece",
-        "resumo": "CERT-In warns of multiple Apple iOS/iPadOS vulnerabilities, urging immediate updates to prevent remote code execution, data disclosure, and DoS.",
-        "imagem": "https://bl-i.thgim.com/public/incoming/dg88z7/article71865212.ece/alternates/LANDSCAPE_1200/2026-12-03T125741Z_228326792_RC2C0PAXYVYX_RTRMADP_3_AI-ENCRYPTION.JPG"
-    },
-    {
-        "titulo": "Coinbase confirms attackers hacked its systems on Christmas Day",
-        "fonte": "TechRadar",
-        "autor": "Sead Fadilpašić",
-        "data": "2026-12-28",
-        "url": "https://www.techradar.com/pro/security/coinbase-confirms-attackers-hacked-its-systems-on-christmas-day",
-        "resumo": "Around $86 million was stolen, mostly in USDC, which Coinbase describes as a &quot;small amount&quot;.",
-        "imagem": "https://cdn.mos.cms.futurecdn.net/qnyUhKjj6RUzJyAhPUoAbn-966-80.jpg"
-    },
-    {
-        "titulo": "Hackers Exploit Microsoft IIS Vulnerability to Deploy NukeRAT C2 Framework",
-        "fonte": "HackRead",
-        "autor": "Deeba Ahmed",
-        "data": "2026-12-28",
-        "url": "https://hackread.com/hackers-exploit-microsoft-iis-vulnerability-nukerat/",
-        "resumo": "NukeRAT, an open-source command-and-control (C2) framework released on GitHub in November, has already appeared in attacks exploiting a vulnerability in",
-        "imagem": "https://hackread.com/wp-content/uploads/2026/12/hackers-exploit-microsoft-iis-vulnerability-nukerat.jpg"
-    },
-    {
-        "titulo": "Saraswat Bank likely to restore digital banking services by evening after cyber incident",
-        "fonte": "Millenniumpost.in",
-        "autor": "Mpost",
-        "data": "2026-12-28",
-        "url": "https://www.millenniumpost.in/business/saraswat-bank-likely-to-restore-digital-banking-services-by-evening-after-cyber-incident-688621",
-        "resumo": "Mumbai: Saraswat Bank&#x27;s digital banking channels are most likely to get operational by Monday evening, a senior official said.The online banking channels including mobile and internet banking were...",
-        "imagem": "https://www.millenniumpost.in/h-upload/2026/12/28/1074739-6b3157f9bcf92-saraswat-bank-shuts-online-services-272456694-16x9.webp"
-    },
-    {
-        "titulo": "Cert-In flags actively exploited Apple flaw, urges users to update devices",
-        "fonte": "Business Standard",
-        "autor": "Press Trust of India",
-        "data": "2026-12-28",
-        "url": "https://www.business-standard.com/industry/news/cert-in-flags-actively-exploited-apple-flaw-urges-users-to-update-devices-126122800452_1.html",
-        "resumo": "India&#x27;s cybersecurity agency CERT-In on Monday warned that a vulnerability in Apple products is being actively exploited, and asked users of iPhones, iPads, Macs and other devices to install the latest software updates, in its second high-severity advisory on…",
-        "imagem": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-10/03/full/1790998321-9798.jpg"
-    },
-    {
-        "titulo": "Apple flaw being actively exploited, says CERT-In; second high-severity alert in a week",
-        "fonte": "BusinessLine",
-        "autor": "PTI",
-        "data": "2026-12-28",
-        "url": "https://www.thehindubusinessline.com/info-tech/apple-flaw-being-actively-exploited-says-cert-in-second-high-severity-alert-in-a-week/article71864472.ece",
-        "resumo": "The vulnerability could allow attackers to execute malicious code, steal sensitive information and bypass security restrictions by luring users to specially crafted webpages.",
-        "imagem": "https://bl-i.thgim.com/public/incoming/otl362/article71864497.ece/alternates/LANDSCAPE_1200/2026-09-18T015919Z_2114629111_RC2CLNAKB45D_RTRMADP_3_APPLE-CHINA.JPG"
-    },
-    {
-        "titulo": "Could AI threaten the encryption protecting your bank account, online payments and private messages? Why Google is restricting Gemini and what it means for your digital security",
-        "fonte": "The Times of India",
-        "autor": "Save Comments Share Aa + Text Size Small Medium Large Print",
-        "data": "2026-12-28",
-        "url": "https://timesofindia.indiatimes.com/technology/aiq/could-ai-threaten-the-encryption-protecting-your-bank-account-online-payments-and-private-messages-why-google-is-restricting-gemini-and-what-it-means-for-your-digital-security/articleshow/137102078.cms",
-        "resumo": "Google DeepMind is introducing safeguards in Gemini models to prevent them from helping weaken widely used cryptography. The policy responds to concerns that AI could speed up cryptanalysis, while clarifying that no encryption has been broken. Cybersecurity t…",
-        "imagem": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137102394/137102394.jpg"
-    },
-    {
-        "titulo": "Vodafone Confirms December 22 Cyberattack Exposed Some Customer Data",
-        "fonte": "Trak.in",
-        "autor": "Mohul Ghosh",
-        "data": "2026-12-28",
-        "url": "https://trak.in/stories/vodafone-confirms-december-22-cyberattack-customer-data/",
-        "resumo": "British telecom operator Vodafone disclosed a December 22 breach that exposed limited customer information while leaving communication services intact. The post Vodafone Confirms December 22 Cyberattack Exposed Some Customer Data appeared first on Trak.in - I…",
-        "imagem": "https://trak.in/stories/wp-content/uploads/2026/12/images-2026-12-28t132545-907.webp"
-    },
-    {
-        "titulo": "Saraswat Bank’s digital banking services likely to be restored by Monday evening following cyberattack",
-        "fonte": "BusinessLine",
-        "autor": "PTI",
-        "data": "2026-12-28",
-        "url": "https://www.thehindubusinessline.com/news/saraswat-banks-digital-banking-services-likely-to-be-restored-by-monday-evening-following-cyberattack/article71864209.ece",
-        "resumo": "“Our branch operations have started this morning. One by one, all the channels will come on board. Digital banking services are most likely to be restored by this evening,” a senior official at the lender said.",
-        "imagem": "https://bl-i.thgim.com/public/incoming/rabhd1/article71864280.ece/alternates/LANDSCAPE_1200/IMG_bl25_malware_2_1_KT9V7MKU.jpg"
-    },
-    {
-        "titulo": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
-        "fonte": "Help Net Security",
-        "autor": "Anamarija Pogorelec",
-        "data": "2026-12-28",
-        "url": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
-        "resumo": "In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulner…",
-        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2025/01/16143628/ciso-1500-3.webp"
-    },
-    {
-        "titulo": "From Bank of India to NHG Health: Tracking recent cyberattacks, outages",
-        "fonte": "Business Standard",
-        "autor": "Bloomberg",
-        "data": "2026-12-28",
-        "url": "https://www.business-standard.com/world-news/from-bank-of-india-to-nhg-health-tracking-recent-cyberattacks-outages-126122800100_1.html",
-        "resumo": "In some cases, companies were dealing with new types of attacks from hackers armed with powerful, freely available AI tools",
-        "imagem": "https://bsmedia.business-standard.com/_media/bs/img/article/2024-03/26/full/1711416953-8143.jpg"
-    },
-    {
-        "titulo": "MyHome.ie takes down property website after cyberattack",
-        "fonte": "The Irish Times",
-        "autor": "Ciarán Hancock",
-        "data": "2026-12-27",
-        "url": "https://www.irishtimes.com/business/2026/12/27/myhomeie-takes-down-property-website-after-cyberattack/",
-        "resumo": "Property website says it has informed Data Protection Commission of a cybersecurity incident",
-        "imagem": "https://www.irishtimes.com/resizer/v2/HX3NBP7I6RD6RF4P2MNNWIJWDQ.jpg?auth=1530734002e3a633866cd704bd95034f08f3314b15f471ab181e2873f5ef9a2f&smart=true&width=1600&height=900"
-    },
-    {
-        "titulo": "Desi show, DC remote? Trump&#x27;s latest plan and AI could expose the fragility of India&#x27;s outsourcing-led employment model",
-        "fonte": "Economictimes.com",
-        "autor": "M Muneer",
-        "data": "2026-12-27",
-        "url": "https://m.economictimes.com/opinion/et-commentary/desi-show-dc-remote-trumps-latest-plan-and-ai-could-expose-the-fragility-of-indias-outsourcing-led-employment-model/articleshow/137089535.cms",
-        "resumo": "Trump&#x27;s proposed reviews of overseas white-collar work raise concerns for India&#x27;s employment and technology-services sector. More than 2.3 million professionals work in over 2,100 GCCs, many serving American companies across industries. These centres support …",
-        "imagem": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-153668,resizemode-75,msid-137089535/opinion/et-commentary/desi-show-dc-remote-trumps-latest-plan-and-ai-could-expose-the-fragility-of-indias-outsourcing-led-employment-model.jpg"
-    },
-    {
-        "titulo": "The $10B question: Where is crypto safe after 2026?",
-        "fonte": "Cointelegraph",
-        "autor": "Cointelegraph by Isabelle Castro",
-        "data": "2026-12-27",
-        "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026",
-        "resumo": "As crypto exploit losses surpass $10 billion in 2026, security experts examine how AI is reshaping cyberthreats and the risks of exchanges and self-custody.",
-        "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed-1280x853.webp"
-    },
-    {
-        "titulo": "1,200 Rogue AI Agents, 70,000 Messages, One Hack: The Year Machines Started Attacking On Their Own",
+        "titulo": "Google Hacked Over Christmas: Attacker Walks Off With Gemini 4 Code Using An Employee Credential",
         "fonte": "Zerohedge.com",
         "autor": "Tyler Durden",
-        "data": "2026-12-27",
-        "url": "https://www.zerohedge.com/ai/1200-rogue-ai-agents-70000-messages-one-hack-year-machines-started-attacking-their-own",
-        "resumo": "1,200 Rogue AI Agents, 70,000 Messages, One Hack: The Year Machines Started Attacking On Their Own Authored by Jose Antonio Lanz via Decrypt, The Year In AI Security 2026: The Machines Start Hacking On Their Own AI models uncovered hundreds of vul…",
-        "imagem": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/11878-1-crime_hacker-gID_7.png"
+        "data": "2026-12-29",
+        "url": "https://www.zerohedge.com/technology/google-hacked-over-christmas-attacker-walks-gemini-4-code-using-employee-credential",
+        "resumo": "Google Hacked Over Christmas: Attacker Walks Off With Gemini 4 Code Using An Employee Credential Another day, another frontier model hack. At a time of peak panic about quantum computers breaking bitcoin&#x27;s cryptography (one day, maybe, in the very, very di…",
+        "imagem": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/gemini%20hacked.jpg"
     },
     {
-        "titulo": "EMP Preparedness: A Factual Guide to Shielding Electronics, Stockpiling Supplies, and Planning for Grid Disruption",
-        "fonte": "Activistpost.com",
+        "titulo": "Google confirms hackers stole Gemini 4 AI model code in breach",
+        "fonte": "BleepingComputer",
+        "autor": "Lawrence Abrams",
+        "data": "2026-12-29",
+        "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "resumo": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/29/gemini-header-red.jpg"
+    },
+    {
+        "titulo": "Google says hacker stole code of two Gemini AI models in data breach",
+        "fonte": "CNA",
         "autor": "",
-        "data": "2026-12-27",
-        "url": "https://activistpost.com/emp-preparedness-a-factual-guide-to-shielding-electronics-stockpiling-supplies-and-planning-for-grid-disruption/",
-        "resumo": "An electromagnetic pulse (EMP) is a sudden burst of electromagnetic energy that can disrupt or destroy electronic systems, according to Jack Rourke, writing in a February 21, 2025, article for Survivallife.com [1]. Such pulses can originate from natural sourc…",
-        "imagem": "https://activistpost.com/wp-content/uploads/2026/12/https-substack-post-media.s3.amazonaws.com-public-images-c96e8602-ef98-4398-b25f-a47ba029d911_1672x941-1024x576.jpg"
+        "data": "2026-12-29",
+        "url": "https://www.channelnewsasia.com/business/google-says-hacker-stole-code-two-gemini-ai-models-in-data-breach-6741601",
+        "resumo": "Dec 29 : Alphabet-owned Google said on Tuesday a hacker stole copies of code from two of its widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, in one of the first disclosed thefts of AI technology from a major Silicon Valley firm. In a blog p…",
+        "imagem": "https://dam.mediacorp.sg/image/upload/s--LU5keGU---/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-29T155046Z_2_LYNXMPEMBS11J_RTROPTP_3_TECH-USA-GERMANY-GOOGLE.JPG?itok=3F5BKcg2"
     },
     {
-        "titulo": "How Anthropic’s Project Glasswing used AI to uncover security flaws",
-        "fonte": "Scientific American",
-        "autor": "Peter Hall",
-        "data": "2026-12-27",
-        "url": "https://www.scientificamerican.com/article/how-anthropic-project-glasswing-used-ai-to-uncover-security-flaws/",
-        "resumo": "With Project Glasswing, Anthropic turned AI’s newfound prowess at hacking into a powerful tool for cybersecurity",
-        "imagem": "https://static.scientificamerican.com/dam/asset/edd57870-07ce-4233-9c09-96d370560820/ASCII-bug.jpeg?m=1797976184.434&w=1200"
+        "titulo": "ZEVENET: SKUDONET 2026 Wrapped: A Year of Progress, Built Together",
+        "fonte": "Skudonet.com",
+        "autor": "Isabel Perez",
+        "data": "2026-12-29",
+        "url": "https://www.skudonet.com/blog/skudonet-2026-wrapped/",
+        "resumo": "As 2026 comes to an end, we wanted to take a moment to look back at what we have achieved this year and, above all, what it means for the people who rely on SKUDONET every day. Much of our work happens behind the scenes. Our engineers spend their time impr…",
+        "imagem": "https://www.skudonet.com/wp-content/uploads/2026/12/SKUDONET-WRAPPED.png"
+    },
+    {
+        "titulo": "U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog",
+        "fonte": "Securityaffairs.com",
+        "autor": "Pierluigi Paganini",
+        "data": "2026-12-29",
+        "url": "https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+        "resumo": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following …",
+        "imagem": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg"
+    },
+    {
+        "titulo": "Four predictions for cybersecurity in 2027",
+        "fonte": "MIT Technology Review",
+        "autor": "Matthew King",
+        "data": "2026-12-29",
+        "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+        "resumo": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to softwar…",
+        "imagem": "https://wp.technologyreview.com/wp-content/uploads/2026/12/cybersecurity27d.jpg?resize=854,569"
+    },
+    {
+        "titulo": "CISA confirms SonicWall auth bypass now exploited in attacks",
+        "fonte": "BleepingComputer",
+        "autor": "Sergiu Gatlan",
+        "data": "2026-12-29",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+        "resumo": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/18/SonicWall-headpic.jpg"
+    },
+    {
+        "titulo": "AI is changing cybersecurity from the codebase to the factory floor",
+        "fonte": "Help Net Security",
+        "autor": "Anamarija Pogorelec",
+        "data": "2026-12-29",
+        "url": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
+        "resumo": "AI has found its way into everything from software development and penetration testing to vulnerability research and IT operations. In 2026, companies reported increased spending on AI security, concerns about employee use of AI tools, and challenges in deter…",
+        "imagem": "https://img.helpnetsecurity.com/wp-content/uploads/2026/10/20093458/bot-ai-shadow-1024x574.png"
+    },
+    {
+        "titulo": "Cybersecurity stocks surge up to 70% in one month but analysts feel the party is just getting started. What’s ahead in 2027?",
+        "fonte": "Economictimes.com",
+        "autor": "Debaroti Adhikary",
+        "data": "2026-12-29",
+        "url": "https://m.economictimes.com/markets/stocks/news/cybersecurity-stocks-surge-up-to-70-in-one-month-but-analysts-feel-the-party-is-just-getting-started-whats-ahead-in-2027/articleshow/137129602.cms",
+        "resumo": "Cybersecurity stocks surged over the past month even as the Sensex and Nifty slipped 1%. Quick Heal climbed 62%, eMudhra advanced 67%, and Saksoft and iValue gained. Analysts cite digitisation, cloud adoption, regulation and AI-driven threats as drivers of se…",
+        "imagem": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-222560,resizemode-75,msid-137129602/markets/stocks/news/cybersecurity-stocks-surge-up-to-70-in-one-month-but-analysts-feel-the-party-is-just-getting-started-whats-ahead-in-2027.jpg"
+    },
+    {
+        "titulo": "Pressing the WPS button on your Wi-Fi router: what is it for and why security experts say to turn it off",
+        "fonte": "Homedit.com",
+        "autor": "Homedit Team",
+        "data": "2026-12-29",
+        "url": "https://www.homedit.com/pressing-the-wps-button-on-your-wi-fi-router-what-is-it-for-and-why-security-experts-say-to-turn-it-off-9g6a/",
+        "resumo": "It’s the easiest way to get a new printer or streaming stick online: press the WPS button on the router, press the matching button on the device, and they find each other without anyone typing a long password. So why would anyone switch off a feature that con…",
+        "imagem": "https://cdn.homedit.com/wp-content/uploads/2026/12/Wi-Fi-router-WPS-security-button-%C2%A9-Wirestock.jpg"
+    },
+    {
+        "titulo": "2026: The year cyberattacks became an everyday occurrence",
+        "fonte": "RTE",
+        "autor": "Ken Donnelly",
+        "data": "2026-12-29",
+        "url": "https://www.rte.ie/news/2026-in-review/2026/1229/1604190-clarity-cybersecurity-2026/",
+        "resumo": "As AI is used to both identify and exploit vulnerabilities, one of the defining questions for cybersecurity in the coming year will be who can put the technology to better use - those carrying out cyberattacks or those trying to prevent them.",
+        "imagem": "https://www.rte.ie/images/00259444-1600.jpg"
+    },
+    {
+        "titulo": "Bitcoin Falls Sharply After Coinbase Breach Shakes Investor Confidence",
+        "fonte": "Naturalnews.com",
+        "autor": "Sterling Ashworth",
+        "data": "2026-12-29",
+        "url": "https://www.naturalnews.com/2026-12-29-bitcoin-falls-after-coinbase-breach-shakes-investor-confidence.html",
+        "resumo": "Bitcoin fell below $48,000 over the week following a security breach at Coinbase Global Inc., the largest centralized cryptocurrency exchange in the United States, according to market data reported by Barron’s and other financial outlets. The decline came aft…",
+        "imagem": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/bitcoin-price-drop-coinbase-security-breach-cryptocurrency-exchange-hack-8348-f26f0346-original.jpg"
+    },
+    {
+        "titulo": "Bandhan Bank detects cybersecurity incident, says banking operations remain unaffected",
+        "fonte": "BusinessLine",
+        "autor": "ANI",
+        "data": "2026-12-29",
+        "url": "https://www.thehindubusinessline.com/money-and-banking/bandhan-bank-detects-cybersecurity-incident-says-banking-operations-remain-unaffected/article71867616.ece",
+        "resumo": "The bank stated that all banking services, including digital banking and payment services, remained unaffected and were continuing uninterruptedly, with all banking operations functioning normally",
+        "imagem": "https://bl-i.thgim.com/public/incoming/rhit8z/article71439965.ece/alternates/LANDSCAPE_1200/Bandhan-Bank-Q4G4LFTNPLS.8.jpg.jpg"
+    },
+    {
+        "titulo": "Coinbase hacker probed crypto exchanges for 19 months before attack",
+        "fonte": "Cointelegraph",
+        "autor": "Cointelegraph by Felix Ng",
+        "data": "2026-12-29",
+        "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack",
+        "resumo": "BitOK says the Coinbase Christmas Day hacker began prepping 19 months before the exploit, conducting hundreds of probes across multiple crypto exchanges.",
+        "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZW7N810KRJGYK09T6W6J2Y/hi-coinbase-hack-1280x853.webp"
+    },
+    {
+        "titulo": "Maybank breach raises cyberdefence questions for banks",
+        "fonte": "The Straits Times",
+        "autor": "Angela Tan",
+        "data": "2026-12-29",
+        "url": "https://www.straitstimes.com/business/maybank-breach-raises-bigger-questions-about-singapore-banks-cyberdefences",
+        "resumo": "Maybank breach raises questions over Singapore banks’ cyber defences as AI-driven attacks target payment systems. Read more at straitstimes.com.",
+        "imagem": "https://cassette.sphdigital.com.sg/image/straitstimes/2b6d53af72abad1a9fd8f9de0195c0e08bafecfd53c3da830fa0cb8a69b30081"
+    },
+    {
+        "titulo": "Google&#x27;s former CEO Eric Schmidt says he got frightened by the &#x27;non-stop answer&#x27; that a Chinese AI model gave when he asked him how to build a ...",
+        "fonte": "The Times of India",
+        "autor": "TOI Tech Desk",
+        "data": "2026-12-29",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/googles-former-ceo-eric-schmidt-says-he-got-frightened-by-the-non-stop-answer-that-a-chinese-ai-model-gave-when-he-asked-him-how-to-build-a-/articleshow/137125990.cms",
+        "resumo": "Schmidt warned that open-weight models could be adapted for weapons development, citing a test with a Chinese system. With safeguards removed, it generated missile specifications, costs, factory plans, and targeting details. He urged companies not to release …",
+        "imagem": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137126018/137126018.jpg"
+    },
+    {
+        "titulo": "Economic Digest: A Snapshot of Nepal’s Business News",
+        "fonte": "Khabarhub.com",
+        "autor": "",
+        "data": "2026-12-29",
+        "url": "https://english.khabarhub.com/2026/29/581314/",
+        "resumo": "KATHMANDU: Economic Digest presents a brief yet comprehensive roundup of major business developments in Nepal, delivered in clear and accessible summaries. Nepal’s economic landscape presents a mixed picture, characterised by abundant banking liquidity, growi…",
+        "imagem": "https://english.khabarhub.com/wp-content/uploads/2024/05/Economic-Digest.jpg"
+    },
+    {
+        "titulo": "Hackers breach Ansible Galaxy automation workflow registry",
+        "fonte": "SiliconANGLE News",
+        "autor": "Maria Deutscher",
+        "data": "2026-12-29",
+        "url": "https://siliconangle.com/2026/12/28/hackers-breach-ansible-galaxy-automation-workflow-registry/",
+        "resumo": "Hackers have breached a platform that users of Ansible, a popular infrastructure management platform, rely on to share automation workflows. The incident was made public today by Lava Labs Inc., a provider of cybersecurity software for data center operators. …",
+        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/code-1.png"
+    },
+    {
+        "titulo": "AI&#x27;s gift to workers in 2027 could be more security holes to patch | TechCrunch",
+        "fonte": "TechCrunch",
+        "autor": "Connie Loizos",
+        "data": "2026-12-28",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+        "resumo": "AI hasn&#x27;t brought a job apocalypse yet, but it&#x27;s squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+        "imagem": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801"
+    },
+    {
+        "titulo": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+        "fonte": "Github.com",
+        "autor": "",
+        "data": "2026-12-28",
+        "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+        "resumo": "Open-source OWASP LLM Top 10 v2.0, NIST AI 600-1 &amp; Cyber Insurance AI vendor security procurement kit + Python CLI scorer. - Aligned-Institute/owasp-llm-procurement-checklist",
+        "imagem": "https://repository-images.githubusercontent.com/1515501756/cfbbe3a5-05e5-41b2-b35e-2bc89997670e"
     }
 ]
