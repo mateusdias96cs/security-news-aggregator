@@ -1,182 +1,182 @@
 [
     {
-        "titulo": "Two SPF e-services hit by cybersecurity incident; personal information of more than 200 people accessed",
-        "fonte": "CNA",
-        "autor": "",
-        "data": "2026-12-30",
-        "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491",
-        "resumo": "The affected services are the Electronic Driver Data Information and Enquiry System and the Suspicious Transaction Reporting Office&#x27;s Online Notices and Reporting platform.",
-        "imagem": "https://dam.mediacorp.sg/image/upload/s---UlA7Tmh--/c_crop,h_1125,w_2000,x_0,y_123/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/30/spf-npp.jpeg?itok=p06FJBC6"
+        "titulo": "Anthropic confirms failed cyberattacks amid Google AI breach",
+        "fonte": "BleepingComputer",
+        "autor": "Lawrence Abrams",
+        "data": "2026-12-31",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+        "resumo": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/12/01/anthropic.jpg"
     },
     {
-        "titulo": "Google says hacker stole code of two Gemini AI models in data breach",
+        "titulo": "2027: The year readiness becomes strategy",
+        "fonte": "BusinessLine",
+        "autor": "Debjani Ghosh",
+        "data": "2026-12-31",
+        "url": "https://www.thehindubusinessline.com/opinion/2027-the-year-readiness-becomes-strategy/article71877496.ece",
+        "resumo": "Ten lessons from a transformative year in technology and six strategic resets for shaping what comes next.",
+        "imagem": "https://bl-i.thgim.com/public/incoming/rrxho6/article71877503.ece/alternates/LANDSCAPE_1200/IMG_iStock-2252678503__1_2_1_TUGVUBHE.jpg"
+    },
+    {
+        "titulo": "U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog",
+        "fonte": "Securityaffairs.com",
+        "autor": "Pierluigi Paganini",
+        "data": "2026-12-31",
+        "url": "https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+        "resumo": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Kno…",
+        "imagem": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg"
+    },
+    {
+        "titulo": "Latvia Shares Strategy to Thwart Cyberattacks From Hostile Nations",
+        "fonte": "Legalinsurrection.com",
+        "autor": "Mary Chastain",
+        "data": "2026-12-31",
+        "url": "https://legalinsurrection.com/2026/12/latvia-shares-strategy-to-thwart-cyberattacks-from-hostile-nations/",
+        "resumo": "Latvian defense officials emphasize proactive threat hunting, international cooperation, and peacetime testing to combat cyberattacks from hostile foreign nations. The post Latvia Shares Strategy to Thwart Cyberattacks From Hostile Nations first appeared on L…",
+        "imagem": "https://legalinsurrection.com/wp-content/uploads/2026/12/Latvia.jpg"
+    },
+    {
+        "titulo": "faraday v5.26.2",
+        "fonte": "Kitploit.com",
+        "autor": "",
+        "data": "2026-12-31",
+        "url": "https://kitploit.com/en/posts/faraday-6f09583bdbdd068f",
+        "resumo": "Open-source and AI-powered cybersecurity tools for offensive security, vulnerability management, and autonomous pentesting. Built by hackers in Latin America, used worldwide.",
+        "imagem": "https://assets.kitploit.com/production/public/tools/176/8f5212a0ce04c69d9c8d820885206e6d99a947b1e522a2dcf75ae2989c622bd3.png"
+    },
+    {
+        "titulo": "Pre-emptive outages and tabletop simulations: How Winnipeg is prepping for cyberattacks",
         "fonte": "CBC News",
-        "autor": "",
-        "data": "2026-12-30",
-        "url": "https://www.cbc.ca/news/business/google-gemini-hack-9.7477071",
-        "resumo": "Google said code for its Gemini 4 AI models was stolen in a cyber intrusion by a hacker on Christmas Eve and Christmas Day.",
-        "imagem": "https://i.cbc.ca/ais/1.3274767,1796240199758/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C114%2C3000%2C1687%29%3B"
+        "autor": "Bartley Kives",
+        "data": "2026-12-31",
+        "url": "https://www.cbc.ca/news/canada/manitoba/cybersecurity-winnipeg-manitoba-preparedness-9.7475886",
+        "resumo": "The City of Winnipeg is proactively taking services offline to ward against hacking attempts, running tabletop breach simulations and ensuring older critical systems are hived off from the internet in an effort to reduce the possibility of cybersecurity incid…",
+        "imagem": "https://i.cbc.ca/ais/849fa8e1-8f20-4fd1-9af1-46e2aff0a8ec,1798647587287/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C199%2C5712%2C3213%29%3B"
     },
     {
-        "titulo": "Explainer-What we know about the hack that hit Google&#x27;s AI models",
-        "fonte": "CNA",
-        "autor": "",
-        "data": "2026-12-30",
-        "url": "https://www.channelnewsasia.com/business/explainer-what-we-know-about-hack-hit-googles-ai-models-6743401",
-        "resumo": "Dec 30 : Google has said that a hacker stole code from two of its newest AI models, in what experts called the first disclosed theft of the fast-developing technology from a major Silicon Valley firm. The breach hit Gemini 4 Hydrogen and Carbon, both relea…",
-        "imagem": "https://dam.mediacorp.sg/image/upload/s--bDLZNjWx--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-30T150632Z_1_LYNXMPEMBT0XG_RTROPTP_3_GOOGLE-AI.JPG?itok=F7bdN20a"
-    },
-    {
-        "titulo": "Google’s Gemini AI code breach is being investigated by the FBI",
-        "fonte": "The Verge",
-        "autor": "Jess Weatherbed",
-        "data": "2026-12-30",
-        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-        "resumo": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing &quot;a person familiar with the matter,&quot; the Financial Times reports that Google is working with the agency t…",
-        "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613"
-    },
-    {
-        "titulo": "Futures Flat Ahead Of Fed Minutes As Google Hack Lifts Cyber Stocks, Oil Slides",
-        "fonte": "Zerohedge.com",
-        "autor": "Tyler Durden",
-        "data": "2026-12-30",
-        "url": "https://www.zerohedge.com/markets/futures-flat-ahead-fed-minutes-google-hack-lifts-cyber-stocks-oil-slides",
-        "resumo": "Futures Flat Ahead Of Fed Minutes As Google Hack Lifts Cyber Stocks, Oil Slides US futures trade around the unchanged line, most recently rising near session highs in an extremely illiquid session, as traders wait for the Fed minutes at 2pm and try to work …",
-        "imagem": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/trader%20looking%2020_1.jpg"
-    },
-    {
-        "titulo": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts",
-        "fonte": "Insurance Journal",
-        "autor": "Lynn Doan, Jeff Stone, Julia Love",
-        "data": "2026-12-30",
-        "url": "https://www.insurancejournal.com/news/national/2026/12/30/897497.htm",
-        "resumo": "A cyberattack that allowed a hacker to steal the code behind some of Google’s most advanced AI models is alarming the security world, with some industry executives warning that the theft may lead to more hacks. Alphabet Inc.’s Google said …",
-        "imagem": "https://www.insurancejournal.com/app/uploads/2026/04/Google-Gemini-Bloomberg-scaled.jpg"
-    },
-    {
-        "titulo": "AI Rocked 2026, And If Your Bot Buys Something You Never Approved, Major Banks Now Say That&#x27;s On You",
-        "fonte": "Zerohedge.com",
-        "autor": "Tyler Durden",
-        "data": "2026-12-30",
-        "url": "https://www.zerohedge.com/ai/ai-shook-world-2026-brace-yourselves-2027-experts-say",
-        "resumo": "AI Rocked 2026, And If Your Bot Buys Something You Never Approved, Major Banks Now Say That&#x27;s On You Authored by Jacob Burg via The Epoch Times, Rapid developments in artificial intelligence radically transformed the world and how humans live their lives i…",
-        "imagem": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/id6140845-Year-Ai-1effect-5-1080x720_80.jpg"
-    },
-    {
-        "titulo": "bastron added to PyPI",
+        "titulo": "datahub-v2-mcp added to PyPI",
         "fonte": "Pypi.org",
         "autor": "",
-        "data": "2026-12-30",
-        "url": "https://pypi.org/project/bastron/",
-        "resumo": "Local-first security and engineering toolkit with a hardened web dashboard",
+        "data": "2026-12-31",
+        "url": "https://pypi.org/project/datahub-v2-mcp/",
+        "resumo": "MCP server for the Data Hub v2 API: 5 domains, 10 US public datasets, 3-year full-text search.",
         "imagem": ""
     },
     {
-        "titulo": "Google confirms attacker stole Gemini 4 Hydrogen and more",
-        "fonte": "Notebookcheck.net",
-        "autor": "Darryl Linington",
-        "data": "2026-12-30",
-        "url": "https://www.notebookcheck.net/Google-confirms-attacker-stole-Gemini-4-Hydrogen-and-more.1491881.0.html",
-        "resumo": "Google&#x27;s Christmas breach exposed Gemini 4 Hydrogen and Carbon code, per Alphabet&#x27;s SEC 8-K. Check if it affected user data or model weights and what remains open.",
-        "imagem": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Google-Gemini-hack.png"
+        "titulo": "From Google to Samsung: Tracking cyberattacks, web outages",
+        "fonte": "Bloomberg",
+        "autor": "Bloomberg",
+        "data": "2026-12-31",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-15/from-origin-to-sainsbury-s-tracking-cyberattacks-and-outages",
+        "resumo": "Industries from banking to energy, health, and cloud computing have been affected, with some essential systems going down without being attacked",
+        "imagem": "https://bl-i.thgim.com/public/incoming/nxq0cg/article71875230.ece/alternates/LANDSCAPE_1200/Is-India-preparGJTG810HB.3.jpg.jpg"
     },
     {
-        "titulo": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-        "fonte": "BleepingComputer",
-        "autor": "Sergiu Gatlan",
-        "data": "2026-12-30",
-        "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-        "resumo": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
-        "imagem": "https://www.bleepstatic.com/content/hl-images/2026/10/29/Linux.jpg"
+        "titulo": "Bank of India Cyberattack Drains Rs 5.22 Crore From 67 Accounts",
+        "fonte": "Trak.in",
+        "autor": "Mohul Ghosh",
+        "data": "2026-12-31",
+        "url": "https://trak.in/stories/bank-of-india-cyberattack-drains-rs-5-22-crore-67-accounts/",
+        "resumo": "Hackers bypassed multi-factor authentication at Bank of India, making high-value transfers look like Rs 1 payments to steal Rs 5.22 crore in two hours. The post Bank of India Cyberattack Drains Rs 5.22 Crore From 67 Accounts appeared first on Trak.in - Indian…",
+        "imagem": "https://trak.in/stories/wp-content/uploads/2026/12/bank-of-india-cyberattack-drains-rs-5-22-crore-from-67-accounts.webp"
     },
     {
-        "titulo": "Google says hackers stole code from Gemini AI models",
-        "fonte": "Al Jazeera English",
-        "autor": "John Power",
-        "data": "2026-12-30",
-        "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models",
-        "resumo": "Tech giant’s announcement prompts calls for greater clarity about nature of the breach.",
-        "imagem": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-10-27T223201Z_583313235_RC2MKHAQO3HM_RTRMADP_3_GOOGLE-RESULTS-1-1798602007_a3c0d0-1798602370.jpg?resize=1200%2C630&quality=80"
+        "titulo": "Google Confirms Hackers Stole Code From Two Gemini 4 AI Models",
+        "fonte": "HackRead",
+        "autor": "Deeba Ahmed",
+        "data": "2026-12-31",
+        "url": "https://hackread.com/google-hackers-stole-code-gemini-4-ai-models/",
+        "resumo": "Google confirms that an attacker exploited an employee credential vulnerability to steal code from Gemini 4 Hydrogen and Carbon. User data was unaffected.",
+        "imagem": "https://hackread.com/wp-content/uploads/2026/12/google-hackers-stole-code-gemini-4-ai-models.jpg"
     },
     {
-        "titulo": "Google Confirms Theft of Proprietary Code from Gemini AI Models Over Holiday Period",
-        "fonte": "Naturalnews.com",
-        "autor": "Chase Codewell",
-        "data": "2026-12-30",
-        "url": "https://www.naturalnews.com/2026-12-30-google-confirms-theft-code-gemini-ai-models.html",
-        "resumo": "Google confirmed on Tuesday, Dec. 29, that a hacker stole proprietary code from two of its artificial intelligence (AI) models – Gemini 4 Hydrogen and Gemini 4 Carbon – in a cybersecurity breach that occurred on Christmas Eve and Christmas Day. The intrusion …",
-        "imagem": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/google-gemini-ai-theft-proprietary-code-breach-ai-model-weights-8385-4aa0feec-original.jpg"
-    },
-    {
-        "titulo": "Hacker Steals &#x27;Copies of Code&#x27; From 2 Recent Google Gemini AI Models",
-        "fonte": "PCMag.com",
-        "autor": "Rob Pegoraro",
-        "data": "2026-12-30",
-        "url": "https://me.pcmag.com/en/security/38937/hacker-steals-copies-of-code-from-2-recent-google-gemini-ai-models",
-        "resumo": "Google says the attacker exploited a &#x27;vulnerability involving an employee credential&#x27; to access code for Gemini 4 Hydrogen and Gemini 4 Carbon, but it offered no further details. Unspecified attackers helped themselves to a Christmas present of code from two …",
-        "imagem": "https://sm.pcmag.com/pcmag_me/news/h/hacker-ste/hacker-steals-copies-of-code-from-2-recent-google-gemini-ai_reve.jpg"
-    },
-    {
-        "titulo": "Google confirms theft of code from two Gemini AI models",
+        "titulo": "2027: Leadership beyond survival",
         "fonte": "The Punch",
-        "autor": "Tosin Oyediran",
-        "data": "2026-12-30",
-        "url": "https://punchng.com/google-confirms-theft-of-code-from-two-gemini-ai-models/",
-        "resumo": "Google confirms a hacker stole code from Gemini 4 Hydrogen and Gemini 4 Carbon in a cloud testing breach, with no evidence customer data was accessed. Read More: https://punchng.com/google-confirms-theft-of-code-from-two-gemini-ai-models/",
-        "imagem": "https://cdn.punchng.com/wp-content/uploads/2025/08/08195831/GEMINI.png"
+        "autor": "Dr Alim Abubakre",
+        "data": "2026-12-31",
+        "url": "https://punchng.com/2027-leadership-beyond-survival/",
+        "resumo": "The most dangerous moment in the life of an organisation is not necessarily when it is struggling. It is when it is succeeding in a world that is quietly making the foundations of its success obsolete. Read More: https://punchng.com/2027-leadership-beyond-su…",
+        "imagem": "https://cdn.punchng.com/wp-content/uploads/2026/12/31075316/WhatsApp-Image-2026-12-31-at-7.52.45-AM_1798699996.webp"
     },
     {
-        "titulo": "What Google told SEC on getting hacked on Christmas and biggest ‘unknown’ in ‘theft’ of the company’s ‘most-powerful’ AI model",
-        "fonte": "The Times of India",
-        "autor": "TOI Tech Desk",
+        "titulo": "U.S. CISA adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog",
+        "fonte": "Securityaffairs.com",
+        "autor": "Pierluigi Paganini",
         "data": "2026-12-30",
-        "url": "https://timesofindia.indiatimes.com/technology/tech-news/what-google-told-sec-on-getting-hacked-on-christmas-and-biggest-unknown-in-theft-of-the-companys-most-powerful-ai-model/articleshow/137158528.cms",
-        "resumo": "Google said an attacker used employee credentials to enter a testing environment in December 2026 and copied code for Gemini 4 Hydrogen and Carbon. The company reported no data access, evidence of tampering, insider involvement, training-data compromise, or a…",
-        "imagem": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137158573/137158573.jpg"
+        "url": "https://securityaffairs.com/206939/security/u-s-cisa-adds-validator-pluginsglpi-genericobject-carel-boss-supervisors-and-teclib-glpi-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+        "resumo": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CI…",
+        "imagem": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg"
     },
     {
-        "titulo": "Hacking into Google Gemini AI and stealing two code models",
-        "fonte": "Gossiplankanews.com",
-        "autor": "Unknown",
+        "titulo": "Anthropic reportedly fends off intrusion attempts after Google model theft",
+        "fonte": "SiliconANGLE News",
+        "autor": "Duncan Riley",
         "data": "2026-12-30",
-        "url": "https://english.gossiplankanews.com/2026/12/hacking-into-google-gemini-ai-and.html",
-        "resumo": "On December 24 and 25, marking Christmas Eve and Christmas Day in the year 2026, an isolated cloud testing environment housing Google&#x27;s artificial intelligence models became the target of a cyber attacker. Exploiting a vulnerability related to an employee&#x27;s a…",
-        "imagem": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_slGBFYfQohWUPHNxjGgLaVNiatwN6SxONv2PHpX_BYYj6OmP-90oExOaSuAzruNp2F79icMZy_ujs3-RUgAfhFPhLYCNbwCAdi3iStUOCMJJV7bhzsNWjGfcKDItYlbkvPZv3PlHwQ6kEVd_tQm7vuVdOE7UyLNSbk6nw=w1200-h675-p-k-no-nu"
+        "url": "https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft/",
+        "resumo": "Anthropic PBC reportedly detected and blocked attempts to break into its systems that were similar to a model code theft disclosed by Google LLC on Tuesday. Citing a person familiar with the matter, a Reuters report today said Anthropic has no indication anyt…",
+        "imagem": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/attemptedanthropichack.png"
     },
     {
-        "titulo": "FBI to investigate as Google says hacker stole software code from recently released AI models",
-        "fonte": "Livemint",
-        "autor": "Swati Gandhi",
+        "titulo": "Best Movies of 2026 Now Streaming: ‘Spider-Man: Brand New Day,’ ‘The Drama,’ ‘Obsession,’ ‘Project Hail Mary’ and More",
+        "fonte": "Variety",
+        "autor": "Zack Sharf",
         "data": "2026-12-30",
-        "url": "https://www.livemint.com/companies/news/fbi-to-investigate-as-google-says-hacker-stole-software-code-from-recently-released-ai-models-11798598159619.html",
-        "resumo": "A hacker stole code from Google&#x27;s Gemini 4 Hydrogen and Gemini 4 Carbon models after breaching a cloud testing environment, raising fresh concerns about espionage targeting AI companies and the security of their technology.",
-        "imagem": "https://www.livemint.com/lm-img/img/2026/12/30/1600x900/logo/INDIA-HYDERABAD-32_1797135434921_4Kvd_179713544516_1798598325187_fqUl_1798598325317_EuQf_91dedf64-cabe-49d5-81b5-582842af1199_mWYn.jpg"
+        "url": "https://variety.com/lists/best-movies-of-2026-streaming/",
+        "resumo": "With only a few days left before the start of a new year, now is the perfect time to catch up on the best, biggest and buzziest movies of 2026. Fortunately for movie fans, dozens of films that fit into one or more of those categories are now available to stre…",
+        "imagem": "https://variety.com/wp-content/uploads/2026/12/MCDSPMA-CO023-MCDOBSE-UC035-MCDDRAM-EC027-1000.jpg"
     },
     {
-        "titulo": "Economic Digest: A Snapshot of Nepal’s Business News",
-        "fonte": "Khabarhub.com",
-        "autor": "",
+        "titulo": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+        "fonte": "Microsoft.com",
+        "autor": "Ron Pessner",
         "data": "2026-12-30",
-        "url": "https://english.khabarhub.com/2026/30/581488/",
-        "resumo": "KATHMANDU: Economic Digest presents a brief yet comprehensive roundup of major business developments in Nepal, delivered in clear and accessible summaries. Nepal’s economic landscape presents a mixed picture, with declining stock market performance, rising pr…",
-        "imagem": "https://english.khabarhub.com/wp-content/uploads/2024/05/Economic-Digest.jpg"
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+        "resumo": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week. The post Turning th…",
+        "imagem": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/MS_Actional-Insights_Detection-hunting.png"
     },
     {
-        "titulo": "Hacker Stole Google Gemini AI Code",
-        "fonte": "MacRumors",
-        "autor": "Juli Clover",
+        "titulo": "Wyoming Declares Cyber Emergency After Wave of Attacks on State Systems",
+        "fonte": "Securityaffairs.com",
+        "autor": "Pierluigi Paganini",
         "data": "2026-12-30",
-        "url": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/",
-        "resumo": "Google today said that it &quot;experienced a cyber intrusion&quot; on December 24 and 25. An attacker exploited a vulnerability &quot;involving an employee credential&quot; to access a cloud testing environment for Gemini models. Code from Gemini 4 Hydrogen and Gemini 4 Ca…",
-        "imagem": "https://images.macrumors.com/t/a5SRsbhxrKr7Vt6prk3Qrt0dWJQ=/1600x0/article-new/2026/04/gemini-for-mac-app-google.jpg"
+        "url": "https://securityaffairs.com/206926/cyber-crime/wyoming-declares-cyber-emergency-after-wave-of-attacks-on-state-systems.html",
+        "resumo": "Wyoming declares a cyber emergency after repeated attacks on state systems, with AI-assisted intrusions and data theft suspected. Wyoming just became the fourth state this month to declare a cyber emergency, and the governor isn’t pretending this one is routi…",
+        "imagem": "https://securityaffairs.com/wp-content/uploads/2026/12/image-67.png"
     },
     {
-        "titulo": "Google cries thief as attacker steals code from two AI models",
-        "fonte": "Theregister.com",
-        "autor": "Matt Rosoff",
-        "data": "2026-12-29",
-        "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
-        "resumo": "The FBI is reportedly on the case",
-        "imagem": "https://image.theregister.com/5318585.webp?width=1200"
+        "titulo": "Google Says Hacker Stole Gemini AI Code in Cloud Breach",
+        "fonte": "Breitbart News",
+        "autor": "Lucas Nolan",
+        "data": "2026-12-30",
+        "url": "https://www.breitbart.com/tech/2026/12/30/google-says-hacker-stole-gemini-ai-code-in-cloud-breach/",
+        "resumo": "Google has disclosed that hackers broke into one of its cloud-testing environments and stole copies of code for its Gemini 4 Hydrogen and Gemini 4 Carbon AI models, in what the company described as one of the first known successful attacks of its kind on a ma…",
+        "imagem": "https://media.breitbart.com/media/2026/12/Google-boss-Sundar-Pichai-disturbed-by-AI-hack-640x335.jpg"
+    },
+    {
+        "titulo": "Nvidia&#x27;s Huang controversy, AI agents, and defense-tech defined 2026, experts tell &#x27;Post&#x27;",
+        "fonte": "The Jerusalem Post",
+        "autor": "TOBIAS HOLCMAN",
+        "data": "2026-12-30",
+        "url": "https://www.jpost.com/business-and-innovation/all-news/article-919618",
+        "resumo": "Foreign funds drove over 70% of Israeli tech investments, while boards must build resilience beyond founders, experts told The Jerusalem Post.",
+        "imagem": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749716"
+    },
+    {
+        "titulo": "Google says the Gemini hack was material. It hasn’t said why",
+        "fonte": "CNBC",
+        "autor": "MacKenzie Sigalos",
+        "data": "2026-12-30",
+        "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+        "resumo": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+        "imagem": "https://image.cnbcfm.com/api/v1/image/108338700-1784743358981-gettyimages-2276601971-GOOGLE_IO.jpeg?v=1784743385&w=1200&h=675"
+    },
+    {
+        "titulo": "French PM blames AI for &#x27;unprecedented wave&#x27; of cyberattacks after parliament site hit",
+        "fonte": "TheJournal.ie",
+        "autor": "AFP",
+        "data": "2026-12-30",
+        "url": "https://www.thejournal.ie/french-pm-blames-ai-for-unprecedented-wave-of-cyberattacks-7271648-Dec2026/",
+        "resumo": "The National Assembly’s website was targeted overnight, leading it to display a black page with the message ‘Defaced by 0xRuby’ and a drawing of a pink-haired character.",
+        "imagem": "https://img-lambda.thejournal.ie/article/7271648/river?version=7271650&v=2a55a0a5&height=400"
     }
 ]
